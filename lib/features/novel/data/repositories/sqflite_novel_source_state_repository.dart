@@ -1,0 +1,167 @@
+import 'package:sqflite/sqflite.dart';
+import 'package:y300/core/persistence/app_database.dart';
+import 'package:y300/features/novel/data/models/novel_source_catalog_json_codec.dart';
+import 'package:y300/features/novel/data/repositories/local/novel_source_metadata_writer.dart';
+import 'package:y300/features/novel/domain/models/novel_chapter_sync_models.dart';
+import 'package:y300/features/novel/domain/models/novel_source_models.dart';
+import 'package:y300/features/novel/domain/repositories/novel_source_state_repository.dart';
+
+class SqfliteNovelSourceStateRepository implements NovelSourceStateRepository {
+  const SqfliteNovelSourceStateRepository(
+    this._dbFuture, {
+    NovelSourceCatalogJsonCodec catalogCodec =
+        const NovelSourceCatalogJsonCodec(),
+  }) : _catalogCodec = catalogCodec;
+
+  final Future<Database> _dbFuture;
+  final NovelSourceCatalogJsonCodec _catalogCodec;
+
+  @override
+  Future<NovelSourceState?> getSourceState({required String novelId}) async {
+    final db = await _dbFuture;
+    final rows = await db.query(
+      AppDatabase.novelSourceStateTable,
+      where: 'novel_id = ?',
+      whereArgs: <Object?>[novelId],
+      limit: 1,
+    );
+    if (rows.isEmpty) {
+      return null;
+    }
+    return _mapState(rows.single);
+  }
+
+  @override
+  Future<void> saveMetadata(NovelSourceMetadata metadata) async {
+    final novelId = _requireText(metadata.novelId, 'metadata.novelId');
+    final publisherId = _requireText(
+      metadata.publisherId,
+      'metadata.publisherId',
+    );
+    final db = await _dbFuture;
+    await db.transaction(
+      (txn) => writeNovelSourceMetadata(
+        txn,
+        metadata: metadata,
+        novelId: novelId,
+        publisherId: publisherId,
+        catalogCodec: _catalogCodec,
+      ),
+    );
+  }
+
+  @override
+  Future<void> setHydrationState({
+    required String novelId,
+    required NovelChapterHydrationState state,
+    String? lastError,
+    DateTime? chaptersHydratedAt,
+  }) async {
+    final db = await _dbFuture;
+    final values = <String, Object?>{
+      'hydration_state': state.storageValue,
+      'last_error': _trimToNull(lastError),
+      if (chaptersHydratedAt != null)
+        'chapters_hydrated_at': chaptersHydratedAt.millisecondsSinceEpoch,
+    };
+    final updated = await db.update(
+      AppDatabase.novelSourceStateTable,
+      values,
+      where: 'novel_id = ?',
+      whereArgs: <Object?>[novelId],
+    );
+    if (updated != 1) {
+      throw StateError('Novel source state does not exist: $novelId');
+    }
+  }
+
+  @override
+  Future<void> saveCheckpoint(NovelChapterSyncCheckpoint checkpoint) async {
+    final publisherId = _requireText(
+      checkpoint.publisherId,
+      'checkpoint.publisherId',
+    );
+    if (checkpoint.lastCompletedAuthorPage < 1) {
+      throw RangeError.range(
+        checkpoint.lastCompletedAuthorPage,
+        1,
+        null,
+        'checkpoint.lastCompletedAuthorPage',
+      );
+    }
+    final completedAt = checkpoint.completedAt.millisecondsSinceEpoch;
+    final db = await _dbFuture;
+    final updated = await db.rawUpdate(
+      '''
+      UPDATE ${AppDatabase.novelSourceStateTable}
+      SET publisher_id = COALESCE(publisher_id, ?),
+          hydration_state = ?,
+          chapters_hydrated_at = COALESCE(chapters_hydrated_at, ?),
+          last_completed_author_page = ?,
+          last_seen_pid = ?,
+          last_sync_at = ?,
+          last_error = NULL
+      WHERE novel_id = ?
+        AND (publisher_id IS NULL OR publisher_id = ?)
+      ''',
+      <Object?>[
+        publisherId,
+        NovelChapterHydrationState.ready.storageValue,
+        completedAt,
+        checkpoint.lastCompletedAuthorPage,
+        _trimToNull(checkpoint.lastSeenPid),
+        completedAt,
+        checkpoint.novelId,
+        publisherId,
+      ],
+    );
+    if (updated != 1) {
+      throw StateError(
+        'Novel source state is missing or publisher identity changed: '
+        '${checkpoint.novelId}',
+      );
+    }
+  }
+
+  NovelSourceState _mapState(Map<String, Object?> row) {
+    return NovelSourceState(
+      novelId: row['novel_id'] as String,
+      publisherId: _trimToNull(row['publisher_id'] as String?),
+      publisherName: _trimToNull(row['publisher_name'] as String?),
+      firstPostPid: _trimToNull(row['first_post_pid'] as String?),
+      sourceIntro: _trimToNull(row['source_intro'] as String?),
+      catalogEntries: _catalogCodec.decode(
+        row['source_catalog_json'] as String,
+      ),
+      metadataSourceVersion: (row['metadata_source_version'] as num?)?.toInt(),
+      hydrationState: NovelChapterHydrationStateCodec.fromStorage(
+        row['hydration_state'] as String,
+      ),
+      metadataIngestedAt: _dateFromEpoch(row['metadata_ingested_at']),
+      chaptersHydratedAt: _dateFromEpoch(row['chapters_hydrated_at']),
+      lastCompletedAuthorPage:
+          (row['last_completed_author_page'] as num?)?.toInt() ?? 0,
+      lastSeenPid: _trimToNull(row['last_seen_pid'] as String?),
+      lastSyncAt: _dateFromEpoch(row['last_sync_at']),
+      lastError: _trimToNull(row['last_error'] as String?),
+    );
+  }
+
+  DateTime? _dateFromEpoch(Object? value) {
+    final epoch = (value as num?)?.toInt();
+    return epoch == null ? null : DateTime.fromMillisecondsSinceEpoch(epoch);
+  }
+
+  String _requireText(String value, String name) {
+    final normalized = value.trim();
+    if (normalized.isEmpty) {
+      throw ArgumentError.value(value, name, 'must not be empty');
+    }
+    return normalized;
+  }
+
+  String? _trimToNull(String? value) {
+    final normalized = value?.trim();
+    return normalized == null || normalized.isEmpty ? null : normalized;
+  }
+}

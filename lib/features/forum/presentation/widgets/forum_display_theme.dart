@@ -1,0 +1,162 @@
+import 'package:flutter/material.dart';
+import 'package:y300/app/theme/app_theme_semantics.dart';
+
+@immutable
+class ForumDisplayThemePalette {
+  const ForumDisplayThemePalette({
+    required this.background,
+    required this.panel,
+    required this.section,
+    required this.sectionElevated,
+    required this.card,
+    required this.metricBackground,
+    required this.disabled,
+    required this.border,
+    required this.accent,
+    required this.onAccent,
+    required this.warning,
+    required this.onWarning,
+    required this.title,
+    required this.threadTitle,
+    required this.author,
+    required this.bodyText,
+    required this.muted,
+    required this.softText,
+    required this.disabledText,
+    required this.tag,
+    required this.filterSelectedBackground,
+    required this.filterSelectedForeground,
+    required this.threadPressedOverlay,
+    required this.avatarBackground,
+    required this.avatarForeground,
+    required this.surfaceContainer,
+    required this.surfaceContainerLow,
+    required this.surfaceContainerHigh,
+    required this.stateLayer,
+    required this.selectedContainer,
+    required this.selectedForeground,
+    required this.outlineSoft,
+  });
+
+  final Color background;
+  final Color panel;
+  final Color section;
+  final Color sectionElevated;
+  final Color card;
+  final Color metricBackground;
+  final Color disabled;
+  final Color border;
+  final Color accent;
+  final Color onAccent;
+  final Color warning;
+  final Color onWarning;
+  final Color title;
+  final Color threadTitle;
+  final Color author;
+  final Color bodyText;
+  final Color muted;
+  final Color softText;
+  final Color disabledText;
+  final Color tag;
+  final Color filterSelectedBackground;
+  final Color filterSelectedForeground;
+  final Color threadPressedOverlay;
+  final Color avatarBackground;
+  final Color avatarForeground;
+  final Color surfaceContainer;
+  final Color surfaceContainerLow;
+  final Color surfaceContainerHigh;
+  final Color stateLayer;
+  final Color selectedContainer;
+  final Color selectedForeground;
+  final Color outlineSoft;
+
+  static ForumDisplayThemePalette resolve(ThemeData theme) {
+    final scheme = theme.colorScheme;
+    final isDark = scheme.brightness == Brightness.dark;
+    final native = theme.y300NativeContent;
+    if (!isDark) {
+      return ForumDisplayThemePalette(
+        background: native.background,
+        panel: native.card,
+        section: native.card,
+        sectionElevated: native.elevatedCard,
+        card: native.card,
+        metricBackground: native.metricBackground,
+        disabled: scheme.surfaceContainerHighest,
+        border: scheme.outlineVariant.withValues(alpha: 0.42),
+        accent: native.accent,
+        onAccent: native.onAccent,
+        warning: Colors.redAccent.shade200,
+        onWarning: Colors.white,
+        title: native.title,
+        threadTitle: native.itemTitle,
+        author: native.author,
+        bodyText: native.supportingText,
+        muted: native.muted,
+        softText: native.neutralText,
+        disabledText: native.disabled,
+        tag: native.author,
+        filterSelectedBackground: native.selectionBackground.withValues(
+          alpha: 0.72,
+        ),
+        filterSelectedForeground: native.selectionForeground,
+        threadPressedOverlay: native.subtleStateLayer,
+        avatarBackground: native.avatarBackground,
+        avatarForeground: native.avatarForeground,
+        surfaceContainer: native.card,
+        surfaceContainerLow:
+            Color.lerp(native.background, native.card, 0.62) ?? native.card,
+        surfaceContainerHigh:
+            Color.lerp(scheme.secondaryContainer, native.card, 0.58) ??
+            scheme.secondaryContainer,
+        stateLayer: native.stateLayer,
+        selectedContainer: native.selectionBackground.withValues(alpha: 0.74),
+        selectedForeground: native.selectionForeground,
+        outlineSoft: scheme.outlineVariant.withValues(alpha: 0.28),
+      );
+    }
+    return ForumDisplayThemePalette(
+      background: theme.scaffoldBackgroundColor,
+      panel: scheme.surfaceContainer,
+      section: scheme.surfaceContainer,
+      sectionElevated: scheme.surfaceContainerHighest.withValues(
+        alpha: isDark ? 0.64 : 0.46,
+      ),
+      card: scheme.surfaceContainerLowest,
+      metricBackground: scheme.surfaceContainerHighest.withValues(
+        alpha: isDark ? 0.82 : 0.54,
+      ),
+      disabled: scheme.surfaceContainerHighest,
+      border: scheme.outlineVariant.withValues(alpha: isDark ? 0.78 : 0.66),
+      accent: scheme.primary,
+      onAccent: scheme.onPrimary,
+      warning: scheme.error,
+      onWarning: scheme.onError,
+      title: scheme.onSurface,
+      threadTitle: scheme.onSurface,
+      author: scheme.primary,
+      bodyText: scheme.onSurfaceVariant,
+      muted: scheme.onSurfaceVariant,
+      softText: scheme.onSurfaceVariant.withValues(alpha: isDark ? 0.82 : 0.78),
+      disabledText: scheme.onSurfaceVariant.withValues(
+        alpha: isDark ? 0.44 : 0.52,
+      ),
+      tag: scheme.primary,
+      filterSelectedBackground: scheme.primaryContainer,
+      filterSelectedForeground: scheme.onPrimaryContainer,
+      threadPressedOverlay: scheme.primary.withValues(
+        alpha: isDark ? 0.10 : 0.06,
+      ),
+      avatarBackground: scheme.secondaryContainer,
+      avatarForeground: scheme.onSecondaryContainer,
+      surfaceContainer: scheme.surfaceContainer,
+      surfaceContainerLow: scheme.surfaceContainerLowest,
+      surfaceContainerHigh: scheme.surfaceContainerHighest,
+      stateLayer: scheme.primary.withValues(alpha: 0.10),
+      selectedContainer: scheme.secondaryContainer,
+      selectedForeground: scheme.onSecondaryContainer,
+      outlineSoft: scheme.outlineVariant.withValues(alpha: 0.44),
+    );
+  }
+}
