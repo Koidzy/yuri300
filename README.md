@@ -27,7 +27,7 @@ yuri300 是一款面向 Yamibo / 百合会论坛的第三方 Android 客户端�
 Android 安装包名称格式：
 
 ```text
-yuri300-v<version>-android-arm64-v8a-release.apk
+yuri300-v<version>.apk
 ```
 
 目前仅提供适用于 `arm64-v8a` Android 设备的安装包。项目主体基于 Flutter，具备迁移至 iOS 的基础，但通知、应用更新等平台相关能力仍需适配。请只安装自行构建或可信来源的 APK

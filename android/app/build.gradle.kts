@@ -29,7 +29,7 @@ android {
     // package versionCode with Flutter's ABI discriminator.
     setProperty(
         "archivesBaseName",
-        "yuri300-v${flutter.versionName}-android-arm64-v8a",
+        "yuri300-v${flutter.versionName}",
     )
 
     compileOptions {
