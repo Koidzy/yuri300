@@ -9,7 +9,9 @@
   <img alt="Development status" src="https://img.shields.io/badge/status-active%20development-orange">
 </p>
 
-yuri300 将论坛浏览、收藏同步、漫画管理和小说阅读整合在一个 Android 客户端中
+yuri300 是一款面向 Yamibo / 百合会论坛的第三方 Android 客户端，将论坛浏览、收藏同步、漫画管理和小说阅读整合在同一个应用中。
+
+本项目在 [QAQadws/y300](https://github.com/QAQadws/y300) 的基础上改造而来，合并了漫画与小说两条内容链路的解析能力，并针对阅读体验做了调整：漫画支持纵向、LTR、RTL 多种阅读方向与章节下载，小说支持滚动与分页两种排版、简繁转换和书签管理。
 
 ## 功能
 
