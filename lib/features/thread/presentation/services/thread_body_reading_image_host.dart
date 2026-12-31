@@ -1,5 +1,5 @@
 import 'package:flutter/widgets.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
 
 /// First-frame evidence for images already mounted in the current viewport.
 /// Screen-external images neither block text reading nor trigger extra work.

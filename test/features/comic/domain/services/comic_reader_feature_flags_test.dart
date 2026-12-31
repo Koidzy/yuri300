@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/comic/domain/services/comic_reader_feature_flags.dart';
+import 'package:yuri300/features/comic/domain/services/comic_reader_feature_flags.dart';
 
 void main() {
   group('ComicReaderFeatureFlags', () {

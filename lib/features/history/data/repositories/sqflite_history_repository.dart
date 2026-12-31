@@ -1,10 +1,10 @@
 import 'dart:async';
 
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/features/history/data/local/history_entry_dao.dart';
-import 'package:y300/features/history/domain/models/history_models.dart';
-import 'package:y300/features/history/domain/repositories/history_repository.dart';
-import 'package:y300/features/history/domain/services/history_retention_policy.dart';
+import 'package:yuri300/features/history/data/local/history_entry_dao.dart';
+import 'package:yuri300/features/history/domain/models/history_models.dart';
+import 'package:yuri300/features/history/domain/repositories/history_repository.dart';
+import 'package:yuri300/features/history/domain/services/history_retention_policy.dart';
 
 class SqfliteHistoryRepository implements HistoryRepository {
   SqfliteHistoryRepository(

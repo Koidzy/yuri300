@@ -4,12 +4,12 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:intl/intl.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/messages/presentation/conversation_message_presentation.dart';
-import 'package:y300/features/messages/presentation/message_feed_providers.dart';
-import 'package:y300/features/messages/presentation/widgets/message_avatar.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/messages/presentation/conversation_message_presentation.dart';
+import 'package:yuri300/features/messages/presentation/message_feed_providers.dart';
+import 'package:yuri300/features/messages/presentation/widgets/message_avatar.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 class ConversationMessageTile extends StatelessWidget {
   const ConversationMessageTile({
@@ -34,7 +34,7 @@ class ConversationMessageTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final palette = theme.y300NativeContent;
+    final palette = theme.yuri300NativeContent;
     final l10n = AppLocalizations.of(context);
     final outgoing = _item.fromUserId == accountId;
     final surface = outgoing
@@ -171,7 +171,7 @@ class ConversationMessageTile extends StatelessWidget {
       isScrollControlled: true,
       useSafeArea: true,
       showDragHandle: true,
-      backgroundColor: Theme.of(context).y300NativeContent.card,
+      backgroundColor: Theme.of(context).yuri300NativeContent.card,
       builder: (context) => Consumer(
         builder: (context, ref, _) {
           if (ref.watch(messageAccountIdProvider) != accountId) {
@@ -246,7 +246,7 @@ class _ConversationMessageDetails extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final palette = theme.y300NativeContent;
+    final palette = theme.yuri300NativeContent;
     final l10n = AppLocalizations.of(context);
     return SafeArea(
       top: false,

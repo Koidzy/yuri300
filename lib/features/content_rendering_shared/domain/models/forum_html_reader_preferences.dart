@@ -1,6 +1,6 @@
 import 'package:flutter/foundation.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/typography/rich_text_typography.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/typography/rich_text_typography.dart';
 
 @immutable
 class ForumHtmlReaderPreferences {

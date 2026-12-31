@@ -1,6 +1,6 @@
 import 'package:html/dom.dart' as html_dom;
 import 'package:html/parser.dart' as html_parser;
-import 'package:y300/core/network/site_url_resolver.dart';
+import 'package:yuri300/core/network/site_url_resolver.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 class ForumPostAnchor {

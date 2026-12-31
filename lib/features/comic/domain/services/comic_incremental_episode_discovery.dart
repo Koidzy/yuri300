@@ -1,10 +1,10 @@
-import 'package:y300/core/config/app_config.dart';
-import 'package:y300/features/comic/domain/models/comic_models.dart';
-import 'package:y300/features/comic/domain/services/comic_consecutive_op_post_parser.dart';
-import 'package:y300/features/comic/domain/services/comic_episode_discovery_service.dart';
-import 'package:y300/features/comic/domain/services/comic_recursive_thread_eligibility_policy.dart';
-import 'package:y300/features/comic/domain/services/comic_recursive_thread_request_governor.dart';
-import 'package:y300/features/thread/domain/services/forum_post_dom_extractor.dart';
+import 'package:yuri300/core/config/app_config.dart';
+import 'package:yuri300/features/comic/domain/models/comic_models.dart';
+import 'package:yuri300/features/comic/domain/services/comic_consecutive_op_post_parser.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_discovery_service.dart';
+import 'package:yuri300/features/comic/domain/services/comic_recursive_thread_eligibility_policy.dart';
+import 'package:yuri300/features/comic/domain/services/comic_recursive_thread_request_governor.dart';
+import 'package:yuri300/features/thread/domain/services/forum_post_dom_extractor.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 /// 增量章节发现服务。

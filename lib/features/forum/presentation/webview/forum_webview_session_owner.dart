@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:y300/core/network/yamibo/yamibo_session_store.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_session_store.dart';
 
 /// Every local browser belongs to its opening identity, including guest routes.
 /// Confirming an anonymous session is safe; a different actor expires it forever.

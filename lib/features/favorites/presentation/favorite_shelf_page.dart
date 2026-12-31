@@ -2,18 +2,18 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/core/network/yamibo_forum_transport_providers.dart';
-import 'package:y300/features/auth/application/auth_session_controller.dart';
-import 'package:y300/features/comic/presentation/comic_detail_page.dart';
-import 'package:y300/features/favorites/data/providers/favorite_providers.dart';
-import 'package:y300/features/favorites/domain/models/favorite_cache_models.dart';
-import 'package:y300/features/library_shared/data/providers/library_task_workflow_providers.dart';
-import 'package:y300/features/library_shared/data/providers/library_view_preferences_providers.dart';
-import 'package:y300/features/library_shared/presentation/pages/unified_shelf_page.dart';
-import 'package:y300/features/library_shared/presentation/selection/shelf_selection_host_providers.dart';
-import 'package:y300/features/novel/presentation/novel_detail_page.dart';
-import 'package:y300/features/thread/domain/thread_content_classifier.dart';
-import 'package:y300/features/thread/presentation/thread_detail_page.dart';
+import 'package:yuri300/core/network/yamibo_forum_transport_providers.dart';
+import 'package:yuri300/features/auth/application/auth_session_controller.dart';
+import 'package:yuri300/features/comic/presentation/comic_detail_page.dart';
+import 'package:yuri300/features/favorites/data/providers/favorite_providers.dart';
+import 'package:yuri300/features/favorites/domain/models/favorite_cache_models.dart';
+import 'package:yuri300/features/library_shared/data/providers/library_task_workflow_providers.dart';
+import 'package:yuri300/features/library_shared/data/providers/library_view_preferences_providers.dart';
+import 'package:yuri300/features/library_shared/presentation/pages/unified_shelf_page.dart';
+import 'package:yuri300/features/library_shared/presentation/selection/shelf_selection_host_providers.dart';
+import 'package:yuri300/features/novel/presentation/novel_detail_page.dart';
+import 'package:yuri300/features/thread/domain/thread_content_classifier.dart';
+import 'package:yuri300/features/thread/presentation/thread_detail_page.dart';
 
 class FavoriteShelfPage extends ConsumerStatefulWidget {
   const FavoriteShelfPage({super.key, this.isActive = true});

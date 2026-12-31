@@ -1,4 +1,4 @@
-import 'package:y300/features/favorites/domain/models/favorite_cache_models.dart';
+import 'package:yuri300/features/favorites/domain/models/favorite_cache_models.dart';
 
 /// Shared decoding for SQLite rows; no database access or workflow state.
 abstract final class FavoriteCacheRowMapper {

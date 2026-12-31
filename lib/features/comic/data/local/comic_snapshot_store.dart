@@ -1,11 +1,11 @@
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/comic/domain/repositories/comic_repository.dart';
-import 'package:y300/features/library_shared/domain/models/library_filter_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_sort_models.dart';
-import 'package:y300/features/library_shared/domain/services/library_shelf_query_utils.dart';
-import 'package:y300/features/library_shared/domain/services/library_cover_asset_factory.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/comic/domain/repositories/comic_repository.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_filter_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_sort_models.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_shelf_query_utils.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_cover_asset_factory.dart';
 
 class ComicSnapshotStore {
   ComicSnapshotStore(this._dbFuture);

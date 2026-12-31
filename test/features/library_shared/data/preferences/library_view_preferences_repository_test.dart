@@ -2,14 +2,14 @@ import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:y300/core/preferences/preference_keys.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
-import 'package:y300/features/library_shared/data/preferences/library_view_preferences_legacy_source.dart';
-import 'package:y300/features/library_shared/data/preferences/shared_preferences_library_view_preferences_repository.dart';
-import 'package:y300/features/library_shared/domain/models/library_filter_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_sort_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_view_preferences.dart';
+import 'package:yuri300/core/preferences/preference_keys.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
+import 'package:yuri300/features/library_shared/data/preferences/library_view_preferences_legacy_source.dart';
+import 'package:yuri300/features/library_shared/data/preferences/shared_preferences_library_view_preferences_repository.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_filter_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_sort_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_view_preferences.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

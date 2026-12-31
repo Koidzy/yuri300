@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_quill/flutter_quill.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_sticker_input.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_sticker_input.dart';
 
 /// Exercises the actual text-input connection of the compact Quill input.
 Future<void> enterMessageText(WidgetTester tester, String text) async {

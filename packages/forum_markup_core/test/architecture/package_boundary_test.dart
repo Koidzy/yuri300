@@ -69,14 +69,14 @@ import 'dart:collection'
 export 'composer_collapse_models.dart'
   if (dart.library.ui) 'package:flutter/widgets.dart';
 import 'package:dio/dio.dart';
-import 'package:y300/features/composer_shared/domain/models/app_model.dart';
+import 'package:yuri300/features/composer_shared/domain/models/app_model.dart';
 '''),
       {
         'dart:io',
         'dart:html',
         'package:flutter/widgets.dart',
         'package:dio/dio.dart',
-        'package:y300/features/composer_shared/domain/models/app_model.dart',
+        'package:yuri300/features/composer_shared/domain/models/app_model.dart',
       },
     );
   });
@@ -106,7 +106,7 @@ import '\u002e\u002e/escaped_source.dart';
 /* outer /* inner */ import 'dart:io'; */
 import 'dart:collection';
 import 'composer_collapse_models.dart';
-const example = """import 'package:y300/app.dart';""";
+const example = """import 'package:yuri300/app.dart';""";
 const rawExample = r"export 'package:dio/dio.dart';";
 '''),
       isEmpty,
@@ -201,7 +201,7 @@ List<String> _manifestViolations(String source) {
 }
 
 // Tokenize only what URI directives need; examples remain one string token.
-// This package test is self-contained and never reads Y300's test helpers.
+// This package test is self-contained and never reads Yuri300's test helpers.
 Iterable<String> _dependencyUris(String source) sync* {
   final tokenPattern = RegExp(
     r'//[^\r\n]*|'

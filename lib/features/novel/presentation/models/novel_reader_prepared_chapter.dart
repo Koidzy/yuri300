@@ -1,7 +1,7 @@
-import 'package:y300/features/novel/domain/models/novel_reader_marks.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_source_anchor_projection.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_legacy_markup_normalization.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_marks.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_source_anchor_projection.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_legacy_markup_normalization.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
 
 /// A visual chapter prepared by the HTML-first renderer.
 ///

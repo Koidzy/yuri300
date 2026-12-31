@@ -2,9 +2,9 @@ import 'package:flutter/material.dart';
 import '../../../test_support/localized_test_app.dart';
 import 'package:flutter_colorpicker/flutter_colorpicker.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/theme/app_theme.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_bbcode_source_editor.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/app/theme/app_theme.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_bbcode_source_editor.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 void main() {
   testWidgets(

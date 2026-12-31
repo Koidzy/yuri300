@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/comic/domain/models/comic_detail_models.dart';
-import 'package:y300/features/comic/domain/services/comic_episode_sequence.dart';
+import 'package:yuri300/features/comic/domain/models/comic_detail_models.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_sequence.dart';
 
 void main() {
   const sequence = ComicEpisodeSequence();

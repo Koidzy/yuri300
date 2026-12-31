@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:y300/app/settings/app_appearance_settings.dart';
+import 'package:yuri300/app/settings/app_appearance_settings.dart';
 
 const appSimplifiedLocale = Locale('zh');
 const appTraditionalLocale = Locale('zh', 'TW');

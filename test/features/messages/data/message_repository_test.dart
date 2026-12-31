@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client.dart' as forum;
-import 'package:y300/features/messages/data/message_repository_provider.dart';
+import 'package:yuri300/features/messages/data/message_repository_provider.dart';
 
 void main() {
   test('package-backed repository loads notifications and messages', () async {

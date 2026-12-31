@@ -1,6 +1,6 @@
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/novel/data/models/novel_models.dart';
-import 'package:y300/features/novel/domain/services/novel_reader_progress_policy.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/novel/data/models/novel_models.dart';
+import 'package:yuri300/features/novel/domain/services/novel_reader_progress_policy.dart';
 
 /// Projects recorded and live positions without changing their validity or
 /// treating a reader bootstrap snapshot as a newly recorded visit.

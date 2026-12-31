@@ -1,4 +1,4 @@
-﻿import 'package:y300/features/comic/domain/models/comic_models.dart';
+import 'package:yuri300/features/comic/domain/models/comic_models.dart';
 
 /// 漫画识别服务接口，后续可替换成更复杂策略。
 abstract class ComicDetector {

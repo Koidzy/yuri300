@@ -2,19 +2,19 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/features/novel/data/models/novel_models.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_marks.dart';
-import 'package:y300/features/novel/domain/services/novel_reader_progress_policy.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_page_fragment.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_pagination_key.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_pagination_plan.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_pagination_progress.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_prepared_chapter.dart';
-import 'package:y300/features/novel/presentation/services/novel_forum_html_render_theme_factory.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_display_resolvers.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_pagination_coordinator.dart';
-import 'package:y300/features/novel/presentation/widgets/novel_reader_html_paged_surface.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/novel/data/models/novel_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_marks.dart';
+import 'package:yuri300/features/novel/domain/services/novel_reader_progress_policy.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_page_fragment.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_pagination_key.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_pagination_plan.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_pagination_progress.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_prepared_chapter.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_forum_html_render_theme_factory.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_display_resolvers.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_pagination_coordinator.dart';
+import 'package:yuri300/features/novel/presentation/widgets/novel_reader_html_paged_surface.dart';
 
 import '../../../test_support/localized_test_app.dart';
 

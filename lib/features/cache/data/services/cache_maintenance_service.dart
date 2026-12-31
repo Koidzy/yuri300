@@ -1,12 +1,12 @@
-import 'package:y300/features/cache/domain/models/cache_maintenance_models.dart';
-import 'package:y300/features/cache/domain/models/cache_capacity_models.dart';
-import 'package:y300/features/cache/data/services/cache_budget_coordinator.dart';
-import 'package:y300/features/cache/domain/models/document_cache_models.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
-import 'package:y300/features/cache/domain/models/parsed_snapshot_cache_models.dart';
-import 'package:y300/features/cache/domain/services/protected_cover_cache_maintenance.dart';
-import 'package:y300/features/cache/domain/models/storage_usage_models.dart';
+import 'package:yuri300/features/cache/domain/models/cache_maintenance_models.dart';
+import 'package:yuri300/features/cache/domain/models/cache_capacity_models.dart';
+import 'package:yuri300/features/cache/data/services/cache_budget_coordinator.dart';
+import 'package:yuri300/features/cache/domain/models/document_cache_models.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/features/cache/domain/models/parsed_snapshot_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/protected_cover_cache_maintenance.dart';
+import 'package:yuri300/features/cache/domain/models/storage_usage_models.dart';
 
 class DefaultCacheMaintenanceService implements CacheMaintenanceService {
   DefaultCacheMaintenanceService({

@@ -1,7 +1,7 @@
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/thread/domain/models/thread_ui_feedback.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/services/localized_error_summary.dart';
+import 'package:yuri300/features/thread/domain/models/thread_ui_feedback.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/services/localized_error_summary.dart';
 
 /// Presentation-only mapping for thread UI text.
 ///

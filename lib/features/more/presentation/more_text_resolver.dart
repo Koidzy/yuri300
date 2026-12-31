@@ -1,12 +1,12 @@
-import 'package:y300/app/navigation/main_navigation_settings.dart';
-import 'package:y300/app/navigation/main_shell_destination_presentation.dart';
-import 'package:y300/app/settings/app_appearance_settings.dart';
-import 'package:y300/app/settings/app_ui_style_controller.dart';
-import 'package:y300/app/theme/app_theme_family.dart';
-import 'package:y300/features/cache/domain/models/storage_usage_models.dart';
-import 'package:y300/features/more/presentation/data_storage_controller.dart';
-import 'package:y300/features/storage/domain/storage_root_migration.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/app/navigation/main_navigation_settings.dart';
+import 'package:yuri300/app/navigation/main_shell_destination_presentation.dart';
+import 'package:yuri300/app/settings/app_appearance_settings.dart';
+import 'package:yuri300/app/settings/app_ui_style_controller.dart';
+import 'package:yuri300/app/theme/app_theme_family.dart';
+import 'package:yuri300/features/cache/domain/models/storage_usage_models.dart';
+import 'package:yuri300/features/more/presentation/data_storage_controller.dart';
+import 'package:yuri300/features/storage/domain/storage_root_migration.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 final class MoreTextResolver {
   const MoreTextResolver._();

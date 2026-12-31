@@ -1,5 +1,5 @@
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/features/cache/domain/models/storage_usage_models.dart';
+import 'package:yuri300/features/cache/domain/models/storage_usage_models.dart';
 
 /// Business owners supply the tables; row counts carry no physical DB bytes.
 class SqliteMetadataStorageAccountingAdapter

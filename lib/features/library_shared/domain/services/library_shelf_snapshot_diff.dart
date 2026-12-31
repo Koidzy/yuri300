@@ -1,4 +1,4 @@
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
 
 class LibraryShelfSnapshotDiff {
   const LibraryShelfSnapshotDiff({

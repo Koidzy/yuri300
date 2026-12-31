@@ -53,7 +53,7 @@ class ShelfPerfTrace {
 
   /// Separate from finish: preference persistence can outlive visible content.
   void snapshotReady() {
-    if (kReleaseMode || !const bool.fromEnvironment('Y300_COVER_TRACE')) return;
+    if (kReleaseMode || !const bool.fromEnvironment('Yuri300_COVER_TRACE')) return;
     developer.Timeline.instantSync(
       'LibraryCover.snapshotReady',
       arguments: <String, Object>{'elapsedUs': _total.elapsedMicroseconds},

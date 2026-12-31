@@ -1,7 +1,7 @@
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/novel/data/preferences/novel_reader_preferences_snapshot_codec.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_preferences.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/novel/data/preferences/novel_reader_preferences_snapshot_codec.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_preferences.dart';
 
 abstract interface class NovelReaderPreferencesLegacySource {
   Future<NovelReaderPreferences?> load();

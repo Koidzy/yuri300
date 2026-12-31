@@ -1,8 +1,8 @@
 import 'dart:convert';
 
-import 'package:y300/features/fonts/fonts.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_preferences.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_spacing.dart';
+import 'package:yuri300/features/fonts/fonts.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_preferences.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_spacing.dart';
 
 final class NovelReaderPreferencesSnapshotCodec {
   const NovelReaderPreferencesSnapshotCodec();

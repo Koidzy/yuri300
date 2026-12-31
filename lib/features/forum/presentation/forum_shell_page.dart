@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/forum/presentation/forum_home_page.dart';
+import 'package:yuri300/features/forum/presentation/forum_home_page.dart';
 
 /// The forum entry shares one UI across all client source profiles.
 class ForumShellPage extends StatelessWidget {

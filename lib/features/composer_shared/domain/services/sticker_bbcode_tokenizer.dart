@@ -1,10 +1,10 @@
-import 'package:y300/features/composer_shared/domain/models/sticker_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/sticker_models.dart';
 
 /// 把已知表情码替换成预览专用 BBCode 标签，渲染层据此映射图片资源。
 class StickerBbCodeTokenizer {
   const StickerBbCodeTokenizer();
 
-  static const String previewTag = 'y300sticker';
+  static const String previewTag = 'yuri300sticker';
 
   String encodeForPreview(String source, List<StickerItem> stickers) {
     if (source.isEmpty || stickers.isEmpty) {

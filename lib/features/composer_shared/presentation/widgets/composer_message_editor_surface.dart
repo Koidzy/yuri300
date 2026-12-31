@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_preview_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_insertion_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_preferences.dart';
-import 'package:y300/features/composer_shared/domain/models/sticker_models.dart';
-import 'package:y300/features/composer_shared/presentation/bbcode/forum_bbcode_renderer.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_bbcode_source_editor.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_quill_prototype_editor.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_toolbar_action.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_preview_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_insertion_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_preferences.dart';
+import 'package:yuri300/features/composer_shared/domain/models/sticker_models.dart';
+import 'package:yuri300/features/composer_shared/presentation/bbcode/forum_bbcode_renderer.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_bbcode_source_editor.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_quill_prototype_editor.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_toolbar_action.dart';
 
 /// Shared source/Quill editor surface composition.
 ///

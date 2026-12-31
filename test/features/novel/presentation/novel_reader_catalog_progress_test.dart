@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/data/models/novel_models.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_document.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_marks.dart';
-import 'package:y300/features/novel/domain/services/novel_reader_progress_policy.dart';
-import 'package:y300/features/novel/presentation/controllers/novel_reader_controller.dart';
-import 'package:y300/features/novel/presentation/novel_reader_page.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/novel/data/models/novel_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_document.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_marks.dart';
+import 'package:yuri300/features/novel/domain/services/novel_reader_progress_policy.dart';
+import 'package:yuri300/features/novel/presentation/controllers/novel_reader_controller.dart';
+import 'package:yuri300/features/novel/presentation/novel_reader_page.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 import '../../../test_support/localized_test_app.dart';
 

@@ -1,8 +1,8 @@
-import 'package:y300/features/novel/domain/models/novel_source_models.dart';
-import 'package:y300/features/novel/domain/services/novel_first_post_catalog_extractor.dart';
-import 'package:y300/features/novel/domain/services/novel_intro_section_extractor.dart';
+import 'package:yuri300/features/novel/domain/models/novel_source_models.dart';
+import 'package:yuri300/features/novel/domain/services/novel_first_post_catalog_extractor.dart';
+import 'package:yuri300/features/novel/domain/services/novel_intro_section_extractor.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/thread/domain/services/forum_post_image_source_collector.dart';
+import 'package:yuri300/features/thread/domain/services/forum_post_image_source_collector.dart';
 
 abstract interface class NovelSourceMetadataParser {
   NovelSourceMetadata parseFirstPost({

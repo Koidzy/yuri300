@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:y300/app/theme/app_component_theme_builder.dart';
-import 'package:y300/app/theme/app_theme_family.dart';
-import 'package:y300/app/theme/app_theme_palette.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/app/theme/forum_thread_badge_theme.dart';
+import 'package:yuri300/app/theme/app_component_theme_builder.dart';
+import 'package:yuri300/app/theme/app_theme_family.dart';
+import 'package:yuri300/app/theme/app_theme_palette.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/app/theme/forum_thread_badge_theme.dart';
 
-/// Y300 全局主题入口。
+/// Yuri300 全局主题入口。
 final class AppTheme {
   const AppTheme._();
 
@@ -106,8 +106,8 @@ final class AppTheme {
           standardForeground: palette.appBarForeground,
         ),
         palette.brightness == Brightness.dark
-            ? Y300ThemeExtension.dark(palette)
-            : Y300ThemeExtension.light(palette),
+            ? Yuri300ThemeExtension.dark(palette)
+            : Yuri300ThemeExtension.light(palette),
       ],
     );
   }

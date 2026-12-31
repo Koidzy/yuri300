@@ -1,6 +1,6 @@
-import 'package:y300/core/preferences/preference_keys.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
-import 'package:y300/features/storage/data/storage_location_repository.dart';
+import 'package:yuri300/core/preferences/preference_keys.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
+import 'package:yuri300/features/storage/data/storage_location_repository.dart';
 
 /// Settings facade for "More > Data and storage".
 ///

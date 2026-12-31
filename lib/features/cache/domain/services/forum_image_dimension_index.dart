@@ -1,10 +1,10 @@
 import 'dart:async';
 import 'dart:ui';
 
-import 'package:y300/features/cache/domain/models/forum_image_dimensions.dart';
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
-import 'package:y300/features/cache/domain/services/forum_image_request_resolver.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_dimensions.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_request_resolver.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
 
 abstract interface class ForumImageDimensionIndex {
   Future<ForumImageDimensions?> getBySpec(ForumImageLoadSpec spec);

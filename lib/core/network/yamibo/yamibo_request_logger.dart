@@ -1,7 +1,7 @@
 import 'package:dio/dio.dart';
 import 'package:logger/logger.dart';
-import 'package:y300/core/network/yamibo/yamibo_request_context.dart';
-import 'package:y300/core/network/yamibo/yamibo_uri_redactor.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_request_context.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_uri_redactor.dart';
 
 class YamiboRequestLogger {
   const YamiboRequestLogger({

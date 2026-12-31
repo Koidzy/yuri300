@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_detail_theme.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_detail_theme.dart';
 
 /// Host mapping keeps the thread card palette as the single native color source.
 extension ForumHtmlNativeThemeHostAdapter on ForumHtmlRenderThemeFactory {

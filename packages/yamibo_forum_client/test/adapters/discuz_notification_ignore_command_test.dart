@@ -49,14 +49,14 @@ void main() {
           'type': 'post',
           'id': '41',
           'inajax': '1',
-          'handlekey': 'y300_notice_ignore',
+          'handlekey': 'yuri300_notice_ignore',
         });
         expect(request.body, {
           'formhash': 'fixture-hash',
           'ignoresubmit': 'true',
           'authorid': author,
           'referer': _referer,
-          'handlekey': 'y300_notice_ignore',
+          'handlekey': 'yuri300_notice_ignore',
         });
         expect(formhash.calls, 1);
       },
@@ -68,7 +68,7 @@ void main() {
     () async {
       final invalid = [
         'do_success',
-        '<p>succeedhandle_y300_notice_ignore()</p>',
+        '<p>succeedhandle_yuri300_notice_ignore()</p>',
         _success(author: '21'),
         _success(type: 'friend'),
         _success(id: '42'),
@@ -78,8 +78,8 @@ void main() {
             .replaceAll('<script>', '<div>')
             .replaceAll('</script>', '</div>'),
         _success() + _success(),
-        '<script>var text = "succeedhandle_y300_notice_ignore(abc)";</script>',
-        '<script>succeedhandle_y300_notice_ignore(\'$_referer\', \'done\');</script>',
+        '<script>var text = "succeedhandle_yuri300_notice_ignore(abc)";</script>',
+        '<script>succeedhandle_yuri300_notice_ignore(\'$_referer\', \'done\');</script>',
       ];
       for (final body in invalid) {
         network.body = body;
@@ -108,7 +108,7 @@ void main() {
 
   test('explicit error callback is a safe rejection', () async {
     network.body =
-        '<root><![CDATA[<script>if(true){errorhandle_y300_notice_ignore(\'private payload\', {});}</script>]]></root>';
+        '<root><![CDATA[<script>if(true){errorhandle_yuri300_notice_ignore(\'private payload\', {});}</script>]]></root>';
     final result = await command.execute(_submission());
     expect(result, isA<DataCommandRejected<ForumNotificationIgnoreReceipt>>());
     expect(
@@ -251,7 +251,7 @@ String _success({
   String id = '41',
   String type = 'post',
   String author = '20',
-  String handle = 'y300_notice_ignore',
+  String handle = 'yuri300_notice_ignore',
   String forward = _referer,
 }) =>
     '<root><![CDATA[<script>if(typeof succeedhandle_$handle==\'function\'){succeedhandle_$handle(\'$forward\', \'done\', {\'id\':\'$id\',\'type\':\'$type\',\'uid\':\'$author\'});}</script>]]></root>';

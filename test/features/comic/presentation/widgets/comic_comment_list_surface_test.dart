@@ -2,11 +2,11 @@ import 'package:flutter/material.dart';
 import '../../../../test_support/localized_test_app.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/comic/domain/models/comic_comment_models.dart';
-import 'package:y300/features/comic/presentation/comic_comment_content_projection.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
-import 'package:y300/features/comic/presentation/widgets/comic_comment_card.dart';
-import 'package:y300/features/comic/presentation/widgets/comic_comment_list_surface.dart';
+import 'package:yuri300/features/comic/domain/models/comic_comment_models.dart';
+import 'package:yuri300/features/comic/presentation/comic_comment_content_projection.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/features/comic/presentation/widgets/comic_comment_card.dart';
+import 'package:yuri300/features/comic/presentation/widgets/comic_comment_list_surface.dart';
 
 void main() {
   testWidgets('shows loading, empty and failure states', (tester) async {

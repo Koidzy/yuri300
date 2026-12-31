@@ -5,11 +5,11 @@ import 'dart:ui' as ui;
 
 import 'package:flutter_cache_manager/flutter_cache_manager.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/cache/data/providers/image_cache_directory_provider.dart';
-import 'package:y300/features/cache/data/repositories/image_cache_repository.dart';
-import 'package:y300/features/cache/data/services/long_term_image_revalidator.dart';
-import 'package:y300/features/cache/domain/models/cache_capacity_models.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_directory_provider.dart';
+import 'package:yuri300/features/cache/data/repositories/image_cache_repository.dart';
+import 'package:yuri300/features/cache/data/services/long_term_image_revalidator.dart';
+import 'package:yuri300/features/cache/domain/models/cache_capacity_models.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
 
 const _request = ImageCacheRequest(
   cacheKey: 'account:42',

@@ -1,10 +1,10 @@
 import 'dart:math';
 
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/favorites/domain/models/favorite_cache_models.dart';
-import 'package:y300/features/favorites/data/repositories/local/favorite_cache_row_mapper.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/favorites/domain/models/favorite_cache_models.dart';
+import 'package:yuri300/features/favorites/data/repositories/local/favorite_cache_row_mapper.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
 
 /// Owns category assignment, visibility and category write transactions.
 class FavoriteCategoryStore {

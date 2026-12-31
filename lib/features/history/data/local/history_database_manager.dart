@@ -1,7 +1,7 @@
 import 'dart:async';
 
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/features/history/data/local/history_local_db.dart';
+import 'package:yuri300/features/history/data/local/history_local_db.dart';
 
 typedef HistoryDatabaseOpener = Future<Database> Function(String databaseName);
 typedef HistoryDatabaseDeleter = Future<void> Function(String databaseName);

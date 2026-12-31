@@ -1,4 +1,4 @@
-import 'package:y300/features/content_rendering_shared/domain/models/forum_html_reader_preferences.dart';
+import 'package:yuri300/features/content_rendering_shared/domain/models/forum_html_reader_preferences.dart';
 import 'package:forum_content_renderer/forum_content_renderer.dart';
 
 abstract interface class ForumHtmlRenderPreparer {

@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/composer_shared/presentation/bbcode/composer_bbcode_command.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_bbcode_color_picker_sheet.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_link_sheet.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_toolbar_action.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/composer_shared/presentation/bbcode/composer_bbcode_command.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_bbcode_color_picker_sheet.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_link_sheet.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_toolbar_action.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 class ComposerBbCodeToolbar extends StatelessWidget {
   const ComposerBbCodeToolbar({

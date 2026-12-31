@@ -1,6 +1,6 @@
-import 'package:y300/features/reader_shared/domain/rich_text/document/rich_document.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/document/rich_document.dart';
 
-export 'package:y300/features/reader_shared/domain/rich_text/document/rich_document.dart';
+export 'package:yuri300/features/reader_shared/domain/rich_text/document/rich_document.dart';
 
 /// Lightweight tap payload for a novel reader link. The reader opens an in-app
 /// thread when [tid] is present, otherwise falls back to launching [url].

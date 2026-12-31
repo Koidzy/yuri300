@@ -1,10 +1,10 @@
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/novel/data/models/novel_source_catalog_json_codec.dart';
-import 'package:y300/features/novel/data/repositories/local/novel_source_metadata_writer.dart';
-import 'package:y300/features/novel/domain/models/novel_chapter_sync_models.dart';
-import 'package:y300/features/novel/domain/models/novel_source_models.dart';
-import 'package:y300/features/novel/domain/repositories/novel_source_state_repository.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/novel/data/models/novel_source_catalog_json_codec.dart';
+import 'package:yuri300/features/novel/data/repositories/local/novel_source_metadata_writer.dart';
+import 'package:yuri300/features/novel/domain/models/novel_chapter_sync_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_source_models.dart';
+import 'package:yuri300/features/novel/domain/repositories/novel_source_state_repository.dart';
 
 class SqfliteNovelSourceStateRepository implements NovelSourceStateRepository {
   const SqfliteNovelSourceStateRepository(

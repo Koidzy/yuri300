@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_quill/flutter_quill.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_insertion_models.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_bbcode_codec.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_quill_prototype_editor.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_insertion_models.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_bbcode_codec.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_quill_prototype_editor.dart';
 
 import '../../../test_support/localized_test_app.dart';
 

@@ -1,10 +1,10 @@
 import 'dart:math';
 
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/library_shared/domain/repositories/library_state_repository.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_state_models.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/library_shared/domain/repositories/library_state_repository.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_state_models.dart';
 
 /// 基于 SQLite 的统一状态仓储实现。
 class LocalLibraryStateRepository

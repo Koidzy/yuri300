@@ -1,6 +1,6 @@
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/thread/presentation/models/thread_post_load_state.dart';
-import 'package:y300/features/thread/presentation/models/thread_post_loading_content.dart';
+import 'package:yuri300/features/thread/presentation/models/thread_post_load_state.dart';
+import 'package:yuri300/features/thread/presentation/models/thread_post_loading_content.dart';
 
 typedef ThreadPostCommentsRead =
     DataReadResult<ThreadPostCommentsPage, ThreadPostCommentsReadCapabilities>;

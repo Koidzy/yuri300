@@ -1,6 +1,6 @@
 import 'dart:ui';
 
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
 
 enum ForumImageDimensionSource {
   htmlAttribute,

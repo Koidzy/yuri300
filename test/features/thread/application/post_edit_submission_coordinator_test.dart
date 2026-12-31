@@ -2,8 +2,8 @@ import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/thread/application/post_edit_submission_coordinator.dart';
-import 'package:y300/features/thread/domain/models/post_edit_submission_attempt.dart';
+import 'package:yuri300/features/thread/application/post_edit_submission_coordinator.dart';
+import 'package:yuri300/features/thread/domain/models/post_edit_submission_attempt.dart';
 
 import '../test_support/post_edit_test_support.dart';
 

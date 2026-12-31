@@ -1,7 +1,7 @@
 import 'package:fake_async/fake_async.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/application/novel_reading_session_coordinator.dart';
-import 'package:y300/features/novel/domain/models/novel_reading_session.dart';
+import 'package:yuri300/features/novel/application/novel_reading_session_coordinator.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reading_session.dart';
 
 void main() {
   group('producer leases', () {

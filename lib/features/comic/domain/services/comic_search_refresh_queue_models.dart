@@ -1,5 +1,5 @@
-import 'package:y300/features/comic/domain/services/comic_episode_refresh_service.dart';
-import 'package:y300/features/search/domain/services/forum_search_timing_policy.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_refresh_service.dart';
+import 'package:yuri300/features/search/domain/services/forum_search_timing_policy.dart';
 
 enum ComicSearchRefreshQueueStatus { pending, running, completed, failed }
 

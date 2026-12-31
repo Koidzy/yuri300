@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:y300/shared/widgets/shelf/shelf_theme_palette.dart';
+import 'package:yuri300/shared/widgets/shelf/shelf_theme_palette.dart';
 
 /// 通用固定槽位分页头。
 ///

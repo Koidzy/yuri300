@@ -6,14 +6,14 @@ import 'package:flutter_quill/flutter_quill.dart';
 import 'package:flutter_quill/quill_delta.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
-import 'package:y300/features/composer_shared/data/providers/composer_providers.dart';
-import 'package:y300/features/composer_shared/data/repositories/sticker_picker_preferences_repository.dart';
-import 'package:y300/features/composer_shared/domain/models/sticker_models.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_sticker_image_cache_loader.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_embeds.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_sticker_input.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/features/composer_shared/data/providers/composer_providers.dart';
+import 'package:yuri300/features/composer_shared/data/repositories/sticker_picker_preferences_repository.dart';
+import 'package:yuri300/features/composer_shared/domain/models/sticker_models.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_sticker_image_cache_loader.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_embeds.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_sticker_input.dart';
 
 import '../../../test_support/localized_test_app.dart';
 

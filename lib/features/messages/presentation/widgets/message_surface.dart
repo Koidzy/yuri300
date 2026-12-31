@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/shared/widgets/forum_native_surface.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/shared/widgets/forum_native_surface.dart';
 
 /// Message surfaces follow forum cards without adding Material's own elevation.
 class MessageSurface extends StatelessWidget {
@@ -19,7 +19,7 @@ class MessageSurface extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final palette = Theme.of(context).y300NativeContent;
+    final palette = Theme.of(context).yuri300NativeContent;
     return DecoratedBox(
       decoration: BoxDecoration(
         borderRadius: borderRadius,

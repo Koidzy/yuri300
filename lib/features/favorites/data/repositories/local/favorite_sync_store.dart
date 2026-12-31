@@ -1,8 +1,8 @@
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/favorites/domain/models/favorite_cache_models.dart';
-import 'package:y300/features/favorites/data/repositories/local/favorite_cache_row_mapper.dart';
-import 'package:y300/features/thread/domain/thread_content_classifier.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/favorites/domain/models/favorite_cache_models.dart';
+import 'package:yuri300/features/favorites/data/repositories/local/favorite_cache_row_mapper.dart';
+import 'package:yuri300/features/thread/domain/thread_content_classifier.dart';
 
 /// Owns favorite thread and sync-state persistence on the shared connection.
 class FavoriteSyncStore {

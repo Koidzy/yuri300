@@ -1,27 +1,27 @@
 import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/composer_shared/application/composer_draft_coordinator.dart';
-import 'package:y300/features/composer_shared/application/composer_upload_session.dart';
-import 'package:y300/features/composer_shared/data/services/composer_image_picker.dart';
-import 'package:y300/features/composer_shared/data/services/composer_upload_cache_storage.dart';
-import 'package:y300/features/composer_shared/data/providers/composer_providers.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_draft_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_draft_attachment_verification_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_insertion_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_failure_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_kind.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_preferences.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_attach_bbcode_service.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_draft_attachment_sanitizer.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_draft_attachment_verification_service.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_image_upload_coordinator.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_message_insertion_service.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_message_revision_tracker.dart';
-import 'package:y300/features/composer_shared/presentation/controllers/composer_state_base.dart';
-import 'package:y300/features/composer_shared/presentation/controllers/composer_state_patch.dart';
-import 'package:y300/features/composer_shared/presentation/controllers/composer_submission_outcome.dart';
+import 'package:yuri300/features/composer_shared/application/composer_draft_coordinator.dart';
+import 'package:yuri300/features/composer_shared/application/composer_upload_session.dart';
+import 'package:yuri300/features/composer_shared/data/services/composer_image_picker.dart';
+import 'package:yuri300/features/composer_shared/data/services/composer_upload_cache_storage.dart';
+import 'package:yuri300/features/composer_shared/data/providers/composer_providers.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_draft_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_draft_attachment_verification_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_insertion_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_failure_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_kind.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_preferences.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_attach_bbcode_service.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_draft_attachment_sanitizer.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_draft_attachment_verification_service.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_image_upload_coordinator.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_message_insertion_service.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_message_revision_tracker.dart';
+import 'package:yuri300/features/composer_shared/presentation/controllers/composer_state_base.dart';
+import 'package:yuri300/features/composer_shared/presentation/controllers/composer_state_patch.dart';
+import 'package:yuri300/features/composer_shared/presentation/controllers/composer_submission_outcome.dart';
 
 /// 编辑器（回复 / 发帖）共用的模板方法基类。
 ///

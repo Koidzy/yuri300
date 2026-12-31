@@ -1,10 +1,10 @@
-import 'package:y300/features/novel/data/models/novel_models.dart';
+import 'package:yuri300/features/novel/data/models/novel_models.dart';
 
-import 'package:y300/features/library_shared/domain/models/library_filter_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_sort_models.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_marks.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_anchor_format.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_filter_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_sort_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_marks.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_anchor_format.dart';
 
 /// 小说仓储：封装小说书架、章节、正文与阅读业务状态。
 abstract class NovelRepository {

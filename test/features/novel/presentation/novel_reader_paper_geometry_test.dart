@@ -1,7 +1,7 @@
 import 'dart:ui';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_paper_geometry.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_paper_geometry.dart';
 
 void main() {
   test('the flat endpoint preserves front UVs and has no back face', () {

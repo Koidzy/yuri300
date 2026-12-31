@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import '../../test_support/localized_test_app.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/shared/widgets/native_page_dropdown_button.dart';
+import 'package:yuri300/shared/widgets/native_page_dropdown_button.dart';
 
 void main() {
   testWidgets('opens near the current page and lazily builds page rows', (

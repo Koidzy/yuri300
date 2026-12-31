@@ -1,6 +1,6 @@
 import 'dart:convert';
 
-import 'package:y300/features/novel/domain/models/novel_source_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_source_models.dart';
 
 class NovelSourceCatalogJsonCodec {
   const NovelSourceCatalogJsonCodec();

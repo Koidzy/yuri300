@@ -1,6 +1,6 @@
 # Contributing
 
-`yamibo_forum_client` is a pure-Dart protocol package. Changes must preserve its source-neutral contracts, fail-closed semantics, and independence from Y300 and Flutter.
+`yamibo_forum_client` is a pure-Dart protocol package. Changes must preserve its source-neutral contracts, fail-closed semantics, and independence from Yuri300 and Flutter.
 
 ## Before changing a protocol
 

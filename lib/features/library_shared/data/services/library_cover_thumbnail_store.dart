@@ -5,7 +5,7 @@ import 'dart:typed_data';
 
 import 'package:crypto/crypto.dart';
 import 'package:path/path.dart' as p;
-import 'package:y300/features/library_shared/domain/models/library_cover_asset.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_cover_asset.dart';
 
 /// A derived image identity, deliberately independent of URLs and local paths.
 class LibraryCoverThumbnailKey {

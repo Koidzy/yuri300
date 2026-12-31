@@ -1,4 +1,4 @@
-import 'package:y300/features/novel/domain/services/novel_chapter_title_candidate_extractor.dart';
+import 'package:yuri300/features/novel/domain/services/novel_chapter_title_candidate_extractor.dart';
 
 /// 从首楼 message 中按"簡介→目录"标记法抽取小说简介。
 ///

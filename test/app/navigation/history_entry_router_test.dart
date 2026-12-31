@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import '../../test_support/localized_test_app.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/navigation/history_entry_router.dart';
-import 'package:y300/features/history/domain/models/blog_history_target.dart';
-import 'package:y300/features/history/domain/models/history_models.dart';
-import 'package:y300/features/profile/presentation/profile_blog_page.dart';
+import 'package:yuri300/app/navigation/history_entry_router.dart';
+import 'package:yuri300/features/history/domain/models/blog_history_target.dart';
+import 'package:yuri300/features/history/domain/models/history_models.dart';
+import 'package:yuri300/features/profile/presentation/profile_blog_page.dart';
 
 void main() {
   testWidgets('opens thread identity and saved page in the shared native UI', (

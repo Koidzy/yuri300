@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/favorites/data/services/favorite_sync_progress.dart';
-import 'package:y300/features/favorites/domain/services/favorite_parse_service.dart';
+import 'package:yuri300/features/favorites/data/services/favorite_sync_progress.dart';
+import 'package:yuri300/features/favorites/domain/services/favorite_parse_service.dart';
 
 void main() {
   test('an active detail keeps its title while the directory waits and resumes its own phase afterwards', () {

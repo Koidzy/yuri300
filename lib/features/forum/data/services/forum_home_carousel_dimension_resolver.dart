@@ -1,10 +1,10 @@
 import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:y300/core/config/technical_storage_keys.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
-import 'package:y300/features/cache/domain/services/forum_image_dimension_index.dart';
-import 'package:y300/features/forum/domain/services/forum_chrome_image_adapter.dart';
+import 'package:yuri300/core/config/technical_storage_keys.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_dimension_index.dart';
+import 'package:yuri300/features/forum/domain/services/forum_chrome_image_adapter.dart';
 
 /// Restores App-owned carousel layout metadata without performing a network
 /// request. The dimension index prefers the current cache key, then the latest

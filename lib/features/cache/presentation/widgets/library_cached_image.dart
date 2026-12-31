@@ -4,12 +4,12 @@ import 'dart:io' as io;
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/core/media/image_display_provider.dart';
-import 'package:y300/core/media/image_downscale_policy.dart';
-import 'package:y300/core/network/site_url_resolver.dart';
-import 'package:y300/features/image_loading/data/app_image_providers.dart';
-import 'package:y300/shared/widgets/forum_default_avatar.dart';
-import 'package:y300/shared/widgets/image_first_frame_transition.dart';
+import 'package:yuri300/core/media/image_display_provider.dart';
+import 'package:yuri300/core/media/image_downscale_policy.dart';
+import 'package:yuri300/core/network/site_url_resolver.dart';
+import 'package:yuri300/features/image_loading/data/app_image_providers.dart';
+import 'package:yuri300/shared/widgets/forum_default_avatar.dart';
+import 'package:yuri300/shared/widgets/image_first_frame_transition.dart';
 
 enum LibraryImageFrameSource { localFile, remote, override }
 

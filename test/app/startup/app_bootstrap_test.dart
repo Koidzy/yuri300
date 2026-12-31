@@ -2,18 +2,18 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:y300/app/localization/app_locale_resolution.dart';
-import 'package:y300/app/settings/app_appearance_controller.dart';
-import 'package:y300/app/settings/app_appearance_settings.dart';
-import 'package:y300/app/settings/app_ui_style_controller.dart';
-import 'package:y300/app/startup/app_bootstrap.dart';
-import 'package:y300/app/theme/app_theme_family.dart';
-import 'package:y300/app/theme/app_theme_palette.dart';
-import 'package:y300/app/y300_app.dart';
-import 'package:y300/core/preferences/preference_key.dart';
-import 'package:y300/core/preferences/preference_keys.dart';
-import 'package:y300/core/preferences/preferences_providers.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
+import 'package:yuri300/app/localization/app_locale_resolution.dart';
+import 'package:yuri300/app/settings/app_appearance_controller.dart';
+import 'package:yuri300/app/settings/app_appearance_settings.dart';
+import 'package:yuri300/app/settings/app_ui_style_controller.dart';
+import 'package:yuri300/app/startup/app_bootstrap.dart';
+import 'package:yuri300/app/theme/app_theme_family.dart';
+import 'package:yuri300/app/theme/app_theme_palette.dart';
+import 'package:yuri300/app/yuri300_app.dart';
+import 'package:yuri300/core/preferences/preference_key.dart';
+import 'package:yuri300/core/preferences/preference_keys.dart';
+import 'package:yuri300/core/preferences/preferences_providers.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
 
 void main() {
   setUp(() => SharedPreferences.setMockInitialValues({}));
@@ -255,7 +255,7 @@ Map<String, Object> _savedAppearance() => {
 Widget _app(
   List<_AppearanceFrame> frames, {
   ValueChanged<ProviderContainer>? onContainer,
-}) => Y300App(
+}) => Yuri300App(
   home: Builder(
     builder: (context) {
       onContainer?.call(ProviderScope.containerOf(context));

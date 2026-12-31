@@ -3,9 +3,9 @@ import 'dart:async';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/core/clipboard/clipboard_providers.dart';
-import 'package:y300/core/clipboard/self_copy_fingerprint_registry.dart';
-import 'package:y300/core/network/yamibo_forum_transport_providers.dart';
+import 'package:yuri300/core/clipboard/clipboard_providers.dart';
+import 'package:yuri300/core/clipboard/self_copy_fingerprint_registry.dart';
+import 'package:yuri300/core/network/yamibo_forum_transport_providers.dart';
 
 import 'forum_clipboard_coordinator.dart';
 import 'forum_clipboard_route_observer.dart';

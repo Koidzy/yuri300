@@ -81,7 +81,7 @@ void main() {
           'lib/features/thread/presentation/new_adapter.dart',
           '''
 import '$_publicEntry' show ComposerCollapseDocumentParser;
-import 'package:y300/features/composer_shared/domain/services/composer_attach_bbcode_service.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_attach_bbcode_service.dart';
 export '../controllers/thread_detail_state.dart';
 ''',
         ),
@@ -113,7 +113,7 @@ export '$_publicEntry'
     expect(
       _forbiddenTargets(source, '''
 import './composer_attach_bbcode_grammar.dart';
-export 'package:y300/features/composer_shared/domain/services/composer_attach_bbcode_grammar.dart';
+export 'package:yuri300/features/composer_shared/domain/services/composer_attach_bbcode_grammar.dart';
 import '../models/composer_collapse_models.dart';
 import '../../../../../packages/forum_markup_core/lib/src/composer_collapse_models.dart';
 export '../../../../../packages/forum_markup_core/lib/forum_markup_core.dart';
@@ -144,7 +144,7 @@ import '../lib/src/composer_collapse_models.dart';
 export '$_publicEntry'
   if (dart.library.io) 'package:forum_markup_core/src/composer_attach_bbcode_grammar.dart';
 import '../../../test/root_fixture.dart';
-import 'package:y300/app.dart';
+import 'package:yuri300/app.dart';
 import 'package:flutter_test/flutter_test.dart';
 '''),
       {
@@ -165,7 +165,7 @@ import 'package:flutter_test/flutter_test.dart';
 /* nested /* export 'package:forum_markup_core/other.dart'; */ comment */
 import '$_publicEntry';
 const example = """
-import 'package:y300/features/composer_shared/domain/models/composer_collapse_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_collapse_models.dart';
 """;
 const rawExample = r"export 'package:forum_markup_core/src/private.dart';";
 '''),

@@ -1,10 +1,10 @@
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/novel/domain/models/novel_source_models.dart';
-import 'package:y300/features/novel/domain/models/novel_thread_models.dart';
-import 'package:y300/features/novel/domain/repositories/novel_source_metadata_repository.dart';
-import 'package:y300/features/novel/domain/services/novel_source_metadata_parser.dart';
-import 'package:y300/features/novel/domain/services/novel_source_metadata_recovery_service.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/novel/domain/models/novel_source_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_thread_models.dart';
+import 'package:yuri300/features/novel/domain/repositories/novel_source_metadata_repository.dart';
+import 'package:yuri300/features/novel/domain/services/novel_source_metadata_parser.dart';
+import 'package:yuri300/features/novel/domain/services/novel_source_metadata_recovery_service.dart';
 
 class DefaultNovelSourceMetadataRecoveryService
     implements NovelSourceMetadataRecoveryService {

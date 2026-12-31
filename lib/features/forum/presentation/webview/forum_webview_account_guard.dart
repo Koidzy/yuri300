@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/auth/application/auth_session_controller.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/auth/application/auth_session_controller.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 /// A form opened for one actor must not survive an account switch. Replacing
 /// the child disposes its platform view instead of covering a live old form.

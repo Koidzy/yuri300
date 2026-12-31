@@ -48,8 +48,8 @@ import 'dart:ui';
 import '../../data/repositories/thread_post_ratings_repository.dart';
 import '../thread_detail_controller.dart';
 import '../thread_detail_state.dart';
-import 'package:y300/core/network/yamibo_forum_client_provider.dart';
-import 'package:y300/features/auth/application/auth_session_controller.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_provider.dart';
+import 'package:yuri300/features/auth/application/auth_session_controller.dart';
 '''),
           hasLength(8),
         );
@@ -57,7 +57,7 @@ import 'package:y300/features/auth/application/auth_session_controller.dart';
           _violations(source, '''
 import 'dart:async';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/core/network/api_result.dart';
+import 'package:yuri300/core/network/api_result.dart';
 import '../models/thread_post_load_state.dart';
 import '../../domain/models/thread_post_rating_details.dart';
 '''),
@@ -70,8 +70,8 @@ import '../../domain/models/thread_post_rating_details.dart';
   test('other features cannot import private loading objects', () {
     expect(
       _violations('lib/features/novel/presentation/future_page.dart', '''
-import 'package:y300/features/thread/presentation/services/thread_post_ratings_loader.dart';
-import 'package:y300/features/thread/presentation/services/thread_post_comments_loader.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_post_ratings_loader.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_post_comments_loader.dart';
 '''),
       hasLength(2),
     );

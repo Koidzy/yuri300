@@ -4,9 +4,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/core/clipboard/clipboard_text_writer.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/widgets/forum_content_selection_copy_page.dart';
+import 'package:yuri300/core/clipboard/clipboard_text_writer.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/widgets/forum_content_selection_copy_page.dart';
 
 import '../../test_support/localized_test_app.dart';
 

@@ -1,8 +1,8 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_quill/flutter_quill.dart';
-import 'package:y300/features/profile/presentation/blog/blog_quill_html_codec.dart';
-import 'package:y300/features/profile/presentation/blog/blog_rich_text_clipboard.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_quill_html_codec.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_rich_text_clipboard.dart';
 
 /// Keeps the server HTML exact until an actual document edit occurs.
 final class BlogRichTextController {

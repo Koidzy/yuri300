@@ -1,8 +1,8 @@
 import 'package:flutter/foundation.dart';
-import 'package:y300/features/favorites/data/services/favorite_sync_service.dart';
-import 'package:y300/features/library_shared/domain/contracts/shelf_module_adapter.dart';
-import 'package:y300/features/library_shared/domain/services/library_shelf_refresh_bus.dart';
-import 'package:y300/features/library_shared/domain/services/library_task_notification_service.dart';
+import 'package:yuri300/features/favorites/data/services/favorite_sync_service.dart';
+import 'package:yuri300/features/library_shared/domain/contracts/shelf_module_adapter.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_shelf_refresh_bus.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_task_notification_service.dart';
 
 class FavoriteSyncShelfTaskProgressListenable extends ChangeNotifier
     implements ValueListenable<LibraryShelfTaskProgress?> {

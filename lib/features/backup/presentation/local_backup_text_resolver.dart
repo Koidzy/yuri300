@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/backup/domain/models/local_backup_models.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/backup/domain/models/local_backup_models.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 abstract final class LocalBackupTextResolver {
   static String failure(AppLocalizations l10n, LocalBackupFailureCode code) {

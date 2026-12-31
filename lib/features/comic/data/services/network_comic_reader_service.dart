@@ -1,10 +1,10 @@
 import 'package:flutter_cache_manager/flutter_cache_manager.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/core/network/site_url_resolver.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
-import 'package:y300/features/comic/domain/services/comic_episode_images_fetch_result.dart';
-import 'package:y300/features/comic/domain/services/comic_reader_service.dart';
+import 'package:yuri300/core/network/site_url_resolver.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_images_fetch_result.dart';
+import 'package:yuri300/features/comic/domain/services/comic_reader_service.dart';
 
 class NetworkComicReaderService implements ComicReaderService {
   NetworkComicReaderService({

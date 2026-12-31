@@ -1,11 +1,11 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:y300/core/preferences/preference_key_names.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/features/content_rendering_shared/data/repositories/shared_prefs_forum_html_reader_preferences_repository.dart';
-import 'package:y300/features/fonts/fonts.dart' show FontIdentity;
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/typography/rich_text_typography.dart';
+import 'package:yuri300/core/preferences/preference_key_names.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/content_rendering_shared/data/repositories/shared_prefs_forum_html_reader_preferences_repository.dart';
+import 'package:yuri300/features/fonts/fonts.dart' show FontIdentity;
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/typography/rich_text_typography.dart';
 
 void main() {
   final fontId = 'a' * 64;
@@ -85,7 +85,7 @@ void main() {
 
   for (final raw in <Object>[
     'serif',
-    'Y300ImportedFont_${'a' * 64}',
+    'Yuri300ImportedFont_${'a' * 64}',
     '../font.ttf',
     r'C:\Downloads\font.otf',
     'A' * 64,
@@ -116,7 +116,7 @@ void main() {
   test('saving an invalid font normalizes only the font choice', () async {
     SharedPreferences.setMockInitialValues(<String, Object>{});
     final choice = ForumHtmlReaderPreferences.defaults().copyWith(
-      fontFamily: 'Y300ImportedFont_$fontId',
+      fontFamily: 'Yuri300ImportedFont_$fontId',
       preserveAuthorFontSize: false,
       conversionMode: TextConversionMode.toTraditional,
     );

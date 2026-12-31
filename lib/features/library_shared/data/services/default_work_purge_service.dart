@@ -1,7 +1,7 @@
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/services/work_purge_service.dart';
-import 'package:y300/features/thread/domain/thread_content_classifier.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/services/work_purge_service.dart';
+import 'package:yuri300/features/thread/domain/thread_content_classifier.dart';
 
 typedef ComicWorkPurger = Future<void> Function({required String comicId});
 typedef NovelWorkPurger = Future<void> Function({required String novelId});

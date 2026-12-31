@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/thread/domain/models/thread_favorite_models.dart';
-import 'package:y300/features/thread/domain/services/thread_favorite_action_service.dart';
+import 'package:yuri300/features/thread/domain/models/thread_favorite_models.dart';
+import 'package:yuri300/features/thread/domain/services/thread_favorite_action_service.dart';
 
 import '../../../../support/favorite_command_test_support.dart';
 

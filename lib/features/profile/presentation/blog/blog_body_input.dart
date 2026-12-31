@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_quill/flutter_quill.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/profile/presentation/blog/blog_rich_text_controller.dart';
-import 'package:y300/features/profile/presentation/blog/blog_rich_text_embeds.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_rich_text_controller.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_rich_text_embeds.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 class BlogBodyInput extends StatelessWidget {
   const BlogBodyInput({
@@ -21,7 +21,7 @@ class BlogBodyInput extends StatelessWidget {
   final int minLines;
   @override
   Widget build(BuildContext context) {
-    final native = Theme.of(context).y300NativeContent;
+    final native = Theme.of(context).yuri300NativeContent;
     controller.quill.readOnly = !enabled || readOnly;
     DefaultTextBlockStyle style(Color color) => DefaultTextBlockStyle(
       Theme.of(

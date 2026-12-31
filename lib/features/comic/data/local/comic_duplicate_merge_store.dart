@@ -2,13 +2,13 @@ import 'dart:async';
 import 'dart:io' as io;
 
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/features/comic/domain/repositories/comic_repository.dart';
-import 'package:y300/features/comic/data/local/comic_cover_store.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/comic/data/local/comic_local_models.dart';
-import 'package:y300/features/comic/domain/services/comic_duplicate_metadata_matcher.dart';
-import 'package:y300/features/library_shared/data/services/library_cover_store.dart';
-import 'package:y300/features/library_shared/domain/models/library_cover_asset.dart';
+import 'package:yuri300/features/comic/domain/repositories/comic_repository.dart';
+import 'package:yuri300/features/comic/data/local/comic_cover_store.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/comic/data/local/comic_local_models.dart';
+import 'package:yuri300/features/comic/domain/services/comic_duplicate_metadata_matcher.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_store.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_cover_asset.dart';
 
 class ComicDuplicateMergeStore {
   ComicDuplicateMergeStore(

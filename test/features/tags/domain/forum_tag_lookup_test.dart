@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/tags/domain/forum_tag_lookup.dart';
-import 'package:y300/features/tags/domain/forum_tag_models.dart';
+import 'package:yuri300/features/tags/domain/forum_tag_lookup.dart';
+import 'package:yuri300/features/tags/domain/forum_tag_models.dart';
 
 void main() {
   test('ForumTagLookup finds tag name by fid and typeid', () {

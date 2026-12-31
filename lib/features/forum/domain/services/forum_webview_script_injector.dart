@@ -1,7 +1,7 @@
 import 'dart:convert';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/forum/domain/models/forum_webview_visual_policy_models.dart';
+import 'package:yuri300/features/forum/domain/models/forum_webview_visual_policy_models.dart';
 
 final forumWebViewScriptInjectorProvider = Provider<ForumWebViewScriptInjector>(
   (ref) {
@@ -25,7 +25,7 @@ abstract class ForumWebViewScriptTarget {
 class DefaultForumWebViewScriptInjector implements ForumWebViewScriptInjector {
   const DefaultForumWebViewScriptInjector();
 
-  static const String _styleElementId = 'y300-forum-webview-late-style';
+  static const String _styleElementId = 'yuri300-forum-webview-late-style';
 
   @override
   String cleanupScriptForPolicy(ForumWebViewVisualPolicy visualPolicy) {

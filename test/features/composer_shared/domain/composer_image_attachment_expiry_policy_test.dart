@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_image_attachment_expiry_policy.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_image_attachment_expiry_policy.dart';
 
 void main() {
   group('ComposerImageAttachmentExpiryPolicy', () {

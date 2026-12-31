@@ -1,5 +1,5 @@
-import 'package:y300/features/library_shared/domain/services/shelf_category_assign_use_case.dart';
-import 'package:y300/features/novel/data/repositories/novel_repository.dart';
+import 'package:yuri300/features/library_shared/domain/services/shelf_category_assign_use_case.dart';
+import 'package:yuri300/features/novel/data/repositories/novel_repository.dart';
 
 class DefaultNovelShelfCategoryAssignUseCase
     implements ShelfCategoryAssignUseCase {

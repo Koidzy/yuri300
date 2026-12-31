@@ -1,10 +1,10 @@
 import 'dart:async';
 
-import 'package:y300/features/library_shared/data/services/library_cover_legacy_thumbnail_cleanup.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_legacy_thumbnail_cleanup.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:path/path.dart' as p;
 import 'package:path_provider/path_provider.dart';
-import 'package:y300/features/library_shared/data/services/library_cover_thumbnail_store.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_thumbnail_store.dart';
 
 /// A leaf provider: no dependency on original covers, network or image manager.
 final libraryCoverThumbnailStoreProvider = Provider<LibraryCoverThumbnailStore>(
@@ -25,7 +25,7 @@ final libraryCoverLegacyThumbnailCleanupProvider =
       final service = LibraryCoverLegacyThumbnailCleanup(
         rootPath: () async => p.join(
           (await getTemporaryDirectory()).path,
-          'y300_cover_thumbnails',
+          'yuri300_cover_thumbnails',
           'v1',
         ),
       );

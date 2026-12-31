@@ -1,6 +1,6 @@
 import 'dart:io' as io;
 
-import 'package:y300/features/cache/domain/services/protected_cover_cache_maintenance.dart';
+import 'package:yuri300/features/cache/domain/services/protected_cover_cache_maintenance.dart';
 
 /// Local filesystem adapter for protected cover maintenance.
 ///

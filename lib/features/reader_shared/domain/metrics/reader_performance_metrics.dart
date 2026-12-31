@@ -1,4 +1,4 @@
-import 'package:y300/features/reader_shared/domain/image_session/reader_image_preparation.dart';
+import 'package:yuri300/features/reader_shared/domain/image_session/reader_image_preparation.dart';
 
 class ReaderPerformanceMetrics {
   const ReaderPerformanceMetrics({

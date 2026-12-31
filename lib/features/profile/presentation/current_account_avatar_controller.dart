@@ -2,13 +2,13 @@ import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/core/config/app_config.dart';
-import 'package:y300/core/network/yamibo_forum_transport_providers.dart';
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
-import 'package:y300/features/profile/presentation/current_account_summary_controller.dart';
-import 'package:y300/shared/widgets/forum_default_avatar.dart';
+import 'package:yuri300/core/config/app_config.dart';
+import 'package:yuri300/core/network/yamibo_forum_transport_providers.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/features/profile/presentation/current_account_summary_controller.dart';
+import 'package:yuri300/shared/widgets/forum_default_avatar.dart';
 
 class CurrentAccountAvatarState {
   const CurrentAccountAvatarState({

@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:y300/core/media/image_downscale_policy.dart';
-import 'package:y300/features/image_loading/domain/app_image_source.dart';
-import 'package:y300/features/image_loading/presentation/app_image.dart';
-import 'package:y300/features/library_shared/domain/models/library_cover_asset.dart';
-import 'package:y300/features/library_shared/presentation/images/library_cover_image.dart';
-import 'package:y300/shared/widgets/forum_media_loading_style.dart';
+import 'package:yuri300/core/media/image_downscale_policy.dart';
+import 'package:yuri300/features/image_loading/domain/app_image_source.dart';
+import 'package:yuri300/features/image_loading/presentation/app_image.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_cover_asset.dart';
+import 'package:yuri300/features/library_shared/presentation/images/library_cover_image.dart';
+import 'package:yuri300/shared/widgets/forum_media_loading_style.dart';
 
 /// Shelf cover image widget.
 ///

@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/novel/data/services/novel_source_metadata_recovery_gateway.dart';
+import 'package:yuri300/features/novel/data/services/novel_source_metadata_recovery_gateway.dart';
 
 void main() {
   test(

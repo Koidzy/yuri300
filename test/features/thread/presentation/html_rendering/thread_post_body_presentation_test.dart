@@ -3,11 +3,11 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/cache/domain/models/forum_image_dimensions.dart';
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
-import 'package:y300/features/cache/domain/services/forum_image_dimension_index.dart';
-import 'package:y300/features/cache/presentation/widgets/cached_library_image.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_dimensions.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_dimension_index.dart';
+import 'package:yuri300/features/cache/presentation/widgets/cached_library_image.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
 
 import '../../../../test_support/localized_test_app.dart';
 import 'forum_html_test_theme.dart';

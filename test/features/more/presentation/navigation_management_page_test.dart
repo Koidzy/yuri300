@@ -6,15 +6,15 @@ import '../../../test_support/localized_test_app.dart';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/navigation/main_destination_page.dart';
-import 'package:y300/app/navigation/main_navigation_settings.dart';
-import 'package:y300/app/navigation/main_shell_destination_presentation.dart';
-import 'package:y300/app/navigation/main_navigation_settings_controller.dart';
-import 'package:y300/app/navigation/main_navigation_settings_repository.dart';
-import 'package:y300/features/messages/presentation/message_center_page.dart';
-import 'package:y300/features/messages/presentation/message_feed_providers.dart';
-import 'package:y300/features/more/presentation/navigation_management_page.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/app/navigation/main_destination_page.dart';
+import 'package:yuri300/app/navigation/main_navigation_settings.dart';
+import 'package:yuri300/app/navigation/main_shell_destination_presentation.dart';
+import 'package:yuri300/app/navigation/main_navigation_settings_controller.dart';
+import 'package:yuri300/app/navigation/main_navigation_settings_repository.dart';
+import 'package:yuri300/features/messages/presentation/message_center_page.dart';
+import 'package:yuri300/features/messages/presentation/message_feed_providers.dart';
+import 'package:yuri300/features/more/presentation/navigation_management_page.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 void main() {
   testWidgets(

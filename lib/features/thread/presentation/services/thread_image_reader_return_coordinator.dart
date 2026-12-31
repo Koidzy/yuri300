@@ -1,7 +1,7 @@
 import 'package:flutter/widgets.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/features/thread/domain/models/thread_image_open_models.dart';
-import 'package:y300/features/thread/domain/models/thread_image_reader_exit_result.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/thread/domain/models/thread_image_open_models.dart';
+import 'package:yuri300/features/thread/domain/models/thread_image_reader_exit_result.dart';
 
 /// Transient bridge between one native thread page and its image reader.
 /// Layout anchors belong to the renderer; no reading progress is persisted.

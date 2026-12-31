@@ -1,9 +1,9 @@
 import 'dart:async';
 
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/favorites/data/services/favorite_execution_queue.dart';
-import 'package:y300/features/favorites/domain/services/favorite_parse_service.dart';
-import 'package:y300/features/favorites/domain/services/favorite_sync_request_governor.dart';
+import 'package:yuri300/features/favorites/data/services/favorite_execution_queue.dart';
+import 'package:yuri300/features/favorites/domain/services/favorite_parse_service.dart';
+import 'package:yuri300/features/favorites/domain/services/favorite_sync_request_governor.dart';
 
 class FavoriteDetailWork {
   FavoriteDetailWork({

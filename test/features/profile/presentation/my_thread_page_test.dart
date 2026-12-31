@@ -4,26 +4,26 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/app/theme/app_theme.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/core/network/api_result.dart';
-import 'package:y300/core/network/yamibo_forum_transport_providers.dart';
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
-import 'package:y300/features/cache/presentation/widgets/cached_library_image.dart';
-import 'package:y300/features/profile/data/providers/thread_read_providers.dart';
-import 'package:y300/features/auth/application/verified_session_owner.dart';
-import 'package:y300/features/profile/presentation/threads/user_thread_card.dart';
-import 'package:y300/features/profile/presentation/threads/user_thread_page.dart';
-import 'package:y300/features/thread/data/providers/thread_repository_providers.dart';
-import 'package:y300/features/thread/domain/repositories/thread_post_locator.dart';
-import 'package:y300/features/thread/presentation/thread_detail_page.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_detail_theme.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/widgets/forum_cached_avatar.dart';
-import 'package:y300/shared/widgets/forum_pull_to_refresh.dart';
-import 'package:y300/shared/widgets/native_primary_tab_bar.dart';
+import 'package:yuri300/app/theme/app_theme.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/core/network/api_result.dart';
+import 'package:yuri300/core/network/yamibo_forum_transport_providers.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/features/cache/presentation/widgets/cached_library_image.dart';
+import 'package:yuri300/features/profile/data/providers/thread_read_providers.dart';
+import 'package:yuri300/features/auth/application/verified_session_owner.dart';
+import 'package:yuri300/features/profile/presentation/threads/user_thread_card.dart';
+import 'package:yuri300/features/profile/presentation/threads/user_thread_page.dart';
+import 'package:yuri300/features/thread/data/providers/thread_repository_providers.dart';
+import 'package:yuri300/features/thread/domain/repositories/thread_post_locator.dart';
+import 'package:yuri300/features/thread/presentation/thread_detail_page.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_detail_theme.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/widgets/forum_cached_avatar.dart';
+import 'package:yuri300/shared/widgets/forum_pull_to_refresh.dart';
+import 'package:yuri300/shared/widgets/native_primary_tab_bar.dart';
 
 import '../../../test_support/localized_test_app.dart';
 import '../test_support/thread_directory_fixture.dart';
@@ -68,7 +68,7 @@ void main() {
         final material = tester.widget<Material>(
           find.descendant(of: card, matching: find.byType(Material)).first,
         );
-        expect(material.color, theme.y300NativeContent.card);
+        expect(material.color, theme.yuri300NativeContent.card);
         expect(material.elevation, 0);
         final title = tester.widget<Text>(
           find.text(threadSummary('100').title),

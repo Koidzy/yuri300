@@ -3,10 +3,10 @@ import 'dart:typed_data';
 
 import 'package:archive/archive.dart';
 import 'package:crypto/crypto.dart';
-import 'package:y300/features/backup/domain/models/local_backup_models.dart';
-import 'package:y300/features/backup/domain/policies/local_backup_policy.dart';
+import 'package:yuri300/features/backup/domain/models/local_backup_models.dart';
+import 'package:yuri300/features/backup/domain/policies/local_backup_policy.dart';
 
-/// Encodes and verifies portable `.y300backup` ZIP archives.
+/// Encodes and verifies portable `.yuri300backup` ZIP archives.
 final class LocalBackupArchiveCodec {
   const LocalBackupArchiveCodec();
 

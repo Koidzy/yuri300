@@ -3,10 +3,10 @@ import 'dart:async';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart' hide Database;
-import 'package:y300/features/history/data/providers/history_providers.dart';
-import 'package:y300/features/history/domain/models/history_models.dart';
-import 'package:y300/features/history/domain/repositories/history_repository.dart';
-import 'package:y300/features/history/domain/services/history_clock.dart';
+import 'package:yuri300/features/history/data/providers/history_providers.dart';
+import 'package:yuri300/features/history/domain/models/history_models.dart';
+import 'package:yuri300/features/history/domain/repositories/history_repository.dart';
+import 'package:yuri300/features/history/domain/services/history_clock.dart';
 
 void main() {
   sqfliteFfiInit();

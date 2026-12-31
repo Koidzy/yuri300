@@ -1,11 +1,11 @@
 import 'dart:developer' as developer;
 
-import 'package:y300/features/novel/data/models/novel_models.dart';
-import 'package:y300/features/novel/domain/models/novel_thread_models.dart';
-import 'package:y300/features/novel/data/repositories/novel_repository.dart';
-import 'package:y300/features/novel/domain/services/novel_chapter_on_demand_fetch_service.dart';
-import 'package:y300/features/novel/domain/services/novel_episode_composer.dart';
-import 'package:y300/features/novel/domain/services/novel_external_chapter_gateway.dart';
+import 'package:yuri300/features/novel/data/models/novel_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_thread_models.dart';
+import 'package:yuri300/features/novel/data/repositories/novel_repository.dart';
+import 'package:yuri300/features/novel/domain/services/novel_chapter_on_demand_fetch_service.dart';
+import 'package:yuri300/features/novel/domain/services/novel_episode_composer.dart';
+import 'package:yuri300/features/novel/domain/services/novel_external_chapter_gateway.dart';
 
 /// [NovelChapterOnDemandFetchService] 的默认实现：复用同步主链的
 /// gateway（锚点单请求 / 整线程扫描）与 episode composer（附件解析、

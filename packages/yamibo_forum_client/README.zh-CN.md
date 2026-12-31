@@ -1,6 +1,6 @@
 # yamibo_forum_client
 
-`yamibo_forum_client` 是 Y300 使用的非官方 Yamibo 论坛纯 Dart 客户端，提供来源中立的读取契约、基础认证、结构化写命令、Discuz/HTML adapter、受保护图片流和 WAF 协调协议。它不依赖 Flutter、Riverpod、SQLite 或 Y300。
+`yamibo_forum_client` 是 Yuri300 使用的非官方 Yamibo 论坛纯 Dart 客户端，提供来源中立的读取契约、基础认证、结构化写命令、Discuz/HTML adapter、受保护图片流和 WAF 协调协议。它不依赖 Flutter、Riverpod、SQLite 或 Yuri300。
 
 当前版本为 `0.10.0`，继续设置 `publish_to: none`，通过本地 path 或 Git 子目录使用。英文 [README.md](README.md) 是规范文档；版本与兼容政策见 [VERSIONING.md](VERSIONING.md)、[MIGRATION.md](MIGRATION.md) 和 [API_STABILITY.md](API_STABILITY.md)。许可证为 [GPL-3.0-only](LICENSE)。
 
@@ -20,7 +20,7 @@ dependencies:
 dependencies:
   yamibo_forum_client:
     git:
-      url: https://github.com/QAQadws/y300.git
+      url: https://github.com/QAQadws/yuri300.git
       ref: <verified-commit>
       path: packages/yamibo_forum_client
 ```

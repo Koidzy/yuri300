@@ -1,8 +1,8 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/library_shared/data/providers/library_cover_providers.dart';
-import 'package:y300/features/library_shared/data/services/library_cover_legacy_migrator.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/library_shared/data/providers/library_cover_providers.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_legacy_migrator.dart';
 
 final libraryCoverLegacyMigratorProvider = Provider<LibraryCoverLegacyMigrator>(
   (ref) {

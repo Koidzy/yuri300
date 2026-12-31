@@ -1,7 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/thread/data/providers/thread_interaction_providers.dart';
-import 'package:y300/features/thread/presentation/thread_post_interaction_models.dart';
+import 'package:yuri300/features/thread/data/providers/thread_interaction_providers.dart';
+import 'package:yuri300/features/thread/presentation/thread_post_interaction_models.dart';
 
 final threadPostCommentServiceProvider = Provider(
   (ref) => ThreadPostCommentService(

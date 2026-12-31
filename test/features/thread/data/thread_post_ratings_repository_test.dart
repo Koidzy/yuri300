@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart'
     as forum;
-import 'package:y300/features/thread/data/repositories/thread_post_ratings_repository.dart';
+import 'package:yuri300/features/thread/data/repositories/thread_post_ratings_repository.dart';
 
 void main() {
   group('PackageThreadPostRatingsRepository', () {

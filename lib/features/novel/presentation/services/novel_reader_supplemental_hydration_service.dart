@@ -1,6 +1,6 @@
-import 'package:y300/features/novel/data/models/novel_models.dart';
-import 'package:y300/features/novel/data/repositories/novel_repository.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_marks.dart';
+import 'package:yuri300/features/novel/data/models/novel_models.dart';
+import 'package:yuri300/features/novel/data/repositories/novel_repository.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_marks.dart';
 
 abstract interface class NovelReaderSupplementalHydrationService {
   Future<List<NovelReaderBookmark>> loadBookmarks({required String novelId});

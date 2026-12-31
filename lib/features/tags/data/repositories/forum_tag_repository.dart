@@ -1,9 +1,9 @@
 import 'dart:convert';
 
 import 'package:flutter/services.dart';
-import 'package:y300/core/utils/parse_utils.dart';
-import 'package:y300/features/tags/domain/forum_tag_lookup.dart';
-import 'package:y300/features/tags/domain/forum_tag_models.dart';
+import 'package:yuri300/core/utils/parse_utils.dart';
+import 'package:yuri300/features/tags/domain/forum_tag_lookup.dart';
+import 'package:yuri300/features/tags/domain/forum_tag_models.dart';
 
 abstract class ForumTagRepository {
   Future<ForumTagLookup> loadLookup();

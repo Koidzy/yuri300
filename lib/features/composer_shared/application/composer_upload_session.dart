@@ -1,9 +1,9 @@
 import 'dart:async';
 
-import 'package:y300/features/composer_shared/application/composer_upload_batch.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_insertion_models.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_image_upload_coordinator.dart';
+import 'package:yuri300/features/composer_shared/application/composer_upload_batch.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_insertion_models.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_image_upload_coordinator.dart';
 
 /// Owns upload lifetime; controller patches and text insertion stay with the UI.
 final class ComposerUploadSession {

@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_insertion_models.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_message_revision_tracker.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_insertion_models.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_message_revision_tracker.dart';
 
 void main() {
   test('adjusts an anchor when text is inserted before it', () {

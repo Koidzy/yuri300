@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_pagination_key.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_pagination_key.dart';
 
 void main() {
   test('changes identity when any layout-affecting input changes', () {

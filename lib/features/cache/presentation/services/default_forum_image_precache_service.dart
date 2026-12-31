@@ -2,14 +2,14 @@ import 'dart:async';
 import 'dart:io' as io;
 
 import 'package:flutter/material.dart';
-import 'package:y300/core/media/image_display_provider.dart';
-import 'package:y300/core/media/encoded_image_dimension_probe.dart';
-import 'package:y300/core/media/image_downscale_policy.dart';
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/forum_image_precache_service.dart';
-import 'package:y300/features/cache/domain/services/forum_image_request_resolver.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/core/media/image_display_provider.dart';
+import 'package:yuri300/core/media/encoded_image_dimension_probe.dart';
+import 'package:yuri300/core/media/image_downscale_policy.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_precache_service.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_request_resolver.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
 
 typedef ForumImageProviderBuilder = ImageProvider Function({
   required String localPath,

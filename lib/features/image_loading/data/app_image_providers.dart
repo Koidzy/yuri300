@@ -1,6 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
-import 'package:y300/features/image_loading/data/app_image_cache_manager.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart';
+import 'package:yuri300/features/image_loading/data/app_image_cache_manager.dart';
 
 /// 应用唯一的图片缓存 Facade。
 ///

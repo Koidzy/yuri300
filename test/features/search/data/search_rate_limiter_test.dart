@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:y300/core/config/technical_storage_keys.dart';
-import 'package:y300/features/search/data/services/search_rate_limiter.dart';
+import 'package:yuri300/core/config/technical_storage_keys.dart';
+import 'package:yuri300/features/search/data/services/search_rate_limiter.dart';
 
 void main() {
   group('SearchRateLimiter', () {

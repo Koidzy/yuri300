@@ -1,5 +1,5 @@
-import 'package:y300/core/network/api_result.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_failure_models.dart';
+import 'package:yuri300/core/network/api_result.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_failure_models.dart';
 
 class ComposerImageUploadFailureClassifier {
   const ComposerImageUploadFailureClassifier();

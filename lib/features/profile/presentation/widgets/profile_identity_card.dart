@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/widgets/forum_cached_avatar.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/widgets/forum_cached_avatar.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 /// The profile shares More's avatar/statistics composition without its account state.
@@ -124,7 +124,7 @@ class _IdentityCardFrame extends StatelessWidget {
   Widget build(BuildContext context) => Card(
     key: const Key('user-profile-identity'),
     margin: EdgeInsets.zero,
-    color: Theme.of(context).y300NativeContent.card,
+    color: Theme.of(context).yuri300NativeContent.card,
     surfaceTintColor: Colors.transparent,
     elevation: 0,
     shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
@@ -352,7 +352,7 @@ class _IdentityHeading extends StatelessWidget {
     final nameStyle = theme.textTheme.titleMedium?.copyWith(
       fontSize: 20,
       fontWeight: FontWeight.w600,
-      color: theme.y300NativeContent.itemTitle,
+      color: theme.yuri300NativeContent.itemTitle,
     );
     final name = Tooltip(
       message: displayName,
@@ -451,7 +451,7 @@ class _CustomTitle extends StatelessWidget {
         maxLines: 1,
         overflow: TextOverflow.ellipsis,
         style: theme.textTheme.bodySmall?.copyWith(
-          color: theme.y300NativeContent.supportingText,
+          color: theme.yuri300NativeContent.supportingText,
         ),
       ),
     );

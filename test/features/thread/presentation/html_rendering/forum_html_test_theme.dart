@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
 
 const forumHtmlTestTheme = ForumHtmlThemeContext(
   brightness: ForumHtmlBrightness.light,

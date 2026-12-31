@@ -3,21 +3,21 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/core/network/yamibo_forum_transport_providers.dart';
-import 'package:y300/features/messages/presentation/conversation_scroll_controller.dart';
-import 'package:y300/features/messages/presentation/message_feed_controller.dart';
-import 'package:y300/features/messages/presentation/message_feed_providers.dart';
-import 'package:y300/features/messages/presentation/conversation_message_presentation.dart';
-import 'package:y300/features/messages/presentation/widgets/conversation_message_tile.dart';
-import 'package:y300/features/messages/presentation/widgets/conversation_history_loader.dart';
-import 'package:y300/features/messages/presentation/widgets/conversation_latest_button.dart';
-import 'package:y300/features/messages/presentation/widgets/conversation_scroll_view.dart';
-import 'package:y300/features/messages/presentation/widgets/message_feed_view.dart';
-import 'package:y300/features/messages/presentation/widgets/message_read_status.dart';
-import 'package:y300/features/messages/presentation/widgets/private_message_editor.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/widgets/network_content_reveal.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/core/network/yamibo_forum_transport_providers.dart';
+import 'package:yuri300/features/messages/presentation/conversation_scroll_controller.dart';
+import 'package:yuri300/features/messages/presentation/message_feed_controller.dart';
+import 'package:yuri300/features/messages/presentation/message_feed_providers.dart';
+import 'package:yuri300/features/messages/presentation/conversation_message_presentation.dart';
+import 'package:yuri300/features/messages/presentation/widgets/conversation_message_tile.dart';
+import 'package:yuri300/features/messages/presentation/widgets/conversation_history_loader.dart';
+import 'package:yuri300/features/messages/presentation/widgets/conversation_latest_button.dart';
+import 'package:yuri300/features/messages/presentation/widgets/conversation_scroll_view.dart';
+import 'package:yuri300/features/messages/presentation/widgets/message_feed_view.dart';
+import 'package:yuri300/features/messages/presentation/widgets/message_read_status.dart';
+import 'package:yuri300/features/messages/presentation/widgets/private_message_editor.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/widgets/network_content_reveal.dart';
 
 typedef MessageLinkOpener = void Function(BuildContext context, String url);
 
@@ -43,7 +43,7 @@ class PrivateConversationPage extends ConsumerWidget {
         : l10n.profilePrivateMessage;
     if (account == null) {
       return Scaffold(
-        backgroundColor: Theme.of(context).y300NativeContent.background,
+        backgroundColor: Theme.of(context).yuri300NativeContent.background,
         appBar: AppBar(title: Text(label)),
         body: const MessageLoginPrompt(),
       );
@@ -118,7 +118,7 @@ class _ConversationBodyState extends ConsumerState<_ConversationBody> {
     return MessageFeedView(
       controller: controller,
       builder: (context, state) => Scaffold(
-        backgroundColor: Theme.of(context).y300NativeContent.background,
+        backgroundColor: Theme.of(context).yuri300NativeContent.background,
         appBar: AppBar(
           title: Text(
             resolveConversationTitle(
@@ -302,7 +302,7 @@ class _ConversationTimelineState extends State<_ConversationTimeline> {
                     AppLocalizations.of(context).profileNoMessages,
                     textAlign: TextAlign.center,
                     style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                      color: Theme.of(context).y300NativeContent.supportingText,
+                      color: Theme.of(context).yuri300NativeContent.supportingText,
                     ),
                   ),
                 ),

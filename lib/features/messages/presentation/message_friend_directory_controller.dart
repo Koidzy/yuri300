@@ -2,7 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/messages/domain/private_message_compose_repository.dart';
+import 'package:yuri300/features/messages/domain/private_message_compose_repository.dart';
 
 enum MessageFriendDirectoryOperation { idle, debouncing, firstPage, more }
 

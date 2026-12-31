@@ -1,6 +1,6 @@
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
 
-export 'package:y300/features/library_shared/domain/models/library_models.dart'
+export 'package:yuri300/features/library_shared/domain/models/library_models.dart'
     show LibraryTag;
 
 /// 统一作品级状态。

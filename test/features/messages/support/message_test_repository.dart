@@ -1,7 +1,7 @@
 import 'dart:async';
 
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/messages/domain/message_repository.dart';
+import 'package:yuri300/features/messages/domain/message_repository.dart';
 
 class MessageTestRepository implements MessageRepository {
   final reads = <MessageTestRead>[];

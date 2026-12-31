@@ -4,16 +4,16 @@ import 'dart:io' as io;
 import 'package:flutter/material.dart';
 import '../../../../test_support/localized_test_app.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/core/media/image_display_provider.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/presentation/services/default_forum_image_precache_service.dart';
-import 'package:y300/features/cache/domain/services/forum_image_precache_service.dart';
-import 'package:y300/features/cache/presentation/widgets/cached_library_image.dart';
-import 'package:y300/features/reader_shared/domain/continuous_image/continuous_image.dart';
-import 'package:y300/features/reader_shared/domain/image_session/reader_image_session.dart';
-import 'package:y300/features/reader_shared/presentation/services/reader_image_session_preload_coordinator.dart';
-import 'package:y300/features/reader_shared/presentation/services/reader_image_session_store.dart';
-import 'package:y300/features/reader_shared/presentation/widgets/reader_session_image.dart';
+import 'package:yuri300/core/media/image_display_provider.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/presentation/services/default_forum_image_precache_service.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_precache_service.dart';
+import 'package:yuri300/features/cache/presentation/widgets/cached_library_image.dart';
+import 'package:yuri300/features/reader_shared/domain/continuous_image/continuous_image.dart';
+import 'package:yuri300/features/reader_shared/domain/image_session/reader_image_session.dart';
+import 'package:yuri300/features/reader_shared/presentation/services/reader_image_session_preload_coordinator.dart';
+import 'package:yuri300/features/reader_shared/presentation/services/reader_image_session_store.dart';
+import 'package:yuri300/features/reader_shared/presentation/widgets/reader_session_image.dart';
 
 void main() {
   test('session entry upgrades from disk ready to decoded', () {

@@ -1,5 +1,5 @@
-import 'package:y300/features/novel/domain/models/novel_reader_marks.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_anchor_format.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_marks.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_anchor_format.dart';
 
 /// DOM source boundaries and persisted semantic offsets are different axes.
 /// Values are absolute offsets in the semantic node, including substring bases.

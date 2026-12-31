@@ -1,7 +1,7 @@
 import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/thread/presentation/services/thread_image_visibility_diagnostics.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_image_visibility_diagnostics.dart';
 
 void main() {
   test('disabled diagnostics expose no observer and emit no logs', () {

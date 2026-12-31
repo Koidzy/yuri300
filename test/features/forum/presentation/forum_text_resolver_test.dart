@@ -1,11 +1,11 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/forum/domain/models/forum_webview_models.dart';
-import 'package:y300/features/forum/presentation/forum_display_state.dart';
-import 'package:y300/features/forum/presentation/forum_home_state.dart';
-import 'package:y300/features/forum/presentation/forum_text_resolver.dart';
-import 'package:y300/features/forum/presentation/webview/forum_webview_state.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/l10n/app_localizations_zh.dart';
+import 'package:yuri300/features/forum/domain/models/forum_webview_models.dart';
+import 'package:yuri300/features/forum/presentation/forum_display_state.dart';
+import 'package:yuri300/features/forum/presentation/forum_home_state.dart';
+import 'package:yuri300/features/forum/presentation/forum_text_resolver.dart';
+import 'package:yuri300/features/forum/presentation/webview/forum_webview_state.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/l10n/app_localizations_zh.dart';
 
 void main() {
   final AppLocalizations zh = AppLocalizationsZh();

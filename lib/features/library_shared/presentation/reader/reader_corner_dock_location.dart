@@ -1,7 +1,7 @@
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
-import 'package:y300/features/library_shared/domain/models/reader_corner_dock_side.dart';
+import 'package:yuri300/features/library_shared/domain/models/reader_corner_dock_side.dart';
 
 /// Physical left/right FAB placement, independent of reading direction.
 final class ReaderCornerDockLocation extends StandardFabLocation

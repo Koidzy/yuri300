@@ -1,4 +1,4 @@
-import 'package:y300/features/reader_shared/domain/rich_text/document/rich_document.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/document/rich_document.dart';
 
 /// Plain-text helpers for the novel reader's view over the shared [RichBlock]
 /// tree. Search offsets, pagination height estimates, progress snippets and the

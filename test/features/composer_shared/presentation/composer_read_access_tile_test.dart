@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/composer_shared/presentation/services/read_access_feedback.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_read_access_tile.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/composer_shared/presentation/services/read_access_feedback.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_read_access_tile.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 import '../../../test_support/localized_test_app.dart';

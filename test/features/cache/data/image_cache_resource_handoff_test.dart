@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/cache/data/services/image_cache_resource_handoff.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/data/services/image_cache_resource_handoff.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
 
 void main() {
   test('handoff is exact, single-use and records display access once', () {

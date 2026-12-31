@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/application/novel_reader_vertical_session_coordinator.dart';
+import 'package:yuri300/features/novel/application/novel_reader_vertical_session_coordinator.dart';
 
 void main() {
   test('ordinary rebuild keeps the current lease and restored position', () {

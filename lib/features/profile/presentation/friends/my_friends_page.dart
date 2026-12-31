@@ -3,24 +3,24 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/core/network/yamibo_forum_transport_providers.dart';
-import 'package:y300/features/profile/data/providers/friend_read_providers.dart';
-import 'package:y300/features/profile/presentation/blog/blog_read_view.dart';
-import 'package:y300/features/profile/presentation/friends/friend_action_sheet.dart';
-import 'package:y300/features/profile/presentation/friends/friend_list_row.dart';
-import 'package:y300/features/profile/presentation/friends/friend_read_status.dart';
-import 'package:y300/features/profile/presentation/friends/my_friends_controller.dart';
-import 'package:y300/features/profile/presentation/friends/my_friends_scope_pager.dart';
-import 'package:y300/features/profile/presentation/widgets/feed_pagination_scroll_controller.dart';
-import 'package:y300/features/auth/application/verified_session_owner.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/services/localized_error_summary.dart';
-import 'package:y300/shared/widgets/delayed_loading_status.dart';
-import 'package:y300/shared/widgets/forum_pull_to_refresh.dart';
-import 'package:y300/shared/widgets/native_pagination_bar.dart';
-import 'package:y300/shared/widgets/network_content_reveal.dart';
-import 'package:y300/shared/widgets/scroll_to_top.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/core/network/yamibo_forum_transport_providers.dart';
+import 'package:yuri300/features/profile/data/providers/friend_read_providers.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_read_view.dart';
+import 'package:yuri300/features/profile/presentation/friends/friend_action_sheet.dart';
+import 'package:yuri300/features/profile/presentation/friends/friend_list_row.dart';
+import 'package:yuri300/features/profile/presentation/friends/friend_read_status.dart';
+import 'package:yuri300/features/profile/presentation/friends/my_friends_controller.dart';
+import 'package:yuri300/features/profile/presentation/friends/my_friends_scope_pager.dart';
+import 'package:yuri300/features/profile/presentation/widgets/feed_pagination_scroll_controller.dart';
+import 'package:yuri300/features/auth/application/verified_session_owner.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/services/localized_error_summary.dart';
+import 'package:yuri300/shared/widgets/delayed_loading_status.dart';
+import 'package:yuri300/shared/widgets/forum_pull_to_refresh.dart';
+import 'package:yuri300/shared/widgets/native_pagination_bar.dart';
+import 'package:yuri300/shared/widgets/network_content_reveal.dart';
+import 'package:yuri300/shared/widgets/scroll_to_top.dart';
 
 typedef FriendLinkOpener = void Function(BuildContext context, String url);
 typedef FriendConversationOpener = void Function(
@@ -145,7 +145,7 @@ class _MyFriendsPageState extends ConsumerState<MyFriendsPage> {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final palette = Theme.of(context).y300NativeContent;
+    final palette = Theme.of(context).yuri300NativeContent;
     final owner = ref.watch(verifiedSessionOwnerProvider);
     final appBar = AppBar(
       title: AppBarScrollToTopTitle(child: Text(l10n.profileMyFriendsTitle)),

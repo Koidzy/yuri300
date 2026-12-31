@@ -1,10 +1,10 @@
-import 'package:y300/features/comic/data/services/comic_favorite_auto_refresh_coordinator.dart';
-import 'package:y300/features/comic/domain/services/comic_duplicate_merge_service.dart';
-import 'package:y300/features/favorites/domain/services/favorite_sync_request_governor.dart';
-import 'package:y300/features/favorites/domain/models/favorite_content_ingest.dart';
-import 'package:y300/features/favorites/domain/services/library_post_ingest_task_runner.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/services/library_shelf_refresh_bus.dart';
+import 'package:yuri300/features/comic/data/services/comic_favorite_auto_refresh_coordinator.dart';
+import 'package:yuri300/features/comic/domain/services/comic_duplicate_merge_service.dart';
+import 'package:yuri300/features/favorites/domain/services/favorite_sync_request_governor.dart';
+import 'package:yuri300/features/favorites/domain/models/favorite_content_ingest.dart';
+import 'package:yuri300/features/favorites/domain/services/library_post_ingest_task_runner.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_shelf_refresh_bus.dart';
 
 /// 默认任务执行器：把漫画自动刷新、重复合并、书架通知集中在此执行。
 ///

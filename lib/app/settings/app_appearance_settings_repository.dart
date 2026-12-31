@@ -1,4 +1,4 @@
-import 'package:y300/app/settings/app_appearance_settings.dart';
+import 'package:yuri300/app/settings/app_appearance_settings.dart';
 
 abstract class AppAppearanceSettingsRepository {
   Future<AppAppearanceSettings> load();

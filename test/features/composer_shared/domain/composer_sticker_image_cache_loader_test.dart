@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/cache/domain/models/forum_image_cache_requests.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_sticker_image_cache_loader.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_cache_requests.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_sticker_image_cache_loader.dart';
 
 void main() {
   test('returns cached sticker without entering network queue', () async {

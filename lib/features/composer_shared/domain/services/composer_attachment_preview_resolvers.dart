@@ -1,5 +1,5 @@
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_preview_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_preview_models.dart';
 
 /// Resolves the local images owned by reply/posting upload sessions.
 ///

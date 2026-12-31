@@ -3,20 +3,20 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/comic/data/providers/comic_providers.dart';
-import 'package:y300/features/comic/data/services/comic_favorite_ingest_service.dart';
-import 'package:y300/features/comic/domain/repositories/comic_repository.dart';
-import 'package:y300/features/comic/presentation/comic_detail_page.dart';
-import 'package:y300/features/favorites/data/providers/favorite_ingest_providers.dart';
-import 'package:y300/features/favorites/domain/models/favorite_content_ingest.dart';
-import 'package:y300/features/favorites/domain/services/library_post_ingest_task_runner.dart';
-import 'package:y300/features/novel/data/providers/novel_providers.dart';
-import 'package:y300/features/novel/data/repositories/novel_repository.dart';
-import 'package:y300/features/novel/data/services/novel_pre_sync_scheduler.dart';
-import 'package:y300/features/novel/data/services/novel_favorite_ingest_service.dart';
-import 'package:y300/features/novel/presentation/novel_detail_page.dart';
-import 'package:y300/features/thread/data/providers/thread_repository_providers.dart';
-import 'package:y300/features/thread/domain/thread_content_classifier.dart';
+import 'package:yuri300/features/comic/data/providers/comic_providers.dart';
+import 'package:yuri300/features/comic/data/services/comic_favorite_ingest_service.dart';
+import 'package:yuri300/features/comic/domain/repositories/comic_repository.dart';
+import 'package:yuri300/features/comic/presentation/comic_detail_page.dart';
+import 'package:yuri300/features/favorites/data/providers/favorite_ingest_providers.dart';
+import 'package:yuri300/features/favorites/domain/models/favorite_content_ingest.dart';
+import 'package:yuri300/features/favorites/domain/services/library_post_ingest_task_runner.dart';
+import 'package:yuri300/features/novel/data/providers/novel_providers.dart';
+import 'package:yuri300/features/novel/data/repositories/novel_repository.dart';
+import 'package:yuri300/features/novel/data/services/novel_pre_sync_scheduler.dart';
+import 'package:yuri300/features/novel/data/services/novel_favorite_ingest_service.dart';
+import 'package:yuri300/features/novel/presentation/novel_detail_page.dart';
+import 'package:yuri300/features/thread/data/providers/thread_repository_providers.dart';
+import 'package:yuri300/features/thread/domain/thread_content_classifier.dart';
 
 /// Opens a forum thread as a library work detail page when the thread is a
 /// comic or novel, without adding it to the bookshelf.

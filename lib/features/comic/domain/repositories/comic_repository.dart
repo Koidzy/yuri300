@@ -1,10 +1,10 @@
-import 'package:y300/features/comic/domain/repositories/comic_catalog_url_writer.dart';
-import 'package:y300/features/comic/domain/models/comic_detail_models.dart';
-import 'package:y300/features/comic/domain/models/comic_models.dart';
-import 'package:y300/features/comic/domain/models/comic_shelf_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_filter_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_sort_models.dart';
+import 'package:yuri300/features/comic/domain/repositories/comic_catalog_url_writer.dart';
+import 'package:yuri300/features/comic/domain/models/comic_detail_models.dart';
+import 'package:yuri300/features/comic/domain/models/comic_models.dart';
+import 'package:yuri300/features/comic/domain/models/comic_shelf_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_filter_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_sort_models.dart';
 
 /// Optional persistence capability for clearing one comic chapter's saved
 /// image position. Keeping this separate avoids forcing non-SQLite test and

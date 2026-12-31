@@ -3,8 +3,8 @@ import 'dart:async';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/search/data/providers/forum_search_providers.dart';
-import 'package:y300/features/search/data/services/search_rate_limiter.dart';
+import 'package:yuri300/features/search/data/providers/forum_search_providers.dart';
+import 'package:yuri300/features/search/data/services/search_rate_limiter.dart';
 
 final class ForumSearchExecution {
   const ForumSearchExecution._({this.readResult, this.retryAfter});

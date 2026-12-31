@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:y300/core/network/yamibo/yamibo_session_snapshot.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_session_snapshot.dart';
 
 class YamiboSessionStore {
   YamiboSessionStore({

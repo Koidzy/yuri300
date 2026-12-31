@@ -1,6 +1,6 @@
 import 'dart:async';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_converter.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_converter.dart';
 
 /// Deterministic replacement dictionary, including a deliberately convertible
 /// author name so tests can prove identity labels are excluded from conversion.

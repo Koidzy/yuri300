@@ -4,12 +4,12 @@ import 'package:flutter_riverpod/legacy.dart' show StateProvider;
 import 'package:flutter_riverpod/misc.dart' show Override;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/core/network/yamibo_forum_transport_providers.dart';
-import 'package:y300/features/profile/data/providers/friend_read_providers.dart';
-import 'package:y300/features/profile/presentation/friends/my_friends_page.dart';
-import 'package:y300/features/auth/application/verified_session_owner.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/widgets/native_pagination_bar.dart';
+import 'package:yuri300/core/network/yamibo_forum_transport_providers.dart';
+import 'package:yuri300/features/profile/data/providers/friend_read_providers.dart';
+import 'package:yuri300/features/profile/presentation/friends/my_friends_page.dart';
+import 'package:yuri300/features/auth/application/verified_session_owner.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/widgets/native_pagination_bar.dart';
 
 import '../../../test_support/localized_test_app.dart';
 import '../test_support/friend_read_fixture.dart';

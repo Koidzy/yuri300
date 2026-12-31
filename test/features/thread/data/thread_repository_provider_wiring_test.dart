@@ -1,13 +1,13 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/core/network/yamibo_forum_client_provider.dart';
-import 'package:y300/features/comic/data/providers/comic_episode_refresh_providers.dart';
-import 'package:y300/features/comic/data/providers/comic_reader_service_providers.dart';
-import 'package:y300/features/thread/data/providers/thread_repository_providers.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_provider.dart';
+import 'package:yuri300/features/comic/data/providers/comic_episode_refresh_providers.dart';
+import 'package:yuri300/features/comic/data/providers/comic_reader_service_providers.dart';
+import 'package:yuri300/features/thread/data/providers/thread_repository_providers.dart';
 
 /// Composition-root regression guard. Adapter behavior itself is verified by
-/// the package contract suites; this file only locks Y300's production plan.
+/// the package contract suites; this file only locks Yuri300's production plan.
 void main() {
   test('native thread detail remains HTML-first', () {
     final container = ProviderContainer();

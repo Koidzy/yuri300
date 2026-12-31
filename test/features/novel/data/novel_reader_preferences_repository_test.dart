@@ -2,12 +2,12 @@ import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:y300/core/preferences/preference_keys.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
-import 'package:y300/features/novel/data/preferences/novel_reader_preferences_legacy_source.dart';
-import 'package:y300/features/novel/data/preferences/novel_reader_preferences_snapshot_codec.dart';
-import 'package:y300/features/novel/data/preferences/shared_preferences_novel_reader_preferences_repository.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_preferences.dart';
+import 'package:yuri300/core/preferences/preference_keys.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
+import 'package:yuri300/features/novel/data/preferences/novel_reader_preferences_legacy_source.dart';
+import 'package:yuri300/features/novel/data/preferences/novel_reader_preferences_snapshot_codec.dart';
+import 'package:yuri300/features/novel/data/preferences/shared_preferences_novel_reader_preferences_repository.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_preferences.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -186,7 +186,7 @@ void main() {
         'serif',
         '/private/font.ttf',
         r'C:\Fonts\font.ttf',
-        'Y300ImportedFont_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa',
+        'Yuri300ImportedFont_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa',
         'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA',
         'future-font:123',
       ]) {

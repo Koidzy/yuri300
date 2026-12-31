@@ -2,25 +2,25 @@ import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client.dart';
-import 'package:y300/core/network/yamibo/yamibo_session_store.dart';
-import 'package:y300/core/network/yamibo_forum_transport_providers.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_session_store.dart';
+import 'package:yuri300/core/network/yamibo_forum_transport_providers.dart';
 
-typedef Y300ForumSourcePlanFactory =
+typedef Yuri300ForumSourcePlanFactory =
     ForumClientSourcePlan Function(YamiboForumClientBuilder builder);
 
 /// A boot-time source composition, kept out of feature and page code.
-final class Y300ForumSourceProfile {
-  const Y300ForumSourceProfile({
+final class Yuri300ForumSourceProfile {
+  const Yuri300ForumSourceProfile({
     required this.id,
     required this.revision,
     this.createOverrides,
   });
 
-  static const parsing = Y300ForumSourceProfile(id: 'parsing', revision: 1);
+  static const parsing = Yuri300ForumSourceProfile(id: 'parsing', revision: 1);
 
   final String id;
   final int revision;
-  final Y300ForumSourcePlanFactory? createOverrides;
+  final Yuri300ForumSourcePlanFactory? createOverrides;
 
   YamiboForumClient build(YamiboForumClientBuilder builder) =>
       builder.buildStandardClient(
@@ -30,8 +30,8 @@ final class Y300ForumSourceProfile {
 }
 
 /// Only implemented profiles may be selected. Unknown IDs fail closed.
-final class Y300ForumSourceCatalog {
-  Y300ForumSourceCatalog(Iterable<Y300ForumSourceProfile> profiles) {
+final class Yuri300ForumSourceCatalog {
+  Yuri300ForumSourceCatalog(Iterable<Yuri300ForumSourceProfile> profiles) {
     for (final profile in profiles) {
       if (!RegExp(r'^[a-z][a-z0-9_-]*$').hasMatch(profile.id) ||
           profile.revision < 1 ||
@@ -43,31 +43,31 @@ final class Y300ForumSourceCatalog {
     if (_profiles.isEmpty) throw ArgumentError('invalid_forum_source_catalog');
   }
 
-  final Map<String, Y300ForumSourceProfile> _profiles = {};
+  final Map<String, Yuri300ForumSourceProfile> _profiles = {};
 
-  Y300ForumSourceProfile resolve(String id) =>
+  Yuri300ForumSourceProfile resolve(String id) =>
       _profiles[id] ?? (throw StateError('forum_source_not_available:$id'));
 }
 
-final yamiboForumSourceCatalogProvider = Provider<Y300ForumSourceCatalog>(
-  (ref) => Y300ForumSourceCatalog(const [Y300ForumSourceProfile.parsing]),
+final yamiboForumSourceCatalogProvider = Provider<Yuri300ForumSourceCatalog>(
+  (ref) => Yuri300ForumSourceCatalog(const [Yuri300ForumSourceProfile.parsing]),
 );
 
 /// A future persisted selection is resolved here at startup. Saving it must
 /// not invalidate this provider during a running process.
-final yamiboForumSourceProfileProvider = Provider<Y300ForumSourceProfile>(
+final yamiboForumSourceProfileProvider = Provider<Yuri300ForumSourceProfile>(
   (ref) => ref.watch(yamiboForumSourceCatalogProvider).resolve('parsing'),
 );
 
 /// Identity of a request flow and the cache partition it may access.
-final class Y300ForumSourceScope {
-  Y300ForumSourceScope._({
+final class Yuri300ForumSourceScope {
+  Yuri300ForumSourceScope._({
     required this.profile,
     required this.accountId,
     required this.generation,
   });
 
-  final Y300ForumSourceProfile profile;
+  final Yuri300ForumSourceProfile profile;
   final String accountId;
   final int generation;
   final ForumRequestCancellation cancellation = ForumRequestCancellation();
@@ -92,8 +92,8 @@ final class Y300ForumSourceScope {
 }
 
 /// Owns the active source for one process and cancels old account flows.
-final class Y300ForumSourceRuntime {
-  Y300ForumSourceRuntime({
+final class Yuri300ForumSourceRuntime {
+  Yuri300ForumSourceRuntime({
     required this.profile,
     required YamiboSessionStore sessions,
   }) : _sessions = sessions {
@@ -106,25 +106,25 @@ final class Y300ForumSourceRuntime {
     });
   }
 
-  final Y300ForumSourceProfile profile;
+  final Yuri300ForumSourceProfile profile;
   final YamiboSessionStore _sessions;
-  final StreamController<Y300ForumSourceScope> _changes =
-      StreamController<Y300ForumSourceScope>.broadcast(sync: true);
+  final StreamController<Yuri300ForumSourceScope> _changes =
+      StreamController<Yuri300ForumSourceScope>.broadcast(sync: true);
   late final StreamSubscription<void> _subscription;
-  late Y300ForumSourceScope _current;
+  late Yuri300ForumSourceScope _current;
   int _generation = 0;
 
-  Y300ForumSourceScope get current => _current;
-  Stream<Y300ForumSourceScope> get changes => _changes.stream;
+  Yuri300ForumSourceScope get current => _current;
+  Stream<Yuri300ForumSourceScope> get changes => _changes.stream;
 
-  Y300ForumSourceScope _newScope() {
+  Yuri300ForumSourceScope _newScope() {
     final identity = _sessions.readCurrent();
     final accountId = identity == null
         ? 'unverified'
         : identity.isLoggedIn && identity.uid.trim().isNotEmpty
         ? identity.uid.trim()
         : 'anonymous';
-    return Y300ForumSourceScope._(
+    return Yuri300ForumSourceScope._(
       profile: profile,
       accountId: accountId,
       generation: _generation,
@@ -138,10 +138,10 @@ final class Y300ForumSourceRuntime {
   }
 }
 
-final yamiboForumSourceRuntimeProvider = Provider<Y300ForumSourceRuntime>((
+final yamiboForumSourceRuntimeProvider = Provider<Yuri300ForumSourceRuntime>((
   ref,
 ) {
-  final runtime = Y300ForumSourceRuntime(
+  final runtime = Yuri300ForumSourceRuntime(
     profile: ref.watch(yamiboForumSourceProfileProvider),
     sessions: ref.watch(yamiboSessionStoreProvider),
   );
@@ -150,14 +150,14 @@ final yamiboForumSourceRuntimeProvider = Provider<Y300ForumSourceRuntime>((
 });
 
 final yamiboForumSourceScopeProvider =
-    NotifierProvider<Y300ForumSourceScopeController, Y300ForumSourceScope>(
-      Y300ForumSourceScopeController.new,
+    NotifierProvider<Yuri300ForumSourceScopeController, Yuri300ForumSourceScope>(
+      Yuri300ForumSourceScopeController.new,
     );
 
-final class Y300ForumSourceScopeController
-    extends Notifier<Y300ForumSourceScope> {
+final class Yuri300ForumSourceScopeController
+    extends Notifier<Yuri300ForumSourceScope> {
   @override
-  Y300ForumSourceScope build() {
+  Yuri300ForumSourceScope build() {
     final runtime = ref.watch(yamiboForumSourceRuntimeProvider);
     final subscription = runtime.changes.listen((scope) => state = scope);
     ref.onDispose(subscription.cancel);

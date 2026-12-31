@@ -4,7 +4,7 @@ import 'dart:typed_data';
 import 'dart:ui' as ui;
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/library_shared/data/services/library_cover_decode_scheduler.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_decode_scheduler.dart';
 
 void main() {
   test('decode concurrency never exceeds configured limit', () async {

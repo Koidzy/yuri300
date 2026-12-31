@@ -1,7 +1,7 @@
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
-import 'package:y300/features/thread/domain/models/thread_quick_scroll_dock_side.dart';
+import 'package:yuri300/features/thread/domain/models/thread_quick_scroll_dock_side.dart';
 
 /// Physical left/right anchors, sharing Scaffold's floating vertical geometry.
 final class ThreadQuickScrollDockLocation extends StandardFabLocation

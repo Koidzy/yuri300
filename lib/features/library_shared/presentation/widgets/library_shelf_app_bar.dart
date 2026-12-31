@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/presentation/services/library_shelf_text_resolver.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/widgets/app_popup_menu.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/presentation/services/library_shelf_text_resolver.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/widgets/app_popup_menu.dart';
 
 AppBar buildLibraryShelfAppBar(
   BuildContext context, {

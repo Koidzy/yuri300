@@ -1,4 +1,4 @@
-// 数据流适配层：把 y300 的 ThreadPost（移动端 HTML 链路产物）转成 300X 的
+// 数据流适配层：把 yuri300 的 ThreadPost（移动端 HTML 链路产物）转成 300X 的
 // SourcePost，供移植的 300X 章节解析链（X300NovelChapterResolver +
 // ChapterContentSelector）消费。正文 HTML 用 300X 原样的 X300PostContentCollector
 // 收成正文/图片块——OP 判定、实质引用保留、签名排除、小图过滤全是 300X 判据。
@@ -12,7 +12,7 @@ import 'x300_source_models.dart';
 class X300PostAdapter {
   const X300PostAdapter();
 
-  /// 把一个 y300 ThreadPost 转成 300X SourcePost。
+  /// 把一个 yuri300 ThreadPost 转成 300X SourcePost。
   ///
   /// [isOriginalPoster] 由调用方按 300X 判据（首楼或作者名等于首楼作者）传入；
   /// [retainSubstantiveQuotes] 对应 300X「小说分区且 OP 才保留≥600字实质引用」。

@@ -1,5 +1,5 @@
-import 'package:y300/features/history/data/local/history_database_manager.dart';
-import 'package:y300/features/history/domain/repositories/history_repository.dart';
+import 'package:yuri300/features/history/data/local/history_database_manager.dart';
+import 'package:yuri300/features/history/domain/repositories/history_repository.dart';
 
 class HistoryDataLifecycleService {
   const HistoryDataLifecycleService({

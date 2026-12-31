@@ -1,7 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter_inappwebview/flutter_inappwebview.dart' as inapp;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/forum/domain/models/forum_webview_runtime_models.dart';
+import 'package:yuri300/features/forum/domain/models/forum_webview_runtime_models.dart';
 
 final forumWebViewPlatformConfiguratorProvider =
     Provider<ForumWebViewPlatformConfigurator>((ref) {

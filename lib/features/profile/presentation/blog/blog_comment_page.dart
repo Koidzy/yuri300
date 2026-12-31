@@ -3,16 +3,16 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_quill/flutter_quill.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/composer_shared/presentation/controllers/composer_sticker_text_controller.dart';
-import 'package:y300/features/profile/data/providers/profile_read_providers.dart';
-import 'package:y300/features/profile/presentation/blog/blog_comment_controller.dart';
-import 'package:y300/features/profile/presentation/blog/blog_comment_editor.dart';
-import 'package:y300/features/profile/presentation/blog/blog_composer_layout.dart';
-import 'package:y300/features/profile/presentation/blog/blog_read_providers.dart';
-import 'package:y300/features/profile/presentation/blog/blog_web_navigation.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/services/localized_error_summary.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/composer_shared/presentation/controllers/composer_sticker_text_controller.dart';
+import 'package:yuri300/features/profile/data/providers/profile_read_providers.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_comment_controller.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_comment_editor.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_composer_layout.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_read_providers.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_web_navigation.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/services/localized_error_summary.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 String blogCommentActionLabel(
@@ -125,7 +125,7 @@ class _BlogCommentPageState extends ConsumerState<BlogCommentPage> {
       isScrollControlled: true,
       useSafeArea: true,
       showDragHandle: false,
-      backgroundColor: Theme.of(context).y300NativeContent.card,
+      backgroundColor: Theme.of(context).yuri300NativeContent.card,
       builder: (context) {
         _smileyRoute = ModalRoute.of(context);
         // Expiry can arrive after push but before the sheet's first frame.
@@ -164,7 +164,7 @@ class _BlogCommentPageState extends ConsumerState<BlogCommentPage> {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final native = Theme.of(context).y300NativeContent;
+    final native = Theme.of(context).yuri300NativeContent;
     final deleting = widget.target.action == UserBlogCommentAction.delete;
     return ValueListenableBuilder<BlogCommentState>(
       valueListenable: _controller,

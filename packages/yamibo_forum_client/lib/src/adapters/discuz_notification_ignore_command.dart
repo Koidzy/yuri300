@@ -163,7 +163,7 @@ final class DiscuzNotificationIgnoreCommand
   }
 }
 
-const _handle = 'y300_notice_ignore';
+const _handle = 'yuri300_notice_ignore';
 
 enum _Outcome { applied, rejected, unknown }
 

@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/thread/domain/html_rendering/forum_html_fragment_extractor.dart';
+import 'package:yuri300/features/thread/domain/html_rendering/forum_html_fragment_extractor.dart';
 
 void main() {
   const extractor = DefaultForumHtmlFragmentExtractor();

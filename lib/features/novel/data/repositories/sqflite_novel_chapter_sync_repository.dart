@@ -2,11 +2,11 @@ import 'dart:convert';
 import 'dart:math' as math;
 
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/novel/domain/models/novel_chapter_sync_models.dart';
-import 'package:y300/features/novel/domain/models/novel_source_models.dart';
-import 'package:y300/features/novel/domain/models/novel_thread_models.dart';
-import 'package:y300/features/novel/domain/repositories/novel_chapter_sync_repository.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/novel/domain/models/novel_chapter_sync_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_source_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_thread_models.dart';
+import 'package:yuri300/features/novel/domain/repositories/novel_chapter_sync_repository.dart';
 
 class SqfliteNovelChapterSyncRepository implements NovelChapterSyncRepository {
   const SqfliteNovelChapterSyncRepository(this._dbFuture);

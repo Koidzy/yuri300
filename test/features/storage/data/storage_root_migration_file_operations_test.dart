@@ -2,8 +2,8 @@ import 'dart:io' as io;
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart' as p;
-import 'package:y300/features/storage/data/storage_root_migration_file_operations.dart';
-import 'package:y300/features/storage/domain/storage_root_migration.dart';
+import 'package:yuri300/features/storage/data/storage_root_migration_file_operations.dart';
+import 'package:yuri300/features/storage/domain/storage_root_migration.dart';
 
 void main() {
   const operations = LocalStorageRootMigrationFileOperations();
@@ -11,7 +11,7 @@ void main() {
 
   setUp(() async {
     workspace = await io.Directory.systemTemp.createTemp(
-      'y300-storage-file-operations-',
+      'yuri300-storage-file-operations-',
     );
   });
 

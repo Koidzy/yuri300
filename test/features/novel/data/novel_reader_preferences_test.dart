@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/fonts/fonts.dart' show FontIdentity;
-import 'package:y300/features/novel/data/models/novel_models.dart';
-import 'package:y300/features/novel/data/preferences/novel_reader_preferences_snapshot_codec.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_spacing.dart';
+import 'package:yuri300/features/fonts/fonts.dart' show FontIdentity;
+import 'package:yuri300/features/novel/data/models/novel_models.dart';
+import 'package:yuri300/features/novel/data/preferences/novel_reader_preferences_snapshot_codec.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_spacing.dart';
 
 void main() {
   test('NovelReaderPreferences.defaults uses the current reader baseline', () {

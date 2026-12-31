@@ -1,6 +1,6 @@
 import 'package:flutter/widgets.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/profile/presentation/threads/user_thread_page.dart';
+import 'package:yuri300/features/profile/presentation/threads/user_thread_page.dart';
 
 export 'user_thread_page.dart';
 

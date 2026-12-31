@@ -1,7 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/app/settings/app_appearance_settings.dart';
-import 'package:y300/app/settings/app_appearance_settings_repository.dart';
-import 'package:y300/app/theme/app_theme_family.dart';
+import 'package:yuri300/app/settings/app_appearance_settings.dart';
+import 'package:yuri300/app/settings/app_appearance_settings_repository.dart';
+import 'package:yuri300/app/theme/app_theme_family.dart';
 
 final appAppearanceSettingsRepositoryProvider =
     Provider<AppAppearanceSettingsRepository>((ref) {

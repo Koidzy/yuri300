@@ -1,4 +1,4 @@
-import 'package:y300/features/profile/domain/models/blog_draft_snapshot.dart';
+import 'package:yuri300/features/profile/domain/models/blog_draft_snapshot.dart';
 
 abstract interface class BlogDraftRepository {
   Future<BlogDraftSnapshot?> load(String accountId);

@@ -1,4 +1,4 @@
-import 'package:y300/features/composer_shared/domain/models/composer_insertion_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_insertion_models.dart';
 
 /// Inserts uploaded attachment codes as a standalone block in raw BBCode.
 ///

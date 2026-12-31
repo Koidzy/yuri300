@@ -1,15 +1,15 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:html/parser.dart' as html_parser;
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/core/network/api_result.dart';
-import 'package:y300/features/comic/domain/models/comic_models.dart';
-import 'package:y300/features/comic/domain/repositories/comic_catalog_directory_reader.dart';
-import 'package:y300/features/comic/domain/services/comic_consecutive_op_post_parser.dart';
-import 'package:y300/features/comic/domain/services/comic_episode_discovery_service.dart';
-import 'package:y300/features/comic/domain/services/comic_post_parsing_engine.dart';
-import 'package:y300/features/comic/domain/services/comic_recursive_thread_request_governor.dart';
-import 'package:y300/features/comic/domain/services/comic_thread_discovery_cache.dart';
-import 'package:y300/features/favorites/domain/services/favorite_sync_request_governor.dart';
+import 'package:yuri300/core/network/api_result.dart';
+import 'package:yuri300/features/comic/domain/models/comic_models.dart';
+import 'package:yuri300/features/comic/domain/repositories/comic_catalog_directory_reader.dart';
+import 'package:yuri300/features/comic/domain/services/comic_consecutive_op_post_parser.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_discovery_service.dart';
+import 'package:yuri300/features/comic/domain/services/comic_post_parsing_engine.dart';
+import 'package:yuri300/features/comic/domain/services/comic_recursive_thread_request_governor.dart';
+import 'package:yuri300/features/comic/domain/services/comic_thread_discovery_cache.dart';
+import 'package:yuri300/features/favorites/domain/services/favorite_sync_request_governor.dart';
 
 import '../../../../support/fixture_comic_thread_discovery_repository.dart';
 

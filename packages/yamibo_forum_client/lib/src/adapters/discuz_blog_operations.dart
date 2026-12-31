@@ -201,7 +201,7 @@ final class DiscuzBlogOperations
       actor: submission.actorUserId,
       referer: _referer(token.target),
       operation: 'blog.editor.submit',
-      handleKey: 'y300_blog_editor',
+      handleKey: 'yuri300_blog_editor',
       profile: ForumRequestProfileKind.desktopHtml,
       multipart: true,
       cancellation: submission.cancellation,
@@ -377,7 +377,7 @@ final class DiscuzBlogOperations
       actor: actorUserId,
       referer: _referer(token.target),
       operation: 'blog.action.submit',
-      handleKey: 'y300_blog_action',
+      handleKey: 'yuri300_blog_action',
       fields: token.fields,
       cancellation: cancellation,
     );

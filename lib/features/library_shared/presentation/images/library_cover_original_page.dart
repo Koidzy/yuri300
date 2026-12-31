@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/library_shared/data/providers/library_cover_providers.dart';
-import 'package:y300/features/library_shared/domain/models/library_cover_asset.dart';
-import 'package:y300/features/library_shared/domain/services/library_cover_decode_policy.dart';
-import 'package:y300/features/library_shared/presentation/images/library_cover_image_provider.dart';
-import 'package:y300/shared/widgets/library_cover_placeholder.dart';
+import 'package:yuri300/features/library_shared/data/providers/library_cover_providers.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_cover_asset.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_cover_decode_policy.dart';
+import 'package:yuri300/features/library_shared/presentation/images/library_cover_image_provider.dart';
+import 'package:yuri300/shared/widgets/library_cover_placeholder.dart';
 
 /// Full-resolution viewer whose bitmap is evicted when the route closes so it
 /// cannot displace shelf thumbnails from the shared Flutter image cache.

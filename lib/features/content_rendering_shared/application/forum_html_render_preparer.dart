@@ -1,9 +1,9 @@
-import 'package:y300/core/network/site_url_resolver.dart';
-import 'package:y300/features/cache/domain/services/forum_image_request_resolver.dart';
-import 'package:y300/features/content_rendering_shared/application/host/forum_cache_html_preparation_image_policy.dart';
-import 'package:y300/features/content_rendering_shared/domain/models/forum_html_reader_preferences.dart';
+import 'package:yuri300/core/network/site_url_resolver.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_request_resolver.dart';
+import 'package:yuri300/features/content_rendering_shared/application/host/forum_cache_html_preparation_image_policy.dart';
+import 'package:yuri300/features/content_rendering_shared/domain/models/forum_html_reader_preferences.dart';
 import 'package:forum_content_renderer/forum_content_renderer.dart';
-import 'package:y300/features/content_rendering_shared/presentation/contracts/forum_html_render_preparer.dart';
+import 'package:yuri300/features/content_rendering_shared/presentation/contracts/forum_html_render_preparer.dart';
 
 import 'forum_html_render_preferences_projection.dart';
 

@@ -1,7 +1,7 @@
 import 'dart:io' as io;
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart' as p;
-import 'package:y300/features/library_shared/data/services/library_cover_legacy_thumbnail_cleanup.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_legacy_thumbnail_cleanup.dart';
 
 void main() {
   test('upgrade cleanup batches only recognized old thumbnail files', () async {

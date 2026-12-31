@@ -4,9 +4,9 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod/legacy.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/profile/data/providers/profile_read_providers.dart';
-import 'package:y300/features/auth/application/verified_session_owner.dart';
-import 'package:y300/features/profile/presentation/user_profile_controller.dart';
+import 'package:yuri300/features/profile/data/providers/profile_read_providers.dart';
+import 'package:yuri300/features/auth/application/verified_session_owner.dart';
+import 'package:yuri300/features/profile/presentation/user_profile_controller.dart';
 
 const _owner = (uid: '42', revision: 0);
 final _ownerProvider = StateProvider<VerifiedSessionOwner?>((ref) => null);

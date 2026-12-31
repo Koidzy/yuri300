@@ -1,5 +1,5 @@
-import 'package:y300/features/history/domain/models/history_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/history/domain/models/history_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
 
 class LibraryDetailHistoryVisitMapper {
   const LibraryDetailHistoryVisitMapper();

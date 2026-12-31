@@ -2,13 +2,13 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/app/navigation/main_destination_page.dart';
-import 'package:y300/app/navigation/main_navigation_settings.dart';
-import 'package:y300/app/navigation/main_navigation_settings_controller.dart';
-import 'package:y300/app/navigation/main_shell_destination_presentation.dart';
-import 'package:y300/features/more/presentation/more_text_resolver.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/widgets/transient_feedback.dart';
+import 'package:yuri300/app/navigation/main_destination_page.dart';
+import 'package:yuri300/app/navigation/main_navigation_settings.dart';
+import 'package:yuri300/app/navigation/main_navigation_settings_controller.dart';
+import 'package:yuri300/app/navigation/main_shell_destination_presentation.dart';
+import 'package:yuri300/features/more/presentation/more_text_resolver.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/widgets/transient_feedback.dart';
 
 class NavigationManagementPage extends ConsumerWidget {
   const NavigationManagementPage({super.key});

@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/posting/domain/models/posting_models.dart';
-import 'package:y300/features/posting/domain/services/posting_draft_extras_codec.dart';
+import 'package:yuri300/features/posting/domain/models/posting_models.dart';
+import 'package:yuri300/features/posting/domain/services/posting_draft_extras_codec.dart';
 
 void main() {
   const codec = PostingDraftExtrasCodec();

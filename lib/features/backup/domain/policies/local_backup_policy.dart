@@ -1,7 +1,7 @@
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/core/preferences/preference_key_names.dart';
-import 'package:y300/features/backup/domain/models/local_backup_models.dart';
-import 'package:y300/features/history/data/local/history_local_db.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/core/preferences/preference_key_names.dart';
+import 'package:yuri300/features/backup/domain/models/local_backup_models.dart';
+import 'package:yuri300/features/history/data/local/history_local_db.dart';
 
 /// Explicit allowlist and sanitization rules for local backup & restore.
 ///

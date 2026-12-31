@@ -1,6 +1,6 @@
-import 'package:y300/features/library_shared/domain/models/library_filter_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_sort_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_filter_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_sort_models.dart';
 
 /// 书架 snapshot 查询后的共享内存筛选/排序工具。
 ///

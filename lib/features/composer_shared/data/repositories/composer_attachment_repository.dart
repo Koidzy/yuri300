@@ -1,5 +1,5 @@
-import 'package:y300/core/network/api_result.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/core/network/api_result.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
 
 /// 附件相关的 App 侧业务能力封装，同时服务于回复与发帖编辑器。
 ///

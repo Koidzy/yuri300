@@ -1,13 +1,13 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
-import 'package:y300/features/cache/domain/models/image_cache_keys.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/forum_image_request_resolver.dart';
-import 'package:y300/features/profile/presentation/blog/blog_image_reader_capability.dart';
-import 'package:y300/features/profile/presentation/blog/blog_image_reader_request.dart';
-import 'package:y300/features/reader_shared/domain/continuous_image/continuous_image.dart';
-import 'package:y300/features/reader_shared/presentation/engine/engine.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_keys.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_request_resolver.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_image_reader_capability.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_image_reader_request.dart';
+import 'package:yuri300/features/reader_shared/domain/continuous_image/continuous_image.dart';
+import 'package:yuri300/features/reader_shared/presentation/engine/engine.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
 
 const _url = 'https://example.test/picture.png';
 
@@ -49,7 +49,7 @@ void main() {
         expect(spec.cacheKey, cached.cacheKey);
         expect(
           capability.exportMetadataFor(item)!.baseName,
-          startsWith('Y300-blog-blog-11-'),
+          startsWith('Yuri300-blog-blog-11-'),
         );
       }
       expect(capability.readerKind, ReaderKind.generic);

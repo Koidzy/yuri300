@@ -1,6 +1,6 @@
-import 'package:y300/features/favorites/data/repositories/local_favorite_repository.dart';
-import 'package:y300/features/favorites/domain/models/favorite_cache_models.dart';
-import 'package:y300/features/library_shared/domain/services/shelf_category_assign_use_case.dart';
+import 'package:yuri300/features/favorites/data/repositories/local_favorite_repository.dart';
+import 'package:yuri300/features/favorites/domain/models/favorite_cache_models.dart';
+import 'package:yuri300/features/library_shared/domain/services/shelf_category_assign_use_case.dart';
 
 class DefaultFavoriteShelfCategoryAssignUseCase
     implements ShelfCategoryAssignUseCase {

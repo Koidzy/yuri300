@@ -3,17 +3,17 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:html/parser.dart' as html_parser;
-import 'package:y300/features/novel/data/models/novel_models.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_classified_pagination_atom.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_legacy_markup_normalization.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_prepared_chapter.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_html_preparation_service.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_legacy_markup_normalizer.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_pagination_atom_classifier.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_pagination_atom_extractor.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/typography/rich_text_typography.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/novel/data/models/novel_models.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_classified_pagination_atom.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_legacy_markup_normalization.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_prepared_chapter.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_html_preparation_service.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_legacy_markup_normalizer.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_pagination_atom_classifier.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_pagination_atom_extractor.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/typography/rich_text_typography.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
 
 import '../test_support/novel_phase0_api_fixtures.dart';
 

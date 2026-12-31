@@ -1,6 +1,6 @@
 import 'package:flutter/painting.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/core/media/cover_aware_resize_image.dart';
+import 'package:yuri300/core/media/cover_aware_resize_image.dart';
 
 void main() {
   group('CoverAwareResizeImage.computeTargetSize', () {

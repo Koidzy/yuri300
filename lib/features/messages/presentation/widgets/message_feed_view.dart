@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/messages/presentation/message_feed_controller.dart';
+import 'package:yuri300/features/messages/presentation/message_feed_controller.dart';
 
 /// Each mounted view owns its activity independently of other feed consumers.
 class MessageFeedView<P> extends StatefulWidget {

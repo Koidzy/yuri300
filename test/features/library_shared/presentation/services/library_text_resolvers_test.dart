@@ -1,13 +1,13 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/library_shared/domain/contracts/detail_module_adapter.dart';
-import 'package:y300/features/library_shared/domain/contracts/shelf_module_adapter.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_sort_models.dart';
-import 'package:y300/features/library_shared/presentation/services/library_detail_text_resolver.dart';
-import 'package:y300/features/library_shared/presentation/services/library_error_summary.dart';
-import 'package:y300/features/library_shared/presentation/services/library_shelf_text_resolver.dart';
-import 'package:y300/features/library_shared/presentation/services/library_task_text_resolver.dart';
-import 'package:y300/l10n/app_localizations_zh.dart';
+import 'package:yuri300/features/library_shared/domain/contracts/detail_module_adapter.dart';
+import 'package:yuri300/features/library_shared/domain/contracts/shelf_module_adapter.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_sort_models.dart';
+import 'package:yuri300/features/library_shared/presentation/services/library_detail_text_resolver.dart';
+import 'package:yuri300/features/library_shared/presentation/services/library_error_summary.dart';
+import 'package:yuri300/features/library_shared/presentation/services/library_shelf_text_resolver.dart';
+import 'package:yuri300/features/library_shared/presentation/services/library_task_text_resolver.dart';
+import 'package:yuri300/l10n/app_localizations_zh.dart';
 
 void main() {
   final simplified = AppLocalizationsZh();

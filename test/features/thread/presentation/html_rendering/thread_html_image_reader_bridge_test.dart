@@ -2,11 +2,11 @@ import 'package:continuous_image_geometry/continuous_image_geometry.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:html/parser.dart' as html_parser;
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/reader_shared/domain/continuous_image/continuous_image.dart';
-import 'package:y300/features/thread/domain/models/thread_image_layout_hint.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/reader_shared/domain/continuous_image/continuous_image.dart';
+import 'package:yuri300/features/thread/domain/models/thread_image_layout_hint.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
 import 'forum_html_test_theme.dart';
-import 'package:y300/features/thread/presentation/html_rendering/thread_html_image_reader_bridge.dart';
+import 'package:yuri300/features/thread/presentation/html_rendering/thread_html_image_reader_bridge.dart';
 
 void main() {
   group('DefaultForumHtmlRenderPreparer', () {

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/library_shared/presentation/reader/reader.dart';
-import 'package:y300/l10n/app_localizations_zh.dart';
+import 'package:yuri300/features/library_shared/presentation/reader/reader.dart';
+import 'package:yuri300/l10n/app_localizations_zh.dart';
 
 import '../../../../test_support/localized_test_app.dart';
 

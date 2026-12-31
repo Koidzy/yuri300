@@ -2,13 +2,13 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_state_models.dart';
-import 'package:y300/features/novel/data/models/novel_models.dart';
-import 'package:y300/features/novel/domain/repositories/novel_reading_state_repository.dart';
-import 'package:y300/features/novel/domain/services/novel_reader_progress_policy.dart';
-import 'package:y300/features/novel/presentation/widgets/novel_reader_catalog_row.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_state_models.dart';
+import 'package:yuri300/features/novel/data/models/novel_models.dart';
+import 'package:yuri300/features/novel/domain/repositories/novel_reading_state_repository.dart';
+import 'package:yuri300/features/novel/domain/services/novel_reader_progress_policy.dart';
+import 'package:yuri300/features/novel/presentation/widgets/novel_reader_catalog_row.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 import '../../../../test_support/localized_test_app.dart';
 

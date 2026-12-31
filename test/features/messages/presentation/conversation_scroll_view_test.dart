@@ -1,6 +1,6 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/messages/presentation/widgets/conversation_scroll_view.dart';
+import 'package:yuri300/features/messages/presentation/widgets/conversation_scroll_view.dart';
 
 void main() {
   late ScrollController controller;

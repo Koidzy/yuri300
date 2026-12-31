@@ -1,6 +1,6 @@
 import 'package:flutter/widgets.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_preferences.dart';
-import 'package:y300/features/library_shared/presentation/reader/reader_paged_turn_motion.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_preferences.dart';
+import 'package:yuri300/features/library_shared/presentation/reader/reader_paged_turn_motion.dart';
 
 import '../models/novel_reader_paragraph_clock.dart';
 

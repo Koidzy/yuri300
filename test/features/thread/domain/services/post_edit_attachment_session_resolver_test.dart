@@ -1,9 +1,9 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_preview_models.dart';
-import 'package:y300/features/thread/domain/models/post_edit_models.dart';
-import 'package:y300/features/thread/domain/services/post_edit_attachment_session_resolver.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_preview_models.dart';
+import 'package:yuri300/features/thread/domain/models/post_edit_models.dart';
+import 'package:yuri300/features/thread/domain/services/post_edit_attachment_session_resolver.dart';
 
 void main() {
   final remote = ThreadPostEditImageAttachment(

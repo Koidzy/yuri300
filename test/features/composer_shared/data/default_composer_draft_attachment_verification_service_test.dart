@@ -1,14 +1,14 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/core/network/api_result.dart';
-import 'package:y300/features/composer_shared/domain/repositories/composer_draft_repository.dart';
-import 'package:y300/features/composer_shared/data/services/composer_upload_cache_storage.dart';
-import 'package:y300/features/composer_shared/data/services/default_composer_draft_attachment_verification_service.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_draft_attachment_verification_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_draft_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_unused_image_models.dart';
-import 'package:y300/features/composer_shared/domain/repositories/composer_unused_image_repository.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_attach_bbcode_service.dart';
+import 'package:yuri300/core/network/api_result.dart';
+import 'package:yuri300/features/composer_shared/domain/repositories/composer_draft_repository.dart';
+import 'package:yuri300/features/composer_shared/data/services/composer_upload_cache_storage.dart';
+import 'package:yuri300/features/composer_shared/data/services/default_composer_draft_attachment_verification_service.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_draft_attachment_verification_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_draft_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_unused_image_models.dart';
+import 'package:yuri300/features/composer_shared/domain/repositories/composer_unused_image_repository.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_attach_bbcode_service.dart';
 
 void main() {
   final now = DateTime.utc(2026, 8, 3, 12);

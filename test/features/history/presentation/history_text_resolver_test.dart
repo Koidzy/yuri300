@@ -1,10 +1,10 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:intl/intl.dart';
 import 'package:intl/date_symbol_data_local.dart' as date_symbol_data;
-import 'package:y300/features/history/domain/models/history_models.dart';
-import 'package:y300/features/history/domain/services/history_date_grouping_policy.dart';
-import 'package:y300/features/history/presentation/history_text_resolver.dart';
-import 'package:y300/l10n/app_localizations_zh.dart';
+import 'package:yuri300/features/history/domain/models/history_models.dart';
+import 'package:yuri300/features/history/domain/services/history_date_grouping_policy.dart';
+import 'package:yuri300/features/history/presentation/history_text_resolver.dart';
+import 'package:yuri300/l10n/app_localizations_zh.dart';
 
 import '../test_support/history_test_support.dart';
 

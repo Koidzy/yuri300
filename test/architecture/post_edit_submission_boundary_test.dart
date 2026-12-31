@@ -34,7 +34,7 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../data/providers/post_edit_providers.dart';
 import '../presentation/post_edit_composer_state.dart';
-import 'package:y300/core/network/yamibo_forum_client_provider.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_provider.dart';
 import 'package:dio/dio.dart';
 import 'dart:io';
 '''),
@@ -55,13 +55,13 @@ import '../domain/services/post_edit_submit_verification_service.dart';
     expect(
       _violations(_attempt, '''
 import '../../application/post_edit_submission_coordinator.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 '''),
       hasLength(3),
     );
     const edge =
-        "import 'package:y300/features/thread/application/post_edit_submission_coordinator.dart';";
+        "import 'package:yuri300/features/thread/application/post_edit_submission_coordinator.dart';";
     expect(_violations(_controller, edge), isEmpty);
     expect(
       _violations('lib/features/reply/presentation/page.dart', edge),

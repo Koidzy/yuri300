@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_pagination_render_environment.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_pagination_render_environment.dart';
 
 void main() {
   testWidgets('restores local reader inheritance outside its original host', (
@@ -121,9 +121,9 @@ void main() {
         return environment;
       }
 
-      final first = await capture('Y300ImportedFont_fixtureA');
-      final equivalent = await capture('Y300ImportedFont_fixtureA');
-      final second = await capture('Y300ImportedFont_fixtureB');
+      final first = await capture('Yuri300ImportedFont_fixtureA');
+      final equivalent = await capture('Yuri300ImportedFont_fixtureA');
+      final second = await capture('Yuri300ImportedFont_fixtureB');
       expect(equivalent.layoutSignature, first.layoutSignature);
       expect(second.layoutSignature, isNot(first.layoutSignature));
       expect(second.sessionSignature, isNot(first.sessionSignature));
@@ -141,7 +141,7 @@ void main() {
         ),
       );
       final probe = DefaultTextStyle.of(probeContext).style;
-      expect(probe.fontFamily, 'Y300ImportedFont_fixtureB');
+      expect(probe.fontFamily, 'Yuri300ImportedFont_fixtureB');
       expect(probe.fontWeight, FontWeight.w500);
       expect(probe.fontSize, 20);
       expect(probe.height, 1.5);

@@ -1,8 +1,8 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/app/navigation/main_navigation_settings.dart';
-import 'package:y300/app/navigation/main_navigation_settings_repository.dart';
-import 'package:y300/core/preferences/preferences_providers.dart';
+import 'package:yuri300/app/navigation/main_navigation_settings.dart';
+import 'package:yuri300/app/navigation/main_navigation_settings_repository.dart';
+import 'package:yuri300/core/preferences/preferences_providers.dart';
 
 @immutable
 final class MainNavigationControllerState {

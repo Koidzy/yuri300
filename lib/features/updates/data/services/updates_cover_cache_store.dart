@@ -1,6 +1,6 @@
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:y300/core/preferences/preference_key.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
+import 'package:yuri300/core/preferences/preference_key.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
 
 /// Minimal string KV storage behind the update-feed cover URL cache.
 ///

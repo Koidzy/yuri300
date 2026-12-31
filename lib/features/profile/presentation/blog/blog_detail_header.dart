@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_detail_theme.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/widgets/forum_metric_pill.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_detail_theme.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/widgets/forum_metric_pill.dart';
 
 class BlogDetailHeader extends StatelessWidget {
   const BlogDetailHeader({

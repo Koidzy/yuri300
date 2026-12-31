@@ -2,12 +2,12 @@ import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:y300/core/network/api_result.dart';
-import 'package:y300/core/network/cookie_store.dart';
-import 'package:y300/core/network/webview_cookie_sync_service.dart';
+import 'package:yuri300/core/network/api_result.dart';
+import 'package:yuri300/core/network/cookie_store.dart';
+import 'package:yuri300/core/network/webview_cookie_sync_service.dart';
 import '../../../../support/forum_auth_test_support.dart';
-import 'package:y300/features/auth/data/services/webview_login_progress.dart';
-import 'package:y300/features/auth/data/services/webview_login_session_resolver.dart';
+import 'package:yuri300/features/auth/data/services/webview_login_progress.dart';
+import 'package:yuri300/features/auth/data/services/webview_login_session_resolver.dart';
 
 class _FakeWebViewCookieJar implements WebViewCookieJar {
   _FakeWebViewCookieJar(this.cookies);

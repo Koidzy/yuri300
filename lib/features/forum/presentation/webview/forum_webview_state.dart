@@ -1,5 +1,5 @@
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/forum/domain/models/forum_webview_models.dart';
+import 'package:yuri300/features/forum/domain/models/forum_webview_models.dart';
 
 class ForumWebViewState {
   const ForumWebViewState({

@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/forum/domain/models/forum_webview_runtime_models.dart';
-import 'package:y300/features/forum/domain/models/forum_webview_visual_policy_models.dart';
-import 'package:y300/features/forum/domain/services/forum_webview_early_script_builder.dart';
+import 'package:yuri300/features/forum/domain/models/forum_webview_runtime_models.dart';
+import 'package:yuri300/features/forum/domain/models/forum_webview_visual_policy_models.dart';
+import 'package:yuri300/features/forum/domain/services/forum_webview_early_script_builder.dart';
 
 Matcher containsCssSelector(String selector) {
   final escapedSelector = RegExp.escape(selector);

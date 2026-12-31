@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
 
 @immutable
 class ForumDisplayThemePalette {
@@ -74,7 +74,7 @@ class ForumDisplayThemePalette {
   static ForumDisplayThemePalette resolve(ThemeData theme) {
     final scheme = theme.colorScheme;
     final isDark = scheme.brightness == Brightness.dark;
-    final native = theme.y300NativeContent;
+    final native = theme.yuri300NativeContent;
     if (!isDark) {
       return ForumDisplayThemePalette(
         background: native.background,

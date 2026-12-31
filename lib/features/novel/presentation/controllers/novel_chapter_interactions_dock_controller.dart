@@ -1,7 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/library_shared/domain/models/reader_corner_dock_side.dart';
-import 'package:y300/features/novel/data/preferences/novel_chapter_interactions_dock_preferences_provider.dart';
-import 'package:y300/features/novel/domain/models/novel_chapter_interactions_dock_preferences.dart';
+import 'package:yuri300/features/library_shared/domain/models/reader_corner_dock_side.dart';
+import 'package:yuri300/features/novel/data/preferences/novel_chapter_interactions_dock_preferences_provider.dart';
+import 'package:yuri300/features/novel/domain/models/novel_chapter_interactions_dock_preferences.dart';
 
 final novelChapterInteractionsDockControllerProvider =
     AsyncNotifierProvider<

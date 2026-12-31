@@ -1,9 +1,9 @@
 import 'package:continuous_image_geometry/continuous_image_geometry.dart';
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/forum_image_request_resolver.dart';
-import 'package:y300/features/reader_shared/domain/continuous_image/continuous_image.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_request_resolver.dart';
+import 'package:yuri300/features/reader_shared/domain/continuous_image/continuous_image.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
 
 /// Immutable snapshot of one rendered article or comment, never a whole feed.
 final class BlogImageReaderRequest {

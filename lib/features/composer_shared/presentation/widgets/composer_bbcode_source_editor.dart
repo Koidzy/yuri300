@@ -1,15 +1,15 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_insertion_models.dart';
-import 'package:y300/features/composer_shared/domain/models/sticker_models.dart';
-import 'package:y300/features/composer_shared/presentation/bbcode/composer_bbcode_command.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_bbcode_context_menu.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_bbcode_toolbar.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/sticker_picker_sheet.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_toolbar_action.dart';
-import 'package:y300/shared/widgets/forum_content_spacing.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_insertion_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/sticker_models.dart';
+import 'package:yuri300/features/composer_shared/presentation/bbcode/composer_bbcode_command.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_bbcode_context_menu.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_bbcode_toolbar.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/sticker_picker_sheet.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_toolbar_action.dart';
+import 'package:yuri300/shared/widgets/forum_content_spacing.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 class ComposerBbCodeSourceEditor extends StatelessWidget {
   const ComposerBbCodeSourceEditor({

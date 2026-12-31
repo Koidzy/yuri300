@@ -1,7 +1,7 @@
 import 'package:flutter/foundation.dart';
-import 'package:y300/features/cache/domain/services/forum_image_precache_service.dart';
-import 'package:y300/features/reader_shared/domain/continuous_image/continuous_image.dart';
-import 'package:y300/features/reader_shared/domain/image_session/reader_image_session.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_precache_service.dart';
+import 'package:yuri300/features/reader_shared/domain/continuous_image/continuous_image.dart';
+import 'package:yuri300/features/reader_shared/domain/image_session/reader_image_session.dart';
 
 enum ReaderImageSessionStatus { idle, diskReady, decoded, failed }
 

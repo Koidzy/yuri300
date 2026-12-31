@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/thread/domain/services/forum_post_dom_extractor.dart';
+import 'package:yuri300/features/thread/domain/services/forum_post_dom_extractor.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 void main() {

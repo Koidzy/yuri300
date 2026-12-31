@@ -2,13 +2,13 @@ import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/core/network/api_result.dart';
-import 'package:y300/features/thread/domain/models/thread_post_rating_details.dart';
-import 'package:y300/features/thread/domain/models/thread_ui_feedback.dart';
-import 'package:y300/features/thread/presentation/models/thread_post_load_state.dart';
-import 'package:y300/features/thread/presentation/models/thread_post_loading_content.dart';
-import 'package:y300/features/thread/presentation/services/thread_post_comments_loader.dart';
-import 'package:y300/features/thread/presentation/services/thread_post_ratings_loader.dart';
+import 'package:yuri300/core/network/api_result.dart';
+import 'package:yuri300/features/thread/domain/models/thread_post_rating_details.dart';
+import 'package:yuri300/features/thread/domain/models/thread_ui_feedback.dart';
+import 'package:yuri300/features/thread/presentation/models/thread_post_load_state.dart';
+import 'package:yuri300/features/thread/presentation/models/thread_post_loading_content.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_post_comments_loader.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_post_ratings_loader.dart';
 
 void main() {
   test(

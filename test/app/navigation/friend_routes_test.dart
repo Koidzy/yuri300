@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/navigation/friend_routes.dart';
-import 'package:y300/app/navigation/message_routes.dart';
-import 'package:y300/core/network/yamibo_forum_transport_providers.dart';
-import 'package:y300/features/profile/data/providers/friend_read_providers.dart';
-import 'package:y300/features/auth/application/verified_session_owner.dart';
+import 'package:yuri300/app/navigation/friend_routes.dart';
+import 'package:yuri300/app/navigation/message_routes.dart';
+import 'package:yuri300/core/network/yamibo_forum_transport_providers.dart';
+import 'package:yuri300/features/profile/data/providers/friend_read_providers.dart';
+import 'package:yuri300/features/auth/application/verified_session_owner.dart';
 
 import '../../features/profile/test_support/friend_read_fixture.dart';
 import '../../test_support/localized_test_app.dart';

@@ -5,38 +5,38 @@ import 'package:flutter_cache_manager/flutter_cache_manager.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart'
     show ThreadReadInvalidation;
-import 'package:y300/core/config/app_config.dart';
-import 'package:y300/core/media/encoded_image_dimension_probe.dart';
-import 'package:y300/core/network/yamibo_forum_client_provider.dart';
-import 'package:y300/features/cache/data/services/cache_diagnostic_export_service.dart';
-import 'package:y300/features/cache/data/services/cache_budget_coordinator.dart';
-import 'package:y300/features/cache/data/providers/cache_mutation_provider.dart';
-import 'package:y300/features/cache/data/services/default_image_cache_service.dart';
-import 'package:y300/features/cache/data/services/long_term_image_revalidator.dart';
-import 'package:y300/features/cache/data/services/document_cache_service.dart';
-import 'package:y300/features/cache/data/providers/image_cache_directory_provider.dart';
-import 'package:y300/features/cache/data/services/image_cache_manager_factory.dart';
-import 'package:y300/features/cache/data/services/image_cache_file_access.dart';
-import 'package:y300/features/cache/data/services/image_cache_diagnostic_recorder.dart';
-import 'package:y300/features/cache/data/services/image_cache_access_recorder.dart';
-import 'package:y300/features/cache/data/services/y300_forum_resource_file_service.dart';
-import 'package:y300/features/cache/data/repositories/image_cache_repository.dart';
-import 'package:y300/features/cache/data/services/parsed_snapshot_cache_service.dart';
-import 'package:y300/features/cache/data/services/forum_home_snapshot_mirror.dart';
-import 'package:y300/features/cache/data/services/protected_cover_file_store.dart';
-import 'package:y300/features/cache/domain/models/document_cache_models.dart';
-import 'package:y300/features/cache/domain/models/cache_capacity_models.dart';
-import 'package:y300/features/cache/domain/models/cache_diagnostic_models.dart';
-import 'package:y300/features/cache/domain/services/forum_image_dimension_index.dart';
-import 'package:y300/features/cache/domain/services/forum_image_precache_service.dart';
-import 'package:y300/features/cache/domain/services/forum_image_request_resolver.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
-import 'package:y300/features/cache/domain/services/native_page_cache_invalidation_service.dart';
-import 'package:y300/features/cache/domain/models/parsed_snapshot_cache_models.dart';
-import 'package:y300/features/cache/domain/services/protected_cover_cache_maintenance.dart';
-import 'package:y300/features/cache/presentation/services/default_forum_image_precache_service.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/storage/data/storage_providers.dart';
+import 'package:yuri300/core/config/app_config.dart';
+import 'package:yuri300/core/media/encoded_image_dimension_probe.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_provider.dart';
+import 'package:yuri300/features/cache/data/services/cache_diagnostic_export_service.dart';
+import 'package:yuri300/features/cache/data/services/cache_budget_coordinator.dart';
+import 'package:yuri300/features/cache/data/providers/cache_mutation_provider.dart';
+import 'package:yuri300/features/cache/data/services/default_image_cache_service.dart';
+import 'package:yuri300/features/cache/data/services/long_term_image_revalidator.dart';
+import 'package:yuri300/features/cache/data/services/document_cache_service.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_directory_provider.dart';
+import 'package:yuri300/features/cache/data/services/image_cache_manager_factory.dart';
+import 'package:yuri300/features/cache/data/services/image_cache_file_access.dart';
+import 'package:yuri300/features/cache/data/services/image_cache_diagnostic_recorder.dart';
+import 'package:yuri300/features/cache/data/services/image_cache_access_recorder.dart';
+import 'package:yuri300/features/cache/data/services/yuri300_forum_resource_file_service.dart';
+import 'package:yuri300/features/cache/data/repositories/image_cache_repository.dart';
+import 'package:yuri300/features/cache/data/services/parsed_snapshot_cache_service.dart';
+import 'package:yuri300/features/cache/data/services/forum_home_snapshot_mirror.dart';
+import 'package:yuri300/features/cache/data/services/protected_cover_file_store.dart';
+import 'package:yuri300/features/cache/domain/models/document_cache_models.dart';
+import 'package:yuri300/features/cache/domain/models/cache_capacity_models.dart';
+import 'package:yuri300/features/cache/domain/models/cache_diagnostic_models.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_dimension_index.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_precache_service.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_request_resolver.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/features/cache/domain/services/native_page_cache_invalidation_service.dart';
+import 'package:yuri300/features/cache/domain/models/parsed_snapshot_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/protected_cover_cache_maintenance.dart';
+import 'package:yuri300/features/cache/presentation/services/default_forum_image_precache_service.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/storage/data/storage_providers.dart';
 
 export 'cache_mutation_provider.dart';
 
@@ -51,7 +51,7 @@ final imageCacheManagerFactoryProvider = Provider<ImageCacheManagerFactory>((
   return ImageCacheManagerFactory(
     repository: ref.watch(imageCacheRepositoryProvider),
     fileAccess: ref.watch(imageCacheFileAccessProvider),
-    fileService: Y300ForumResourceFileService(
+    fileService: Yuri300ForumResourceFileService(
       client: ref.watch(yamiboForumResourceClientProvider),
       siteOrigin: Uri.parse(AppConfig.siteBaseUrl),
     ),
@@ -161,7 +161,7 @@ final imageCacheServiceProvider = Provider<ImageCacheService>((ref) {
     failureScopeFor: () => sourceRuntime.current,
     revalidator: LongTermImageRevalidator(
       repository: repository,
-      fileService: Y300ForumResourceFileService(
+      fileService: Yuri300ForumResourceFileService(
         client: ref.watch(yamiboForumResourceClientProvider),
         siteOrigin: Uri.parse(AppConfig.siteBaseUrl),
       ),

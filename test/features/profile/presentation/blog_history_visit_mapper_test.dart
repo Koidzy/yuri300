@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/history/domain/models/blog_history_target.dart';
-import 'package:y300/features/history/domain/models/history_models.dart';
-import 'package:y300/features/profile/presentation/blog/blog_history_visit_mapper.dart';
+import 'package:yuri300/features/history/domain/models/blog_history_target.dart';
+import 'package:yuri300/features/history/domain/models/history_models.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_history_visit_mapper.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 import '../test_support/blog_navigation_fixture.dart';

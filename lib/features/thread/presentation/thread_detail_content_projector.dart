@@ -1,13 +1,13 @@
-import 'package:y300/features/thread/presentation/thread_post_text_slots.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/html_text_node_conversion_service.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/plain_text_batch_conversion_service.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_diagnostics.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_converter.dart';
+import 'package:yuri300/features/thread/presentation/thread_post_text_slots.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/html_text_node_conversion_service.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/plain_text_batch_conversion_service.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_diagnostics.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_converter.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/thread/presentation/thread_content_projection_executor.dart';
-import 'package:y300/features/thread/presentation/thread_detail_content_projection.dart';
-import 'package:y300/features/thread/presentation/thread_detail_state.dart';
+import 'package:yuri300/features/thread/presentation/thread_content_projection_executor.dart';
+import 'package:yuri300/features/thread/presentation/thread_detail_content_projection.dart';
+import 'package:yuri300/features/thread/presentation/thread_detail_state.dart';
 
 final class ThreadDetailContentProjector {
   const ThreadDetailContentProjector({

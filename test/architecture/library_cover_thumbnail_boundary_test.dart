@@ -1,11 +1,11 @@
-import 'package:y300/features/library_shared/data/services/library_cover_thumbnail_store.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_thumbnail_store.dart';
 import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/library_shared/data/providers/library_cover_thumbnail_providers.dart';
-import 'package:y300/features/library_shared/presentation/images/library_cover_load_trace.dart';
+import 'package:yuri300/features/library_shared/data/providers/library_cover_thumbnail_providers.dart';
+import 'package:yuri300/features/library_shared/presentation/images/library_cover_load_trace.dart';
 
 void main() {
   String source(String path) => File(path).readAsStringSync(encoding: utf8);
@@ -71,6 +71,6 @@ void main() {
       expect(trace, isNot(contains(forbidden)));
     }
     expect(trace, contains('!kReleaseMode'));
-    expect(trace, contains('Y300_COVER_TRACE'));
+    expect(trace, contains('Yuri300_COVER_TRACE'));
   });
 }

@@ -1,22 +1,22 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter_cache_manager/flutter_cache_manager.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart'
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart'
     as image_cache;
-import 'package:y300/features/comic/domain/repositories/comic_repository.dart';
-import 'package:y300/features/comic/data/use_cases/comic_shelf_category_assign_use_case_impl.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/comic/data/repositories/local_comic_repository.dart';
-import 'package:y300/features/comic/domain/services/comic_duplicate_merge_service.dart';
-import 'package:y300/features/comic/domain/services/comic_comment_loader.dart';
-import 'package:y300/features/comic/domain/services/comic_comment_diagnostics.dart';
-import 'package:y300/features/comic/domain/services/comic_reader_events.dart';
-import 'package:y300/features/comic/domain/services/comic_reader_feature_flags.dart';
-import 'package:y300/features/comic/domain/services/comic_reading_state_writer.dart';
-import 'package:y300/features/library_shared/data/providers/library_state_providers.dart';
-import 'package:y300/features/library_shared/data/providers/library_cover_providers.dart';
-import 'package:y300/features/library_shared/domain/services/shelf_category_assign_use_case.dart';
-import 'package:y300/features/thread/data/providers/thread_repository_providers.dart';
+import 'package:yuri300/features/comic/domain/repositories/comic_repository.dart';
+import 'package:yuri300/features/comic/data/use_cases/comic_shelf_category_assign_use_case_impl.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/comic/data/repositories/local_comic_repository.dart';
+import 'package:yuri300/features/comic/domain/services/comic_duplicate_merge_service.dart';
+import 'package:yuri300/features/comic/domain/services/comic_comment_loader.dart';
+import 'package:yuri300/features/comic/domain/services/comic_comment_diagnostics.dart';
+import 'package:yuri300/features/comic/domain/services/comic_reader_events.dart';
+import 'package:yuri300/features/comic/domain/services/comic_reader_feature_flags.dart';
+import 'package:yuri300/features/comic/domain/services/comic_reading_state_writer.dart';
+import 'package:yuri300/features/library_shared/data/providers/library_state_providers.dart';
+import 'package:yuri300/features/library_shared/data/providers/library_cover_providers.dart';
+import 'package:yuri300/features/library_shared/domain/services/shelf_category_assign_use_case.dart';
+import 'package:yuri300/features/thread/data/providers/thread_repository_providers.dart';
 
 final comicRepositoryProvider = Provider<ComicRepository>((ref) {
   return LocalComicRepository(

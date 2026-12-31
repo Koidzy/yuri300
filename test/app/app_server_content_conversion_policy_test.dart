@@ -3,12 +3,12 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/localization/app_locale_resolution.dart';
-import 'package:y300/app/localization/app_server_content_conversion_policy.dart';
-import 'package:y300/app/localization/app_server_content_conversion_provider.dart';
-import 'package:y300/app/settings/app_appearance_controller.dart';
-import 'package:y300/app/settings/app_appearance_settings.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/app/localization/app_locale_resolution.dart';
+import 'package:yuri300/app/localization/app_server_content_conversion_policy.dart';
+import 'package:yuri300/app/localization/app_server_content_conversion_provider.dart';
+import 'package:yuri300/app/settings/app_appearance_controller.dart';
+import 'package:yuri300/app/settings/app_appearance_settings.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
 
 void main() {
   group('AppServerContentConversionPolicy', () {

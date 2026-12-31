@@ -1,8 +1,8 @@
 import 'dart:async';
 
-import 'package:y300/core/network/browser_user_agents.dart';
-import 'package:y300/core/network/waf/waf_challenge_clearance.dart';
-import 'package:y300/core/network/waf/waf_challenge_detector.dart';
+import 'package:yuri300/core/network/browser_user_agents.dart';
+import 'package:yuri300/core/network/waf/waf_challenge_clearance.dart';
+import 'package:yuri300/core/network/waf/waf_challenge_detector.dart';
 
 /// Result of a background WAF recovery attempt.
 ///

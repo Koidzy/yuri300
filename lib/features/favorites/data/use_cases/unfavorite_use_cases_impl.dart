@@ -1,11 +1,11 @@
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/favorites/data/repositories/local_favorite_repository.dart';
-import 'package:y300/features/favorites/domain/services/favorite_link_service.dart';
-import 'package:y300/features/favorites/domain/use_cases/unfavorite_use_cases.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/services/library_shelf_refresh_bus.dart';
-import 'package:y300/features/library_shared/domain/services/work_purge_service.dart';
-import 'package:y300/features/thread/domain/thread_content_classifier.dart';
+import 'package:yuri300/features/favorites/data/repositories/local_favorite_repository.dart';
+import 'package:yuri300/features/favorites/domain/services/favorite_link_service.dart';
+import 'package:yuri300/features/favorites/domain/use_cases/unfavorite_use_cases.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_shelf_refresh_bus.dart';
+import 'package:yuri300/features/library_shared/domain/services/work_purge_service.dart';
+import 'package:yuri300/features/thread/domain/thread_content_classifier.dart';
 
 class DefaultUnfavoriteWorkUseCase implements UnfavoriteWorkUseCase {
   const DefaultUnfavoriteWorkUseCase({

@@ -1,6 +1,6 @@
-import 'package:y300/features/thread/domain/models/thread_image_open_models.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/features/thread/presentation/services/thread_image_reader_continuous_image_adapter.dart';
+import 'package:yuri300/features/thread/domain/models/thread_image_open_models.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_image_reader_continuous_image_adapter.dart';
 
 class NovelHtmlImageReaderBridge {
   const NovelHtmlImageReaderBridge({

@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_draft_attachment_sanitizer.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_draft_attachment_sanitizer.dart';
 
 void main() {
   group('ComposerDraftAttachmentSanitizer', () {

@@ -1,8 +1,8 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/messages/presentation/message_command_text.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/messages/presentation/message_command_text.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 void main() {
   for (final locale in [const Locale('zh'), const Locale('zh', 'TW')]) {

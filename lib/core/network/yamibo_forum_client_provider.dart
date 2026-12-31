@@ -1,19 +1,19 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_adapters.dart';
-import 'package:y300/app/startup/message_attention_network_host_provider.dart';
-import 'package:y300/core/config/app_config.dart';
-import 'package:y300/core/network/yamibo_forum_client_host_adapters.dart';
-import 'package:y300/core/network/yamibo_forum_home_cache_owner.dart';
-import 'package:y300/core/network/yamibo_forum_source.dart';
-import 'package:y300/core/network/yamibo_forum_source_cache.dart';
-import 'package:y300/core/network/yamibo_forum_transport_providers.dart';
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
+import 'package:yuri300/app/startup/message_attention_network_host_provider.dart';
+import 'package:yuri300/core/config/app_config.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_host_adapters.dart';
+import 'package:yuri300/core/network/yamibo_forum_home_cache_owner.dart';
+import 'package:yuri300/core/network/yamibo_forum_source.dart';
+import 'package:yuri300/core/network/yamibo_forum_source_cache.dart';
+import 'package:yuri300/core/network/yamibo_forum_transport_providers.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart';
 
 export 'yamibo_forum_transport_providers.dart';
 export 'yamibo_forum_source.dart';
 
-typedef Y300ThreadDetailHtmlDecoder =
+typedef Yuri300ThreadDetailHtmlDecoder =
     ThreadDetailData Function(
       String html, {
       required String fallbackTid,
@@ -21,13 +21,13 @@ typedef Y300ThreadDetailHtmlDecoder =
       String fallbackSubject,
     });
 
-typedef Y300ThreadDetailApiDecoder =
+typedef Yuri300ThreadDetailApiDecoder =
     ThreadDetailData Function(
       Map<String, dynamic> variables, {
       required int page,
     });
 
-Y300ThreadDetailHtmlDecoder createY300ThreadDetailHtmlDecoder() {
+Yuri300ThreadDetailHtmlDecoder createYuri300ThreadDetailHtmlDecoder() {
   final parser = ThreadDetailHtmlParser(
     siteOrigin: Uri.parse(AppConfig.siteBaseUrl),
   );
@@ -44,23 +44,23 @@ Y300ThreadDetailHtmlDecoder createY300ThreadDetailHtmlDecoder() {
   );
 }
 
-Y300ThreadDetailApiDecoder createY300ThreadDetailApiDecoder() {
+Yuri300ThreadDetailApiDecoder createYuri300ThreadDetailApiDecoder() {
   const mapper = ThreadDetailApiMapper();
   return (variables, {required page}) =>
       mapper.mapVariables(variables, page: page);
 }
 
 final yamiboThreadDetailHtmlDecoderProvider =
-    Provider<Y300ThreadDetailHtmlDecoder>((ref) {
-      return createY300ThreadDetailHtmlDecoder();
+    Provider<Yuri300ThreadDetailHtmlDecoder>((ref) {
+      return createYuri300ThreadDetailHtmlDecoder();
     });
 
 final yamiboThreadDetailApiDecoderProvider =
-    Provider<Y300ThreadDetailApiDecoder>((ref) {
-      return createY300ThreadDetailApiDecoder();
+    Provider<Yuri300ThreadDetailApiDecoder>((ref) {
+      return createYuri300ThreadDetailApiDecoder();
     });
 
-/// Process-wide package facade. Y300 intentionally injects its shared host
+/// Process-wide package facade. Yuri300 intentionally injects its shared host
 /// transport so reads, commands, Cookie state, and WAF recovery stay on one
 /// application-owned session path.
 final yamiboForumClientProvider = Provider<YamiboForumClient>((ref) {
@@ -80,14 +80,14 @@ final yamiboForumClientProvider = Provider<YamiboForumClient>((ref) {
 });
 
 final yamiboForumCookieStoreProvider = Provider<ForumCookieStore>((ref) {
-  return Y300ForumCookieStoreAdapter(ref.watch(cookieStoreProvider));
+  return Yuri300ForumCookieStoreAdapter(ref.watch(cookieStoreProvider));
 });
 
 final yamiboForumSessionStoreProvider = Provider<ForumSessionStore>((ref) {
   var scope = ref.watch(yamiboForumSourceScopeProvider);
   final runtime = ref.watch(yamiboForumSourceRuntimeProvider);
   final homeCacheOwners = ref.watch(yamiboForumHomeCacheOwnerStoreProvider);
-  return Y300ForumSessionAdapter(
+  return Yuri300ForumSessionAdapter(
     ref.watch(yamiboSessionStoreProvider),
     isCurrent: () => scope.isCurrent,
     // Authentication can legitimately change identity during its own
@@ -108,8 +108,8 @@ final yamiboForumSessionStoreProvider = Provider<ForumSessionStore>((ref) {
 
 final yamiboForumDocumentStoreProvider = Provider<ForumDocumentStore>((ref) {
   final scope = ref.watch(yamiboForumSourceScopeProvider);
-  return Y300ScopedForumDocumentStore(
-    Y300ForumDocumentStoreAdapter(
+  return Yuri300ScopedForumDocumentStore(
+    Yuri300ForumDocumentStoreAdapter(
       ref.watch(documentCacheServiceProvider),
       isCurrent: () => scope.isCurrent,
     ),
@@ -120,8 +120,8 @@ final yamiboForumDocumentStoreProvider = Provider<ForumDocumentStore>((ref) {
 
 final yamiboForumSnapshotStoreProvider = Provider<ForumSnapshotStore>((ref) {
   final scope = ref.watch(yamiboForumSourceScopeProvider);
-  return Y300ScopedForumSnapshotStore(
-    Y300ForumSnapshotStoreAdapter(
+  return Yuri300ScopedForumSnapshotStore(
+    Yuri300ForumSnapshotStoreAdapter(
       ref.watch(parsedSnapshotCacheServiceProvider),
       isCurrent: () => scope.isCurrent,
     ),
@@ -132,5 +132,5 @@ final yamiboForumSnapshotStoreProvider = Provider<ForumSnapshotStore>((ref) {
 
 final yamiboForumStickerCatalogStoreProvider =
     Provider<ForumStickerCatalogStore>((ref) {
-      return const Y300ForumStickerCatalogStore();
+      return const Yuri300ForumStickerCatalogStore();
     });

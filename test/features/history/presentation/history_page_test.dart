@@ -7,14 +7,14 @@ import '../../../test_support/localized_test_app.dart';
 import 'package:intl/date_symbol_data_local.dart' as date_symbol_data;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/theme/app_theme.dart';
-import 'package:y300/features/history/domain/models/history_models.dart';
-import 'package:y300/features/history/domain/services/history_clock.dart';
-import 'package:y300/features/history/presentation/controllers/history_controller.dart';
-import 'package:y300/features/history/presentation/history_page.dart';
-import 'package:y300/features/history/presentation/widgets/history_thumbnail.dart';
-import 'package:y300/l10n/app_localizations_zh.dart';
-import 'package:y300/shared/widgets/inline_search_app_bar.dart';
+import 'package:yuri300/app/theme/app_theme.dart';
+import 'package:yuri300/features/history/domain/models/history_models.dart';
+import 'package:yuri300/features/history/domain/services/history_clock.dart';
+import 'package:yuri300/features/history/presentation/controllers/history_controller.dart';
+import 'package:yuri300/features/history/presentation/history_page.dart';
+import 'package:yuri300/features/history/presentation/widgets/history_thumbnail.dart';
+import 'package:yuri300/l10n/app_localizations_zh.dart';
+import 'package:yuri300/shared/widgets/inline_search_app_bar.dart';
 
 import '../test_support/history_test_support.dart';
 

@@ -2,9 +2,9 @@ import 'package:flutter/foundation.dart' show ValueListenable;
 import 'package:flutter/material.dart';
 import '../../../../test_support/localized_test_app.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/library_shared/presentation/reader/reader_gesture_coordinator.dart';
-import 'package:y300/features/library_shared/presentation/reader/reader_paged_turn_motion.dart';
-import 'package:y300/features/library_shared/presentation/reader/reader_tap_zones.dart';
+import 'package:yuri300/features/library_shared/presentation/reader/reader_gesture_coordinator.dart';
+import 'package:yuri300/features/library_shared/presentation/reader/reader_paged_turn_motion.dart';
+import 'package:yuri300/features/library_shared/presentation/reader/reader_tap_zones.dart';
 
 void main() {
   testWidgets('ReaderTapZones center tap triggers callback', (tester) async {

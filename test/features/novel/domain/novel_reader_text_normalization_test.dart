@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/domain/services/novel_reader_text_normalization.dart';
+import 'package:yuri300/features/novel/domain/services/novel_reader_text_normalization.dart';
 
 void main() {
   test(

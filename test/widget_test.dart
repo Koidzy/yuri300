@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/forum/presentation/forum_home_state.dart';
+import 'package:yuri300/features/forum/presentation/forum_home_state.dart';
 
 void main() {
   test(

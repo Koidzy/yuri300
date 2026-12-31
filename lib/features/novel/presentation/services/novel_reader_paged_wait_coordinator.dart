@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:y300/features/novel/presentation/services/novel_reader_pagination_performance_policy.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_pagination_performance_policy.dart';
 
 enum NovelReaderPagedWaitFailure { targetPage, backgroundIdle }
 

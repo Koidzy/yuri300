@@ -3,22 +3,22 @@ import '../../application/forum_html_render_preferences_projection.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_widget_from_html_core/flutter_widget_from_html_core.dart';
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/forum_image_dimension_index.dart';
-import 'package:y300/features/cache/domain/services/forum_image_request_resolver.dart';
-import 'package:y300/features/cache/domain/services/forum_image_precache_service.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_dimension_index.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_request_resolver.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_precache_service.dart';
 import 'package:forum_content_renderer/forum_content_renderer.dart';
-import 'package:y300/features/content_rendering_shared/application/forum_html_image_fade_state.dart';
-import 'package:y300/features/content_rendering_shared/application/forum_html_image_host_provider.dart';
-import 'package:y300/features/content_rendering_shared/application/host/cache_forum_html_image_host.dart';
-import 'package:y300/features/content_rendering_shared/domain/models/forum_html_reader_preferences.dart';
-import 'package:y300/features/content_rendering_shared/application/forum_html_render_preparer.dart';
+import 'package:yuri300/features/content_rendering_shared/application/forum_html_image_fade_state.dart';
+import 'package:yuri300/features/content_rendering_shared/application/forum_html_image_host_provider.dart';
+import 'package:yuri300/features/content_rendering_shared/application/host/cache_forum_html_image_host.dart';
+import 'package:yuri300/features/content_rendering_shared/domain/models/forum_html_reader_preferences.dart';
+import 'package:yuri300/features/content_rendering_shared/application/forum_html_render_preparer.dart';
 
 import '../../application/forum_html_preparation_controller.dart';
 import '../../application/forum_html_preparation_executor.dart';
 
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 class ForumHtmlWidgetPostRenderer extends StatefulWidget {
   const ForumHtmlWidgetPostRenderer({

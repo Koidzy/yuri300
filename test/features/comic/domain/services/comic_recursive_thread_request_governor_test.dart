@@ -1,7 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/comic/domain/services/comic_recursive_thread_request_governor.dart';
+import 'package:yuri300/features/comic/domain/services/comic_recursive_thread_request_governor.dart';
 
 void main() {
   test('default recursive cooldown is 700ms', () {

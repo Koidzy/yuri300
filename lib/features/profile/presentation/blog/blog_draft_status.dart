@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 /// Recovery actions stay separate from the writing surface and remote editor.
 class BlogDraftStatus extends StatelessWidget {

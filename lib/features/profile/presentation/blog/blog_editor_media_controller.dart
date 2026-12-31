@@ -2,7 +2,7 @@ import 'package:file/file.dart';
 import 'package:file/local.dart';
 import 'package:flutter/foundation.dart';
 import 'package:html/parser.dart' as html;
-import 'package:y300/features/composer_shared/data/services/composer_image_picker.dart';
+import 'package:yuri300/features/composer_shared/data/services/composer_image_picker.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 /// Transient album-upload progress for one native blog editor route.

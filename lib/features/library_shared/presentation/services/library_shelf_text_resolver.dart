@@ -1,9 +1,9 @@
-import 'package:y300/features/library_shared/domain/contracts/shelf_module_adapter.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_sort_models.dart';
-import 'package:y300/features/library_shared/presentation/services/library_error_summary.dart';
-import 'package:y300/features/library_shared/presentation/services/library_title_fallback_policy.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/library_shared/domain/contracts/shelf_module_adapter.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_sort_models.dart';
+import 'package:yuri300/features/library_shared/presentation/services/library_error_summary.dart';
+import 'package:yuri300/features/library_shared/presentation/services/library_title_fallback_policy.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 abstract final class LibraryShelfTextResolver {
   static String moduleTitle(AppLocalizations l10n, LibraryModuleKey moduleKey) {

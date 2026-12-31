@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:y300/app/theme/app_theme_family.dart';
-import 'package:y300/app/theme/app_theme_tokens.dart';
+import 'package:yuri300/app/theme/app_theme_family.dart';
+import 'package:yuri300/app/theme/app_theme_tokens.dart';
 
 /// Concrete light/dark color palette used to build Material semantics.
 ///

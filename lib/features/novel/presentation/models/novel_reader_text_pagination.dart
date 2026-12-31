@@ -1,4 +1,4 @@
-import 'package:y300/features/novel/domain/models/novel_reader_marks.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_marks.dart';
 
 final class NovelReaderTextLineRange {
   const NovelReaderTextLineRange({

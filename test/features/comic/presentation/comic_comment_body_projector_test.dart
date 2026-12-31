@@ -1,13 +1,13 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'dart:io';
-import 'package:y300/core/network/yamibo_forum_client_provider.dart';
-import 'package:y300/features/thread/data/services/thread_detail_document_decoder.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_provider.dart';
+import 'package:yuri300/features/thread/data/services/thread_detail_document_decoder.dart';
 import 'package:html/parser.dart' as html;
 import 'package:html/dom.dart' as dom;
-import 'package:y300/features/comic/domain/models/comic_comment_models.dart';
-import 'package:y300/features/comic/presentation/comic_comment_body_projector.dart';
-import 'package:y300/features/comic/presentation/comic_comment_content_projection.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/features/comic/domain/models/comic_comment_models.dart';
+import 'package:yuri300/features/comic/presentation/comic_comment_body_projector.dart';
+import 'package:yuri300/features/comic/presentation/comic_comment_content_projection.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 import '../data/comic_comment_fixtures.dart';
@@ -39,7 +39,7 @@ void main() {
     () {
       final data =
           ThreadDetailDocumentDecoder(
-            createY300ThreadDetailHtmlDecoder(),
+            createYuri300ThreadDetailHtmlDecoder(),
           ).decode(
             File(
               'test/features/comic/data/comic_comment_image_spacing.html',

@@ -3,7 +3,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:flutter/semantics.dart';
-import 'package:y300/features/library_shared/domain/models/reader_corner_dock_side.dart';
+import 'package:yuri300/features/library_shared/domain/models/reader_corner_dock_side.dart';
 
 /// Keeps Scaffold's anchor in layout while only the overlay follows the finger.
 class ReaderCornerDock extends StatefulWidget {

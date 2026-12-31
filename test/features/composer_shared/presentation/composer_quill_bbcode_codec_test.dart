@@ -2,11 +2,11 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_quill/flutter_quill.dart';
 import 'package:flutter_quill/quill_delta.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_insertion_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_insertion_models.dart';
 import 'package:forum_markup_core/forum_markup_core.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_bbcode_codec.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_embeds.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_selection_adapter.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_bbcode_codec.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_embeds.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_selection_adapter.dart';
 
 void main() {
   const codec = ComposerQuillBbCodeCodec();

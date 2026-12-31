@@ -1,11 +1,11 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/core/network/yamibo_forum_client_provider.dart';
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
-import 'package:y300/features/comic/data/providers/comic_providers.dart';
-import 'package:y300/features/comic/data/services/network_comic_reader_service.dart';
-import 'package:y300/features/comic/domain/services/comic_first_episode_cover_service.dart';
-import 'package:y300/features/comic/domain/services/comic_reader_service.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_provider.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart';
+import 'package:yuri300/features/comic/data/providers/comic_providers.dart';
+import 'package:yuri300/features/comic/data/services/network_comic_reader_service.dart';
+import 'package:yuri300/features/comic/domain/services/comic_first_episode_cover_service.dart';
+import 'package:yuri300/features/comic/domain/services/comic_reader_service.dart';
 
 final comicEpisodeCatalogRepositoryProvider =
     Provider<ComicEpisodeCatalogRepository>((ref) {

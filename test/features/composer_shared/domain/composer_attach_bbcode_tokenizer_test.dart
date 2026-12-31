@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_preview_models.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_attach_bbcode_tokenizer.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_attachment_preview_resolvers.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_preview_models.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_attach_bbcode_tokenizer.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_attachment_preview_resolvers.dart';
 
 void main() {
   group('ComposerAttachBbCodeTokenizer', () {
@@ -13,7 +13,7 @@ void main() {
         tokenizer.encodeForPreview('正文\n[attach]123[/attach]', [
           _uploadedAttachment(aid: '123'),
         ]),
-        '正文\n[y300attach]123[/y300attach]',
+        '正文\n[yuri300attach]123[/yuri300attach]',
       );
     });
 
@@ -32,7 +32,7 @@ void main() {
           '[attach]123[/attach]\n文字\n[attach]456[/attach]',
           [_uploadedAttachment(aid: '456'), _uploadedAttachment(aid: '123')],
         ),
-        '[y300attach]123[/y300attach]\n文字\n[y300attach]456[/y300attach]',
+        '[yuri300attach]123[/yuri300attach]\n文字\n[yuri300attach]456[/yuri300attach]',
       );
     });
 
@@ -41,7 +41,7 @@ void main() {
         tokenizer.encodeForPreview('[attachimg]123[/attachimg]', [
           _uploadedAttachment(aid: '123'),
         ]),
-        '[y300attachimg]123[/y300attachimg]',
+        '[yuri300attachimg]123[/yuri300attachimg]',
       );
     });
 
@@ -64,7 +64,7 @@ void main() {
           '[attachimg]123[/attachimg]',
           resolver,
         ),
-        '[y300attachimg]123[/y300attachimg]',
+        '[yuri300attachimg]123[/yuri300attachimg]',
       );
     });
 
@@ -85,7 +85,7 @@ void main() {
         tokenizer.encodeForPreview('[b]正文[/b]{:9_656:}[attach]123[/attach]', [
           _uploadedAttachment(aid: '123'),
         ]),
-        '[b]正文[/b]{:9_656:}[y300attach]123[/y300attach]',
+        '[b]正文[/b]{:9_656:}[yuri300attach]123[/yuri300attach]',
       );
     });
   });

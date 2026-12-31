@@ -1,5 +1,5 @@
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_converter.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_converter.dart';
 
 /// Pass-through converter — returns input unchanged.
 final class IdentityTextConverter implements TextConverter {

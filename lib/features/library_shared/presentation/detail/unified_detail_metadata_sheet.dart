@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/library_shared/domain/contracts/detail_module_adapter.dart';
-import 'package:y300/features/library_shared/presentation/services/library_detail_text_resolver.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/library_shared/domain/contracts/detail_module_adapter.dart';
+import 'package:yuri300/features/library_shared/presentation/services/library_detail_text_resolver.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 class UnifiedDetailMetadataSheet extends StatefulWidget {
   const UnifiedDetailMetadataSheet({

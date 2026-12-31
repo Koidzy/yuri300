@@ -1,7 +1,7 @@
 import 'dart:async';
 
-import 'package:y300/features/cache/domain/models/cache_capacity_models.dart';
-import 'package:y300/features/cache/domain/models/storage_usage_models.dart';
+import 'package:yuri300/features/cache/domain/models/cache_capacity_models.dart';
+import 'package:yuri300/features/cache/domain/models/storage_usage_models.dart';
 
 final class CacheMutationBus
     implements CacheMutationReporter, CacheMutationSource {

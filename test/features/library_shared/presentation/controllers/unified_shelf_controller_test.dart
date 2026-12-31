@@ -2,15 +2,15 @@ import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/library_shared/domain/contracts/library_view_preferences_repository.dart';
-import 'package:y300/features/library_shared/domain/contracts/shelf_module_adapter.dart';
-import 'package:y300/features/library_shared/domain/models/library_filter_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_sort_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_view_preferences.dart';
-import 'package:y300/features/library_shared/domain/services/library_shelf_refresh_bus.dart';
-import 'package:y300/features/library_shared/domain/services/shelf_feature_flags.dart';
-import 'package:y300/features/library_shared/presentation/controllers/unified_shelf_controller.dart';
+import 'package:yuri300/features/library_shared/domain/contracts/library_view_preferences_repository.dart';
+import 'package:yuri300/features/library_shared/domain/contracts/shelf_module_adapter.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_filter_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_sort_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_view_preferences.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_shelf_refresh_bus.dart';
+import 'package:yuri300/features/library_shared/domain/services/shelf_feature_flags.dart';
+import 'package:yuri300/features/library_shared/presentation/controllers/unified_shelf_controller.dart';
 
 void main() {
   group('UnifiedShelfController', () {

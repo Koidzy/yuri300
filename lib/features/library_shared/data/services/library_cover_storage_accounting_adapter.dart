@@ -1,6 +1,6 @@
-import 'package:y300/features/cache/domain/models/storage_usage_models.dart';
-import 'package:y300/features/library_shared/data/services/library_cover_store.dart';
-import 'package:y300/features/library_shared/data/services/library_cover_thumbnail_store.dart';
+import 'package:yuri300/features/cache/domain/models/storage_usage_models.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_store.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_thumbnail_store.dart';
 
 class LibraryCoverStorageAccountingAdapter implements StorageAccountingAdapter {
   const LibraryCoverStorageAccountingAdapter({

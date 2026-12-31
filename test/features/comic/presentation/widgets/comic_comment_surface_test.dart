@@ -3,7 +3,7 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import '../../../../test_support/localized_test_app.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/comic/presentation/widgets/comic_comment_surface.dart';
+import 'package:yuri300/features/comic/presentation/widgets/comic_comment_surface.dart';
 
 void main() {
   testWidgets('feedback states expose stable semantics', (tester) async {

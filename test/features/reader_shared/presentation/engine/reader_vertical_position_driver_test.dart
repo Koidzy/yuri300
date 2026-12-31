@@ -1,7 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/reader_shared/presentation/engine/reader_vertical_position_driver.dart';
+import 'package:yuri300/features/reader_shared/presentation/engine/reader_vertical_position_driver.dart';
 
 void main() {
   test(

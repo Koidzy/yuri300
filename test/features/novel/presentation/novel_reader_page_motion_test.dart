@@ -3,9 +3,9 @@ import 'dart:ui' as ui;
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_preferences.dart';
-import 'package:y300/features/novel/presentation/widgets/novel_reader_page_motion.dart';
-import 'package:y300/features/novel/presentation/widgets/novel_reader_paragraph_motion.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_preferences.dart';
+import 'package:yuri300/features/novel/presentation/widgets/novel_reader_page_motion.dart';
+import 'package:yuri300/features/novel/presentation/widgets/novel_reader_paragraph_motion.dart';
 
 void main() {
   test('live snap speed changes time without changing page destination', () {

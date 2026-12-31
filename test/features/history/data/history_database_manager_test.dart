@@ -1,9 +1,9 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-import 'package:y300/features/history/data/local/history_database_manager.dart';
-import 'package:y300/features/history/data/repositories/sqflite_history_repository.dart';
-import 'package:y300/features/history/data/services/history_data_lifecycle_service.dart';
-import 'package:y300/features/history/domain/models/history_models.dart';
+import 'package:yuri300/features/history/data/local/history_database_manager.dart';
+import 'package:yuri300/features/history/data/repositories/sqflite_history_repository.dart';
+import 'package:yuri300/features/history/data/services/history_data_lifecycle_service.dart';
+import 'package:yuri300/features/history/domain/models/history_models.dart';
 
 void main() {
   sqfliteFfiInit();

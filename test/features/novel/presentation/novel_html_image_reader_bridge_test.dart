@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/presentation/services/novel_html_image_reader_bridge.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_html_image_reader_bridge.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
 
 void main() {
   test('novel image reader requests leave display spacing to the engine', () {

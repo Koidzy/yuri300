@@ -1,4 +1,4 @@
-import 'package:y300/features/comic/domain/services/comic_episode_images_fetch_result.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_images_fetch_result.dart';
 
 /// 阅读器拉取单话图片失败的领域异常。
 ///

@@ -1,5 +1,5 @@
-import 'package:y300/core/config/app_config.dart';
-import 'package:y300/core/network/site_url_resolver.dart';
+import 'package:yuri300/core/config/app_config.dart';
+import 'package:yuri300/core/network/site_url_resolver.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 enum YamiboForumLinkKind {

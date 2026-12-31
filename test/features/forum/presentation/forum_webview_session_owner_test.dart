@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/core/network/yamibo/yamibo_session_snapshot.dart';
-import 'package:y300/core/network/yamibo/yamibo_session_store.dart';
-import 'package:y300/features/forum/presentation/webview/forum_webview_session_owner.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_session_snapshot.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_session_store.dart';
+import 'package:yuri300/features/forum/presentation/webview/forum_webview_session_owner.dart';
 
 YamiboSessionSnapshot _snapshot(String uid, {String formhash = 'proof'}) =>
     YamiboSessionSnapshot(

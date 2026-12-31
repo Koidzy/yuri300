@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/library_shared/presentation/reader/reader_chrome_palette.dart';
-import 'package:y300/features/library_shared/presentation/reader/reader_models.dart';
-import 'package:y300/features/library_shared/presentation/reader/reader_progress_control.dart';
-import 'package:y300/features/library_shared/presentation/reader/reader_tool_button.dart';
+import 'package:yuri300/features/library_shared/presentation/reader/reader_chrome_palette.dart';
+import 'package:yuri300/features/library_shared/presentation/reader/reader_models.dart';
+import 'package:yuri300/features/library_shared/presentation/reader/reader_progress_control.dart';
+import 'package:yuri300/features/library_shared/presentation/reader/reader_tool_button.dart';
 
 class ReaderBottomOverlayPanel extends StatelessWidget {
   const ReaderBottomOverlayPanel({super.key, required this.config});

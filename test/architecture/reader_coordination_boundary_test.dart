@@ -68,8 +68,8 @@ import 'dart:ui';
 import '../../data/new_store.dart';
 import '../reader_preferences/reader_preferences_provider.dart';
 import 'reader_capability.dart';
-import 'package:y300/app/startup/new_provider.dart';
-import 'package:y300/features/novel/domain/new_model.dart';
+import 'package:yuri300/app/startup/new_provider.dart';
+import 'package:yuri300/features/novel/domain/new_model.dart';
 '''),
           hasLength(8),
         );
@@ -92,9 +92,9 @@ import '../../domain/continuous_image/continuous_image_models.dart';
     () {
       expect(
         _violations('lib/features/comic/presentation/new_reader.dart', '''
-import 'package:y300/features/reader_shared/presentation/engine/reader_image_session_coordinator.dart';
+import 'package:yuri300/features/reader_shared/presentation/engine/reader_image_session_coordinator.dart';
 import '../../reader_shared/presentation/engine/reader_restore_coordinator.dart'
-  if (dart.library.io) 'package:y300/features/reader_shared/presentation/engine/reader_seek_coordinator.dart';
+  if (dart.library.io) 'package:yuri300/features/reader_shared/presentation/engine/reader_seek_coordinator.dart';
 '''),
         hasLength(3),
       );
@@ -108,8 +108,8 @@ export 'reader_seek_coordinator.dart';
       );
       expect(
         _violations('lib/features/comic/presentation/new_reader.dart', '''
-import 'package:y300/features/reader_shared/presentation/engine/engine.dart';
-import 'package:y300/features/reader_shared/domain/image_session/reader_image_session.dart';
+import 'package:yuri300/features/reader_shared/presentation/engine/engine.dart';
+import 'package:yuri300/features/reader_shared/domain/image_session/reader_image_session.dart';
 '''),
         isEmpty,
       );
@@ -128,7 +128,7 @@ import '../widgets/novel_reader_html_paged_surface.dart';
 import '../../domain/models/novel_reader_marks.dart';
 import '../../data/models/novel_models.dart';
 import 'novel_reader_pagination_restore_policy.dart';
-import 'package:y300/core/preferences/preference_store.dart';
+import 'package:yuri300/core/preferences/preference_store.dart';
 '''),
         hasLength(8),
       );
@@ -141,7 +141,7 @@ import 'novel_reader_pagination_performance_policy.dart';
       );
       expect(
         _violations('lib/features/thread/presentation/new_page.dart', '''
-import 'package:y300/features/novel/presentation/services/novel_reader_paged_wait_coordinator.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_paged_wait_coordinator.dart';
 '''),
         hasLength(1),
       );
@@ -156,8 +156,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'dart:ui';
 import '../../data/new_repository.dart';
 import '../controllers/comic_reader_controller.dart';
-import 'package:y300/app/theme/app_theme.dart';
-import 'package:y300/features/reader_shared/domain/image_session/reader_image_session.dart';
+import 'package:yuri300/app/theme/app_theme.dart';
+import 'package:yuri300/features/reader_shared/domain/image_session/reader_image_session.dart';
 '''),
       hasLength(7),
     );
@@ -170,7 +170,7 @@ import '../../domain/services/comic_reader_service.dart';
     );
     expect(
       _violations('lib/features/thread/presentation/new_reader.dart', '''
-import 'package:y300/features/comic/presentation/services/comic_reader_image_recovery_coordinator.dart';
+import 'package:yuri300/features/comic/presentation/services/comic_reader_image_recovery_coordinator.dart';
 '''),
       hasLength(1),
     );
@@ -192,8 +192,8 @@ import '../data/preferences/new_repository.dart';
 import '../presentation/controllers/novel_reader_controller.dart';
 import 'package:flutter/foundation.dart';
 import 'dart:ui';
-import 'package:y300/app/theme/app_theme.dart';
-import 'package:y300/features/reader_shared/presentation/engine/engine.dart';
+import 'package:yuri300/app/theme/app_theme.dart';
+import 'package:yuri300/features/reader_shared/presentation/engine/engine.dart';
 '''),
           hasLength(6),
         );

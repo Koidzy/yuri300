@@ -3,12 +3,12 @@ import 'dart:convert';
 import 'dart:async';
 
 import 'package:crypto/crypto.dart';
-import 'package:y300/features/novel/data/models/novel_models.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_document.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_marks.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_html_preparation_service.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_prepared_chapter.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/novel/data/models/novel_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_document.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_marks.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_html_preparation_service.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_prepared_chapter.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
 
 /// A bounded process-local cache for prepared HTML documents.
 ///

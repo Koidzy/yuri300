@@ -2,15 +2,15 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/comic/data/providers/comic_providers.dart';
-import 'package:y300/features/comic/presentation/comic_detail_page.dart';
-import 'package:y300/features/history/domain/models/blog_history_target.dart';
-import 'package:y300/features/history/domain/models/history_models.dart';
-import 'package:y300/features/novel/data/providers/novel_providers.dart';
-import 'package:y300/features/novel/presentation/novel_detail_page.dart';
-import 'package:y300/features/profile/presentation/profile_blog_page.dart';
-import 'package:y300/features/thread/presentation/thread_detail_page.dart';
-import 'package:y300/app/navigation/thread_entry_opener.dart';
+import 'package:yuri300/features/comic/data/providers/comic_providers.dart';
+import 'package:yuri300/features/comic/presentation/comic_detail_page.dart';
+import 'package:yuri300/features/history/domain/models/blog_history_target.dart';
+import 'package:yuri300/features/history/domain/models/history_models.dart';
+import 'package:yuri300/features/novel/data/providers/novel_providers.dart';
+import 'package:yuri300/features/novel/presentation/novel_detail_page.dart';
+import 'package:yuri300/features/profile/presentation/profile_blog_page.dart';
+import 'package:yuri300/features/thread/presentation/thread_detail_page.dart';
+import 'package:yuri300/app/navigation/thread_entry_opener.dart';
 
 typedef HistoryWorkAvailabilityLoader = Future<bool> Function(String workId);
 typedef HistoryNativeThreadPageBuilder =

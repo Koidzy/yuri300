@@ -7,16 +7,16 @@ import 'package:flutter/material.dart';
 import 'package:flutter_cache_manager/flutter_cache_manager.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/core/media/cover_aware_resize_image.dart';
-import 'package:y300/core/network/yamibo_forum_transport_providers.dart';
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
-import 'package:y300/features/cache/presentation/widgets/library_cached_image.dart';
-import 'package:y300/features/image_loading/data/app_image_cache_manager.dart';
-import 'package:y300/features/image_loading/data/app_image_providers.dart';
-import 'package:y300/shared/widgets/forum_cached_avatar.dart';
-import 'package:y300/shared/widgets/forum_default_avatar.dart';
+import 'package:yuri300/core/media/cover_aware_resize_image.dart';
+import 'package:yuri300/core/network/yamibo_forum_transport_providers.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/features/cache/presentation/widgets/library_cached_image.dart';
+import 'package:yuri300/features/image_loading/data/app_image_cache_manager.dart';
+import 'package:yuri300/features/image_loading/data/app_image_providers.dart';
+import 'package:yuri300/shared/widgets/forum_cached_avatar.dart';
+import 'package:yuri300/shared/widgets/forum_default_avatar.dart';
 
 import '../../test_support/localized_test_app.dart';
 

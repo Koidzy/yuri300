@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/search/data/services/forum_search_coordinator.dart';
-import 'package:y300/features/search/data/services/search_rate_limiter.dart';
+import 'package:yuri300/features/search/data/services/forum_search_coordinator.dart';
+import 'package:yuri300/features/search/data/services/search_rate_limiter.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

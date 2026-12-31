@@ -151,7 +151,7 @@ final class DiscuzBlogFavoriteService implements UserBlogFavoriteService {
       actor: actorUserId,
       referer: _articleUri(token.target),
       operation: 'blog.favorite.submit',
-      handleKey: 'y300_blog_favorite',
+      handleKey: 'yuri300_blog_favorite',
       fields: {...token.form.fields, 'description': description},
       cancellation: cancellation,
     );

@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/domain/models/novel_chapter_sync_models.dart';
-import 'package:y300/features/novel/presentation/novel_text_resolver.dart';
-import 'package:y300/l10n/app_localizations_zh.dart';
+import 'package:yuri300/features/novel/domain/models/novel_chapter_sync_models.dart';
+import 'package:yuri300/features/novel/presentation/novel_text_resolver.dart';
+import 'package:yuri300/l10n/app_localizations_zh.dart';
 
 void main() {
   final simplified = AppLocalizationsZh();

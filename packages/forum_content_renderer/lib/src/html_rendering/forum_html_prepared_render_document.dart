@@ -3,7 +3,7 @@ import '../contracts/forum_html_prepared_image_resource.dart';
 import '../models/forum_html_safe_display_plan.dart';
 import 'theme/forum_html_theme_adaptation_result.dart';
 
-const forumHtmlReadableImageIndexAttribute = 'data-y300-readable-image-index';
+const forumHtmlReadableImageIndexAttribute = 'data-yuri300-readable-image-index';
 
 @immutable
 class ForumHtmlPreparedRenderDocument {

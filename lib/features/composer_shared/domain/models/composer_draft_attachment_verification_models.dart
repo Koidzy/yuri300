@@ -1,5 +1,5 @@
-import 'package:y300/features/composer_shared/domain/models/composer_draft_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_unused_image_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_draft_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_unused_image_models.dart';
 
 enum ComposerDraftAttachmentVerificationStatus { notRequired, verified, failed }
 

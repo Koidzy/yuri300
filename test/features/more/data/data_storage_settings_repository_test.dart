@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:y300/features/more/data/data_storage_settings_repository.dart';
-import 'package:y300/features/storage/data/storage_location_repository.dart';
+import 'package:yuri300/features/more/data/data_storage_settings_repository.dart';
+import 'package:yuri300/features/storage/data/storage_location_repository.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

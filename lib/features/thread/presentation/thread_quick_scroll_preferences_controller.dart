@@ -1,6 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/thread/data/providers/thread_quick_scroll_preferences_providers.dart';
-import 'package:y300/features/thread/domain/models/thread_quick_scroll_dock_side.dart';
+import 'package:yuri300/features/thread/data/providers/thread_quick_scroll_preferences_providers.dart';
+import 'package:yuri300/features/thread/domain/models/thread_quick_scroll_dock_side.dart';
 
 final threadQuickScrollPreferencesControllerProvider =
     AsyncNotifierProvider<

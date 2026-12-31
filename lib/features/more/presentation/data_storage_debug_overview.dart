@@ -1,9 +1,9 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:y300/features/cache/domain/models/storage_usage_models.dart';
-import 'package:y300/features/more/presentation/data_storage_formatters.dart';
-import 'package:y300/features/more/presentation/more_text_resolver.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/cache/domain/models/storage_usage_models.dart';
+import 'package:yuri300/features/more/presentation/data_storage_formatters.dart';
+import 'package:yuri300/features/more/presentation/more_text_resolver.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 Widget buildDataStorageDebugOverview(
   StorageUsageReport report,

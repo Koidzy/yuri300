@@ -1,16 +1,16 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/comic/data/models/comic_task_progress.dart';
-import 'package:y300/features/comic/data/providers/comic_refresh_workflow_providers.dart';
-import 'package:y300/features/favorites/data/models/favorite_task_progress.dart';
-import 'package:y300/features/favorites/data/providers/favorite_providers.dart';
-import 'package:y300/features/library_shared/data/services/library_task_notification_bridge_impl.dart';
-import 'package:y300/features/library_shared/data/providers/library_task_notification_providers.dart';
-import 'package:y300/features/library_shared/data/providers/library_task_progress_providers.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/services/library_task_notification_bridge.dart';
-import 'package:y300/features/library_shared/domain/services/library_task_progress_hub.dart';
+import 'package:yuri300/features/comic/data/models/comic_task_progress.dart';
+import 'package:yuri300/features/comic/data/providers/comic_refresh_workflow_providers.dart';
+import 'package:yuri300/features/favorites/data/models/favorite_task_progress.dart';
+import 'package:yuri300/features/favorites/data/providers/favorite_providers.dart';
+import 'package:yuri300/features/library_shared/data/services/library_task_notification_bridge_impl.dart';
+import 'package:yuri300/features/library_shared/data/providers/library_task_notification_providers.dart';
+import 'package:yuri300/features/library_shared/data/providers/library_task_progress_providers.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_task_notification_bridge.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_task_progress_hub.dart';
 
-export 'package:y300/features/library_shared/data/providers/library_task_progress_providers.dart'
+export 'package:yuri300/features/library_shared/data/providers/library_task_progress_providers.dart'
     show libraryTaskProgressHubProvider;
 
 final libraryTaskProgressHubWorkflowProvider = Provider<LibraryTaskProgressHub>(

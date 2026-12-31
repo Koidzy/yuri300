@@ -1,10 +1,10 @@
 import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-import 'package:y300/features/profile/data/local/blog_draft_database.dart';
-import 'package:y300/features/profile/data/repositories/sqflite_blog_draft_repository.dart';
-import 'package:y300/features/profile/data/services/blog_draft_codec.dart';
-import 'package:y300/features/profile/domain/models/blog_draft_snapshot.dart';
+import 'package:yuri300/features/profile/data/local/blog_draft_database.dart';
+import 'package:yuri300/features/profile/data/repositories/sqflite_blog_draft_repository.dart';
+import 'package:yuri300/features/profile/data/services/blog_draft_codec.dart';
+import 'package:yuri300/features/profile/domain/models/blog_draft_snapshot.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 void main() {

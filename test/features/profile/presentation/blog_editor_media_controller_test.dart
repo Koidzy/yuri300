@@ -2,9 +2,9 @@ import 'dart:async';
 
 import 'package:file/memory.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/composer_shared/data/services/composer_image_picker.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/profile/presentation/blog/blog_editor_media_controller.dart';
+import 'package:yuri300/features/composer_shared/data/services/composer_image_picker.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_editor_media_controller.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 void main() {

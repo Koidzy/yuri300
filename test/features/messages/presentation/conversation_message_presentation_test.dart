@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/messages/presentation/conversation_message_presentation.dart';
+import 'package:yuri300/features/messages/presentation/conversation_message_presentation.dart';
 
 void main() {
   final start = DateTime(2026, 9, 12, 10, 30);

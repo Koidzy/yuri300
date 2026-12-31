@@ -1,8 +1,8 @@
 import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/favorites/data/services/favorite_execution_queue.dart';
-import 'package:y300/features/favorites/data/services/favorite_snapshot_publication.dart';
+import 'package:yuri300/features/favorites/data/services/favorite_execution_queue.dart';
+import 'package:yuri300/features/favorites/data/services/favorite_snapshot_publication.dart';
 
 void main() {
   test('waiting foreground publications share one latest-state snapshot write per owner', () async {

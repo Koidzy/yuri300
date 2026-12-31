@@ -4,8 +4,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/messages/presentation/message_feed_controller.dart';
-import 'package:y300/features/messages/presentation/widgets/conversation_history_loader.dart';
+import 'package:yuri300/features/messages/presentation/message_feed_controller.dart';
+import 'package:yuri300/features/messages/presentation/widgets/conversation_history_loader.dart';
 
 import '../support/message_test_repository.dart';
 

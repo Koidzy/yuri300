@@ -1,13 +1,13 @@
 import 'package:file/file.dart';
 import 'package:file/local.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client.dart';
-import 'package:y300/core/network/api_result.dart';
-import 'package:y300/features/composer_shared/data/repositories/composer_attachment_repository.dart';
-import 'package:y300/features/composer_shared/data/services/composer_upload_cache_storage.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_failure_models.dart';
+import 'package:yuri300/core/network/api_result.dart';
+import 'package:yuri300/features/composer_shared/data/repositories/composer_attachment_repository.dart';
+import 'package:yuri300/features/composer_shared/data/services/composer_upload_cache_storage.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_failure_models.dart';
 
-/// Maps the package attachment contract into Y300's editor attachment model.
+/// Maps the package attachment contract into Yuri300's editor attachment model.
 final class PackageComposerAttachmentRepository
     implements
         ComposerAttachmentRepository,

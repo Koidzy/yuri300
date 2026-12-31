@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/theme/app_theme.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/library_shared/presentation/detail/unified_detail_palette.dart';
+import 'package:yuri300/app/theme/app_theme.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/library_shared/presentation/detail/unified_detail_palette.dart';
 
 void main() {
   test(
@@ -58,7 +58,7 @@ void main() {
     'UnifiedDetailPaletteResolver uses app cover placeholder semantic when available',
     () {
       final theme = AppTheme.dark();
-      final extension = theme.extension<Y300ThemeExtension>()!;
+      final extension = theme.extension<Yuri300ThemeExtension>()!;
       final scheme = theme.colorScheme;
 
       final palette = const UnifiedDetailPaletteResolver().resolve(theme);

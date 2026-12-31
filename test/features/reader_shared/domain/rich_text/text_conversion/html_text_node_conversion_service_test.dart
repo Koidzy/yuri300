@@ -2,16 +2,16 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:html/dom.dart' as html_dom;
-import 'package:y300/core/network/site_url_resolver.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/html_text_node_exclusion_policy.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/html_text_node_conversion_service.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/identity_text_converter.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/plain_text_batch_conversion_service.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_content_projection_batch_executor.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_diagnostics.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_converter.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_converter_factory.dart';
+import 'package:yuri300/core/network/site_url_resolver.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/html_text_node_exclusion_policy.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/html_text_node_conversion_service.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/identity_text_converter.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/plain_text_batch_conversion_service.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_content_projection_batch_executor.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_diagnostics.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_converter.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_converter_factory.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

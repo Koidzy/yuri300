@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_scroll_controller.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_scroll_controller.dart';
 
 void main() {
   testWidgets('restoration corrects layout without ballistic scrolling', (

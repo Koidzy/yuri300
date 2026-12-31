@@ -1,10 +1,10 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/forum/presentation/forum_home_content_projector.dart';
-import 'package:y300/features/forum/presentation/forum_home_state.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/plain_text_batch_conversion_service.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_diagnostics.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_converter.dart';
+import 'package:yuri300/features/forum/presentation/forum_home_content_projector.dart';
+import 'package:yuri300/features/forum/presentation/forum_home_state.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/plain_text_batch_conversion_service.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_diagnostics.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_converter.dart';
 
 void main() {
   group('ForumHomeContentProjector', () {

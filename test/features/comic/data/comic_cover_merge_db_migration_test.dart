@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-import 'package:y300/core/persistence/app_database.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
 
 void main() {
   sqfliteFfiInit();

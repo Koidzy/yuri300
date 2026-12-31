@@ -3,13 +3,13 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart' as p;
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-import 'package:y300/app/storage/storage_accounting_composition.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/cache/data/services/storage_accounting_service.dart';
-import 'package:y300/features/cache/domain/models/storage_usage_models.dart';
-import 'package:y300/features/comic/data/services/comic_metadata_storage_accounting_adapter.dart';
-import 'package:y300/features/composer_shared/data/local/composer_draft_local_db.dart';
-import 'package:y300/features/profile/domain/models/blog_draft_snapshot.dart';
+import 'package:yuri300/app/storage/storage_accounting_composition.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/cache/data/services/storage_accounting_service.dart';
+import 'package:yuri300/features/cache/domain/models/storage_usage_models.dart';
+import 'package:yuri300/features/comic/data/services/comic_metadata_storage_accounting_adapter.dart';
+import 'package:yuri300/features/composer_shared/data/local/composer_draft_local_db.dart';
+import 'package:yuri300/features/profile/domain/models/blog_draft_snapshot.dart';
 
 import '../../features/profile/test_support/blog_draft_fixture.dart';
 
@@ -22,7 +22,7 @@ void main() {
 
   setUp(() async {
     temp = await Directory.systemTemp.createTemp(
-      'y300-accounting-composition-',
+      'yuri300-accounting-composition-',
     );
     db = await AppDatabase.open(databaseName: p.join(temp.path, 'library.db'));
   });

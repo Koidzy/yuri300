@@ -1,9 +1,9 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_preview_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_draft_attachment_verification_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_unused_image_models.dart';
-import 'package:y300/features/composer_shared/presentation/services/composer_draft_attachment_preview_resolver.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_preview_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_draft_attachment_verification_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_unused_image_models.dart';
+import 'package:yuri300/features/composer_shared/presentation/services/composer_draft_attachment_preview_resolver.dart';
 
 void main() {
   test('hides unverified local previews after a failed catalog request', () {

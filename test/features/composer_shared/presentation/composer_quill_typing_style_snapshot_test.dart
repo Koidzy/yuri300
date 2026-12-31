@@ -1,7 +1,7 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_quill/flutter_quill.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_typing_style_snapshot.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_typing_style_snapshot.dart';
 
 void main() {
   test(

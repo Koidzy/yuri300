@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/semantics.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/clipboard/forum_clipboard_link_notice.dart';
-import 'package:y300/app/clipboard/forum_clipboard_link_policy.dart';
-import 'package:y300/app/navigation/main_navigation_settings.dart';
-import 'package:y300/app/navigation/main_shell_destination_presentation.dart';
-import 'package:y300/app/theme/app_theme.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/app/clipboard/forum_clipboard_link_notice.dart';
+import 'package:yuri300/app/clipboard/forum_clipboard_link_policy.dart';
+import 'package:yuri300/app/navigation/main_navigation_settings.dart';
+import 'package:yuri300/app/navigation/main_shell_destination_presentation.dart';
+import 'package:yuri300/app/theme/app_theme.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 import '../../test_support/localized_test_app.dart';
 

@@ -1,8 +1,8 @@
 import 'dart:ui' show Locale, PlatformDispatcher;
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/core/config/app_config.dart';
-import 'package:y300/features/forum/domain/models/forum_webview_network_policy_models.dart';
+import 'package:yuri300/core/config/app_config.dart';
+import 'package:yuri300/features/forum/domain/models/forum_webview_network_policy_models.dart';
 
 final forumWebViewNavigationHeaderBuilderProvider =
     Provider<ForumWebViewNavigationHeaderBuilder>((ref) {

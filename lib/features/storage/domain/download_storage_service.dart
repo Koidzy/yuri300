@@ -3,9 +3,9 @@ import 'dart:io' as io;
 import 'dart:math';
 
 import 'package:path/path.dart' as p;
-import 'package:y300/features/storage/data/storage_location_repository.dart';
-import 'package:y300/features/storage/domain/download_storage_layout.dart';
-import 'package:y300/features/storage/domain/download_storage_models.dart';
+import 'package:yuri300/features/storage/data/storage_location_repository.dart';
+import 'package:yuri300/features/storage/domain/download_storage_layout.dart';
+import 'package:yuri300/features/storage/domain/download_storage_models.dart';
 
 abstract class DownloadStorageService {
   Future<DownloadStorageRoot> prepareRoot();

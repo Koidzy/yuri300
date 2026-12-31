@@ -1,4 +1,4 @@
-import 'package:y300/features/history/domain/models/history_models.dart';
+import 'package:yuri300/features/history/domain/models/history_models.dart';
 
 /// Keeps both identities needed to reopen a journal in the existing history key.
 final class BlogHistoryTarget {

@@ -1,9 +1,9 @@
 import 'package:continuous_image_geometry/continuous_image_geometry.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/reader_shared/domain/continuous_image/continuous_image.dart';
-import 'package:y300/features/thread/domain/models/thread_image_open_models.dart';
-import 'package:y300/features/thread/domain/models/thread_image_layout_hint.dart';
-import 'package:y300/features/thread/presentation/services/thread_image_reader_continuous_image_adapter.dart';
+import 'package:yuri300/features/reader_shared/domain/continuous_image/continuous_image.dart';
+import 'package:yuri300/features/thread/domain/models/thread_image_open_models.dart';
+import 'package:yuri300/features/thread/domain/models/thread_image_layout_hint.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_image_reader_continuous_image_adapter.dart';
 
 void main() {
   group('ThreadImageReaderContinuousImageAdapter', () {

@@ -1,9 +1,9 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/app/settings/app_appearance_controller.dart';
-import 'package:y300/app/settings/app_ui_style_controller.dart';
-import 'package:y300/core/preferences/preferences_providers.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
+import 'package:yuri300/app/settings/app_appearance_controller.dart';
+import 'package:yuri300/app/settings/app_ui_style_controller.dart';
+import 'package:yuri300/core/preferences/preferences_providers.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
 
 /// Resolves shell appearance before mounting any visible application content.
 Future<Widget> bootstrapApplication({

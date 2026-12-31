@@ -9,10 +9,10 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../../../test_support/localized_test_app.dart';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/cache/presentation/widgets/library_cached_image.dart';
-import 'package:y300/core/media/image_display_provider.dart';
-import 'package:y300/features/image_loading/data/app_image_cache_manager.dart';
-import 'package:y300/features/image_loading/data/app_image_providers.dart';
+import 'package:yuri300/features/cache/presentation/widgets/library_cached_image.dart';
+import 'package:yuri300/core/media/image_display_provider.dart';
+import 'package:yuri300/features/image_loading/data/app_image_cache_manager.dart';
+import 'package:yuri300/features/image_loading/data/app_image_providers.dart';
 
 void main() {
   testWidgets(

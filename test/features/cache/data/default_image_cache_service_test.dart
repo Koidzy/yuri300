@@ -8,19 +8,19 @@ import 'package:file/local.dart';
 import 'package:flutter_cache_manager/flutter_cache_manager.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/cache/data/services/default_image_cache_service.dart';
-import 'package:y300/features/cache/data/providers/image_cache_directory_provider.dart';
-import 'package:y300/features/cache/data/repositories/image_cache_repository.dart';
-import 'package:y300/features/cache/data/services/image_cache_diagnostic_recorder.dart';
-import 'package:y300/features/cache/data/services/image_cache_failure_backoff.dart';
-import 'package:y300/features/cache/data/services/image_cache_access_recorder.dart';
-import 'package:y300/features/cache/data/services/image_cache_file_access.dart';
-import 'package:y300/features/cache/data/services/y300_forum_resource_file_service.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
-import 'package:y300/features/cache/domain/services/forum_image_dimension_index.dart';
-import 'package:y300/features/cache/domain/services/forum_image_request_resolver.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/features/cache/data/services/default_image_cache_service.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_directory_provider.dart';
+import 'package:yuri300/features/cache/data/repositories/image_cache_repository.dart';
+import 'package:yuri300/features/cache/data/services/image_cache_diagnostic_recorder.dart';
+import 'package:yuri300/features/cache/data/services/image_cache_failure_backoff.dart';
+import 'package:yuri300/features/cache/data/services/image_cache_access_recorder.dart';
+import 'package:yuri300/features/cache/data/services/image_cache_file_access.dart';
+import 'package:yuri300/features/cache/data/services/yuri300_forum_resource_file_service.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_dimension_index.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_request_resolver.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
 
 void main() {
   for (final retirement in ['access', 'clear', 'owner', 'retry', 'busy']) {
@@ -751,7 +751,7 @@ void main() {
 
   test('ensureCached deduplicates concurrent same-key downloads', () async {
     final tempDir = await io.Directory.systemTemp.createTemp(
-      'y300-image-cache-dedupe-test-',
+      'yuri300-image-cache-dedupe-test-',
     );
     addTearDown(() async {
       if (await tempDir.exists()) {
@@ -792,7 +792,7 @@ void main() {
     'ensureCached passes only the resource referer to cache manager',
     () async {
       final tempDir = await io.Directory.systemTemp.createTemp(
-        'y300-image-cache-test-',
+        'yuri300-image-cache-test-',
       );
       addTearDown(() async {
         if (await tempDir.exists()) {
@@ -833,7 +833,7 @@ void main() {
     'ensureCached normalizes relative source url before downloading',
     () async {
       final tempDir = await io.Directory.systemTemp.createTemp(
-        'y300-image-cache-test-',
+        'yuri300-image-cache-test-',
       );
       addTearDown(() async {
         if (await tempDir.exists()) {
@@ -878,7 +878,7 @@ void main() {
     'ensureCached redownloads when a stable key gets a new source url',
     () async {
       final tempDir = await io.Directory.systemTemp.createTemp(
-        'y300-image-cache-test-',
+        'yuri300-image-cache-test-',
       );
       addTearDown(() async {
         if (await tempDir.exists()) {
@@ -943,7 +943,7 @@ void main() {
     'deleteByOwner removes all owner records and ignores missing files',
     () async {
       final tempDir = await io.Directory.systemTemp.createTemp(
-        'y300-image-cache-test-',
+        'yuri300-image-cache-test-',
       );
       addTearDown(() async {
         if (await tempDir.exists()) {
@@ -1024,7 +1024,7 @@ void main() {
     'clearUnprotectedByRoles deletes only matching unprotected roles',
     () async {
       final tempDir = await io.Directory.systemTemp.createTemp(
-        'y300-image-cache-test-',
+        'yuri300-image-cache-test-',
       );
       addTearDown(() async {
         if (await tempDir.exists()) {
@@ -1170,7 +1170,7 @@ void main() {
     'dimension single-flight preserves real file and metadata validation',
     () async {
       final tempDir = await io.Directory.systemTemp.createTemp(
-        'y300-dimension-index-',
+        'yuri300-dimension-index-',
       );
       addTearDown(() async {
         if (await tempDir.exists()) await tempDir.delete(recursive: true);
@@ -1443,7 +1443,7 @@ DefaultImageCacheService _missingImageService({
 
 Future<io.File> _temporaryFailureCacheImage() async {
   final directory = await io.Directory.systemTemp.createTemp(
-    'y300-image-failure-cooldown-',
+    'yuri300-image-failure-cooldown-',
   );
   addTearDown(() async {
     if (await directory.exists()) {

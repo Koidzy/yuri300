@@ -1,4 +1,4 @@
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
 
 /// Recognizes only application-generated title fallbacks from older releases.
 /// Server and user titles that do not match these exact shapes remain raw.

@@ -123,7 +123,7 @@ import 'package:test/test.dart';
 import '$_entry';
 import 'fixtures/input.dart';
 import '../../../test/root_fixture.dart';
-import 'package:y300/app.dart';
+import 'package:yuri300/app.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:continuous_image_geometry/../test/fixture.dart';
 ''', _Scope.consumer),

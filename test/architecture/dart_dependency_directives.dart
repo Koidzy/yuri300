@@ -1,8 +1,8 @@
 import 'package:path/path.dart' as p;
 
 String resolveDartDependencyTarget(String source, String target) {
-  if (target.startsWith('package:y300/')) {
-    return p.posix.normalize('lib/${target.substring('package:y300/'.length)}');
+  if (target.startsWith('package:yuri300/')) {
+    return p.posix.normalize('lib/${target.substring('package:yuri300/'.length)}');
   }
   if (Uri.parse(target).hasScheme) return target;
   return p.posix.normalize(p.posix.join(p.posix.dirname(source), target));

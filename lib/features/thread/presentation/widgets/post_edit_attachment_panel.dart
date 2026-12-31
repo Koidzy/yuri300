@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_preview_models.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_attachment_preview.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_image_delete_button.dart';
-import 'package:y300/features/thread/presentation/post_edit_composer_state.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_preview_models.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_attachment_preview.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_image_delete_button.dart';
+import 'package:yuri300/features/thread/presentation/post_edit_composer_state.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 class PostEditAttachmentPanel extends StatelessWidget {
   const PostEditAttachmentPanel({

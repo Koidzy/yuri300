@@ -3,13 +3,13 @@ import 'dart:io';
 import 'package:test/test.dart';
 
 void main() {
-  test('package remains pure Dart and independent from Y300', () {
+  test('package remains pure Dart and independent from Yuri300', () {
     const forbidden = <String>[
       'package:flutter/',
       'package:flutter_riverpod/',
       'package:sqflite/',
       'package:flutter_cache_manager/',
-      'package:y300/',
+      'package:yuri300/',
     ];
     final violations = <String>[];
     for (final file
@@ -46,7 +46,7 @@ void main() {
 
     expect(source, contains('yamibo_forum_client.dart'));
     expect(source, isNot(contains('package:yamibo_forum_client/src/')));
-    expect(source, isNot(contains('package:y300/')));
+    expect(source, isNot(contains('package:yuri300/')));
     expect(source, isNot(contains('package:flutter/')));
   });
 }

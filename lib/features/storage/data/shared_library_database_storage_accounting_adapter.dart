@@ -2,8 +2,8 @@ import 'dart:io';
 
 import 'package:path/path.dart' as p;
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/cache/domain/models/storage_usage_models.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/cache/domain/models/storage_usage_models.dart';
 
 /// The app registers one physical contribution for the shared library DB.
 class SharedLibraryDatabaseStorageAccountingAdapter

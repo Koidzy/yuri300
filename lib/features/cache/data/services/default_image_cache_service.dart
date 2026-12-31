@@ -4,19 +4,19 @@ import 'dart:ui';
 import 'package:flutter_cache_manager/flutter_cache_manager.dart';
 import 'package:path/path.dart' as p;
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/core/network/site_url_resolver.dart';
-import 'package:y300/features/cache/data/providers/image_cache_directory_provider.dart';
-import 'package:y300/features/cache/data/repositories/image_cache_repository.dart';
-import 'package:y300/features/cache/data/services/image_cache_diagnostic_recorder.dart';
-import 'package:y300/features/cache/data/services/image_cache_access_recorder.dart';
-import 'package:y300/features/cache/data/services/image_cache_failure_backoff.dart';
-import 'package:y300/features/cache/data/services/image_cache_file_access.dart';
-import 'package:y300/features/cache/data/services/image_cache_resource_handoff.dart';
-import 'package:y300/features/cache/data/services/y300_forum_resource_file_service.dart';
-import 'package:y300/features/cache/domain/models/cache_capacity_models.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/models/storage_usage_models.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/core/network/site_url_resolver.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_directory_provider.dart';
+import 'package:yuri300/features/cache/data/repositories/image_cache_repository.dart';
+import 'package:yuri300/features/cache/data/services/image_cache_diagnostic_recorder.dart';
+import 'package:yuri300/features/cache/data/services/image_cache_access_recorder.dart';
+import 'package:yuri300/features/cache/data/services/image_cache_failure_backoff.dart';
+import 'package:yuri300/features/cache/data/services/image_cache_file_access.dart';
+import 'package:yuri300/features/cache/data/services/image_cache_resource_handoff.dart';
+import 'package:yuri300/features/cache/data/services/yuri300_forum_resource_file_service.dart';
+import 'package:yuri300/features/cache/domain/models/cache_capacity_models.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/models/storage_usage_models.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
 
 abstract class ImageFileDownloader {
   Future<String> download({

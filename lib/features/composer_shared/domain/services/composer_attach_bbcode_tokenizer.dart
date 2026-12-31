@@ -1,7 +1,7 @@
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_preview_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_preview_models.dart';
 import 'package:forum_markup_core/forum_markup_core.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_attachment_preview_resolvers.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_attachment_preview_resolvers.dart';
 
 /// Replaces resolvable attachment codes with private preview tags so the
 /// BBCode renderer can display local or remote images without changing the
@@ -9,8 +9,8 @@ import 'package:y300/features/composer_shared/domain/services/composer_attachmen
 class ComposerAttachBbCodeTokenizer {
   const ComposerAttachBbCodeTokenizer();
 
-  static const String previewTag = 'y300attach';
-  static const String previewAttachImgTag = 'y300attachimg';
+  static const String previewTag = 'yuri300attach';
+  static const String previewAttachImgTag = 'yuri300attachimg';
 
   String encodeForPreview(
     String source, [

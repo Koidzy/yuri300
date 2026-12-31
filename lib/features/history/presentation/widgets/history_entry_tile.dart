@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import 'package:y300/features/history/domain/models/history_models.dart';
-import 'package:y300/features/history/presentation/history_text_resolver.dart';
-import 'package:y300/features/history/presentation/widgets/history_thumbnail.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/history/domain/models/history_models.dart';
+import 'package:yuri300/features/history/presentation/history_text_resolver.dart';
+import 'package:yuri300/features/history/presentation/widgets/history_thumbnail.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 typedef HistoryThumbnailBuilder =
     Widget Function(BuildContext context, HistoryEntry entry);

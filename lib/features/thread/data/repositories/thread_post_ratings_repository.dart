@@ -1,11 +1,11 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart'
     as forum;
-import 'package:y300/core/network/api_result.dart';
-import 'package:y300/core/network/yamibo_forum_client_provider.dart';
-import 'package:y300/features/thread/domain/models/thread_post_rating_details.dart';
+import 'package:yuri300/core/network/api_result.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_provider.dart';
+import 'package:yuri300/features/thread/domain/models/thread_post_rating_details.dart';
 
-export 'package:y300/features/thread/domain/models/thread_post_rating_details.dart';
+export 'package:yuri300/features/thread/domain/models/thread_post_rating_details.dart';
 
 abstract interface class ThreadPostRatingsRepository {
   Future<ApiResult<ThreadPostRatingDetails>> loadAll(String viewAllUrl);

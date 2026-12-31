@@ -1,13 +1,13 @@
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_draft_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_insertion_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_failure_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_draft_attachment_verification_models.dart';
-import 'package:y300/features/composer_shared/presentation/controllers/composer_state_base.dart';
-import 'package:y300/features/composer_shared/presentation/controllers/composer_submission_outcome.dart';
-import 'package:y300/features/posting/domain/models/posting_models.dart';
-import 'package:y300/features/posting/domain/models/posting_target.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_draft_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_insertion_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_failure_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_draft_attachment_verification_models.dart';
+import 'package:yuri300/features/composer_shared/presentation/controllers/composer_state_base.dart';
+import 'package:yuri300/features/composer_shared/presentation/controllers/composer_submission_outcome.dart';
+import 'package:yuri300/features/posting/domain/models/posting_models.dart';
+import 'package:yuri300/features/posting/domain/models/posting_target.dart';
 
 /// 发帖编辑器路由参数。
 ///

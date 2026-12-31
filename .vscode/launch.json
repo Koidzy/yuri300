@@ -7,18 +7,18 @@
 
 
         {
-            "name": "y300",
+            "name": "yuri300",
             "request": "launch",
             "type": "dart"
         },
         {
-            "name": "y300 (profile mode)",
+            "name": "yuri300 (profile mode)",
             "request": "launch",
             "type": "dart",
             "flutterMode": "profile"
         },
         {
-            "name": "y300 (release mode)",
+            "name": "yuri300 (release mode)",
             "request": "launch",
             "type": "dart",
             "flutterMode": "release"

@@ -6,19 +6,19 @@ import 'dart:ui' as ui;
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/core/media/encoded_image_dimension_probe.dart';
-import 'package:y300/core/media/image_display_provider.dart';
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
-import 'package:y300/features/cache/data/services/image_cache_resource_handoff.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/forum_image_dimension_index.dart';
-import 'package:y300/features/cache/domain/services/forum_image_request_resolver.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
-import 'package:y300/features/cache/presentation/services/default_forum_image_precache_service.dart';
-import 'package:y300/features/cache/presentation/widgets/image_retry_placeholder.dart';
-import 'package:y300/features/content_rendering_shared/application/host/cache_forum_html_image_host.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/features/thread/presentation/services/thread_image_preload_policy.dart';
+import 'package:yuri300/core/media/encoded_image_dimension_probe.dart';
+import 'package:yuri300/core/media/image_display_provider.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart';
+import 'package:yuri300/features/cache/data/services/image_cache_resource_handoff.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_dimension_index.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_request_resolver.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/features/cache/presentation/services/default_forum_image_precache_service.dart';
+import 'package:yuri300/features/cache/presentation/widgets/image_retry_placeholder.dart';
+import 'package:yuri300/features/content_rendering_shared/application/host/cache_forum_html_image_host.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_image_preload_policy.dart';
 
 import '../../../../test_support/localized_test_app.dart';
 import 'forum_html_test_theme.dart';
@@ -293,7 +293,7 @@ void main() {
         }
         final extension = animated ? 'gif' : 'png';
         final directory = (await tester.runAsync(
-          () => Directory.systemTemp.createTemp('y300-predecode-'),
+          () => Directory.systemTemp.createTemp('yuri300-predecode-'),
         ))!;
         addTearDown(() async {
           await directory.delete(recursive: true);
@@ -508,7 +508,7 @@ Future<_VisibleImageFixture> _mountVisibleImage(
   tester.view.devicePixelRatio = devicePixelRatio;
   addTearDown(tester.view.resetDevicePixelRatio);
   final directory = (await tester.runAsync(
-    () => Directory.systemTemp.createTemp('y300-visible-frame-'),
+    () => Directory.systemTemp.createTemp('yuri300-visible-frame-'),
   ))!;
   final path = (await tester.runAsync(() async {
     final bytes = await _imageBytes(animated: false, size: intrinsicSize);

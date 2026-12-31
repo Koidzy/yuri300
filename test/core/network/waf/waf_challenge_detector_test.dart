@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/core/network/waf/waf_challenge_detector.dart';
+import 'package:yuri300/core/network/waf/waf_challenge_detector.dart';
 
 void main() {
   group('WafChallengeDetector', () {

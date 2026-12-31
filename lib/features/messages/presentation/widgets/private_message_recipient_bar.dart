@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/messages/domain/private_message_recipient_selection.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/messages/domain/private_message_recipient_selection.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 class PrivateMessageRecipientBar extends StatelessWidget {
   const PrivateMessageRecipientBar({
@@ -16,7 +16,7 @@ class PrivateMessageRecipientBar extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final palette = theme.y300NativeContent;
+    final palette = theme.yuri300NativeContent;
     final l10n = AppLocalizations.of(context);
     final summary = selection.isEmpty
         ? l10n.messageChooseRecipients

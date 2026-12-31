@@ -1,7 +1,7 @@
 import 'dart:async';
 
-import 'package:y300/features/composer_shared/domain/models/composer_draft_models.dart';
-import 'package:y300/features/composer_shared/domain/repositories/composer_draft_repository.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_draft_models.dart';
+import 'package:yuri300/features/composer_shared/domain/repositories/composer_draft_repository.dart';
 
 /// Owns local durability without knowing controller patches or submit rules.
 final class ComposerDraftCoordinator<TState> {

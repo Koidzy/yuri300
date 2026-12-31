@@ -3,9 +3,9 @@ import 'dart:async';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/material.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/messages/presentation/message_feed_controller.dart';
-import 'package:y300/features/messages/presentation/widgets/message_read_status.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/messages/presentation/message_feed_controller.dart';
+import 'package:yuri300/features/messages/presentation/widgets/message_read_status.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 /// Keeps one history demand per user scroll, including while a read is busy.
 class ConversationHistoryLoader extends StatefulWidget {

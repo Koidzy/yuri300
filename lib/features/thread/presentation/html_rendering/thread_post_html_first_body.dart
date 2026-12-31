@@ -1,18 +1,18 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/forum_image_precache_service.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_precache_service.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/thread/domain/models/thread_image_open_models.dart';
-import 'package:y300/features/thread/presentation/html_rendering/thread_html_image_reader_bridge.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/features/thread/presentation/services/thread_body_reading_coordinator.dart';
-import 'package:y300/features/thread/presentation/services/thread_body_reading_image_host.dart';
-import 'package:y300/features/thread/presentation/services/thread_body_presentation.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_detail_entry_reveal.dart';
+import 'package:yuri300/features/thread/domain/models/thread_image_open_models.dart';
+import 'package:yuri300/features/thread/presentation/html_rendering/thread_html_image_reader_bridge.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_body_reading_coordinator.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_body_reading_image_host.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_body_presentation.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_detail_entry_reveal.dart';
 
 typedef ThreadPostHtmlFirstImageFallback = void Function(
   ThreadPost post,

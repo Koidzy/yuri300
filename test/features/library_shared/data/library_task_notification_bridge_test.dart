@@ -1,13 +1,13 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/library_shared/data/services/library_task_notification_bridge_impl.dart';
-import 'package:y300/features/library_shared/domain/contracts/shelf_module_adapter.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/services/library_shelf_refresh_bus.dart';
-import 'package:y300/features/library_shared/domain/services/library_task_notification_service.dart';
-import 'package:y300/features/library_shared/domain/services/library_task_progress_hub.dart';
-import 'package:y300/features/library_shared/presentation/services/library_task_text_resolver.dart';
-import 'package:y300/l10n/app_localizations_zh.dart';
+import 'package:yuri300/features/library_shared/data/services/library_task_notification_bridge_impl.dart';
+import 'package:yuri300/features/library_shared/domain/contracts/shelf_module_adapter.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_shelf_refresh_bus.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_task_notification_service.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_task_progress_hub.dart';
+import 'package:yuri300/features/library_shared/presentation/services/library_task_text_resolver.dart';
+import 'package:yuri300/l10n/app_localizations_zh.dart';
 
 void main() {
   group('DefaultLibraryTaskNotificationBridge', () {

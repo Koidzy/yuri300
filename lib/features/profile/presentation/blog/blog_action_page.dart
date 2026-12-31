@@ -2,14 +2,14 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/auth/presentation/login_page.dart';
-import 'package:y300/features/profile/data/providers/profile_read_providers.dart';
-import 'package:y300/features/profile/presentation/blog/blog_action_controller.dart';
-import 'package:y300/features/profile/presentation/blog/blog_read_providers.dart';
-import 'package:y300/features/profile/presentation/blog/blog_web_navigation.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/services/localized_error_summary.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/auth/presentation/login_page.dart';
+import 'package:yuri300/features/profile/data/providers/profile_read_providers.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_action_controller.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_read_providers.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_web_navigation.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/services/localized_error_summary.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 const blogManagementActions = {
@@ -131,7 +131,7 @@ class _BlogActionPageState extends ConsumerState<BlogActionPage> {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final native = Theme.of(context).y300NativeContent;
+    final native = Theme.of(context).yuri300NativeContent;
     final description = switch (widget.target.action) {
       UserBlogAction.delete => l10n.profileBlogDeleteBody,
       UserBlogAction.pin => l10n.profileBlogPinBody,

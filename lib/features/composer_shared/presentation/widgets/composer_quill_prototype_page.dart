@@ -1,19 +1,19 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_quill/flutter_quill.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/composer_shared/data/providers/composer_providers.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_insertion_models.dart';
-import 'package:y300/features/composer_shared/domain/models/sticker_models.dart';
-import 'package:y300/features/composer_shared/presentation/bbcode/composer_bbcode_command.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_bbcode_codec.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_message_insertion_service.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_bbcode_context_menu.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_bbcode_source_editor.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_bbcode_toolbar.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_quill_prototype_editor.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_sticker_image.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/composer_shared/data/providers/composer_providers.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_insertion_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/sticker_models.dart';
+import 'package:yuri300/features/composer_shared/presentation/bbcode/composer_bbcode_command.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_bbcode_codec.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_message_insertion_service.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_bbcode_context_menu.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_bbcode_source_editor.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_bbcode_toolbar.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_quill_prototype_editor.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_sticker_image.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 class ComposerQuillPrototypePage extends ConsumerStatefulWidget {
   const ComposerQuillPrototypePage({super.key});

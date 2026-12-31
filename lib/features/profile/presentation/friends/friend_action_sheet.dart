@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/profile/presentation/friends/my_friends_controller.dart';
-import 'package:y300/features/auth/application/verified_session_owner.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/widgets/forum_content_action_sheet.dart';
+import 'package:yuri300/features/profile/presentation/friends/my_friends_controller.dart';
+import 'package:yuri300/features/auth/application/verified_session_owner.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/widgets/forum_content_action_sheet.dart';
 
 enum FriendAction { message, remove }
 

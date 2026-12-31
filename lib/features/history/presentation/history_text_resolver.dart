@@ -1,7 +1,7 @@
 import 'package:intl/intl.dart';
-import 'package:y300/features/history/domain/models/history_models.dart';
-import 'package:y300/features/history/domain/services/history_date_grouping_policy.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/history/domain/models/history_models.dart';
+import 'package:yuri300/features/history/domain/services/history_date_grouping_policy.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 final class HistoryTextResolver {
   const HistoryTextResolver._();

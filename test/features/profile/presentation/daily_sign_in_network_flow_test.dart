@@ -6,14 +6,14 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod/legacy.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client.dart';
-import 'package:y300/core/network/yamibo_forum_client_provider.dart';
-import 'package:y300/core/preferences/preference_key.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
-import 'package:y300/features/profile/data/daily_sign_in_storage.dart';
-import 'package:y300/features/profile/data/providers/daily_sign_in_storage_providers.dart';
-import 'package:y300/features/profile/domain/daily_sign_in_attempt_ledger.dart';
-import 'package:y300/features/profile/presentation/daily_sign_in_controller.dart';
-import 'package:y300/features/auth/application/verified_session_owner.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_provider.dart';
+import 'package:yuri300/core/preferences/preference_key.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
+import 'package:yuri300/features/profile/data/daily_sign_in_storage.dart';
+import 'package:yuri300/features/profile/data/providers/daily_sign_in_storage_providers.dart';
+import 'package:yuri300/features/profile/domain/daily_sign_in_attempt_ledger.dart';
+import 'package:yuri300/features/profile/presentation/daily_sign_in_controller.dart';
+import 'package:yuri300/features/auth/application/verified_session_owner.dart';
 
 final _owner = StateProvider<VerifiedSessionOwner?>(
   (ref) => (uid: '42', revision: 0),

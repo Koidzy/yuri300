@@ -4,13 +4,13 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:intl/intl.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/app/theme/app_theme.dart';
-import 'package:y300/core/network/yamibo_forum_transport_providers.dart';
-import 'package:y300/features/messages/presentation/conversation_message_presentation.dart';
-import 'package:y300/features/messages/presentation/message_feed_providers.dart';
-import 'package:y300/features/messages/presentation/widgets/conversation_message_tile.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/app/theme/app_theme.dart';
+import 'package:yuri300/core/network/yamibo_forum_transport_providers.dart';
+import 'package:yuri300/features/messages/presentation/conversation_message_presentation.dart';
+import 'package:yuri300/features/messages/presentation/message_feed_providers.dart';
+import 'package:yuri300/features/messages/presentation/widgets/conversation_message_tile.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 import '../../../test_support/localized_test_app.dart';
 

@@ -4,14 +4,14 @@ import 'dart:typed_data';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/storage/local_backup_providers.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/backup/domain/models/local_backup_models.dart';
-import 'package:y300/features/backup/domain/services/local_backup_operations.dart';
-import 'package:y300/features/backup/domain/services/local_backup_post_restore_refresher.dart';
-import 'package:y300/features/backup/presentation/local_backup_section.dart';
-import 'package:y300/features/history/data/local/history_local_db.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/app/storage/local_backup_providers.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/backup/domain/models/local_backup_models.dart';
+import 'package:yuri300/features/backup/domain/services/local_backup_operations.dart';
+import 'package:yuri300/features/backup/domain/services/local_backup_post_restore_refresher.dart';
+import 'package:yuri300/features/backup/presentation/local_backup_section.dart';
+import 'package:yuri300/features/history/data/local/history_local_db.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 import '../../../test_support/localized_test_app.dart';
 
@@ -110,8 +110,8 @@ void main() {
   ) async {
     final l10n = await AppLocalizations.delegate.load(const Locale('zh'));
     operations.exportResult = LocalBackupExportResult(
-      fileName: 'y300_backup_20261126.y300backup',
-      savedPath: '/tmp/y300_backup_20261126.y300backup',
+      fileName: 'yuri300_backup_20261126.yuri300backup',
+      savedPath: '/tmp/yuri300_backup_20261126.yuri300backup',
       archiveBytes: 2048,
       manifest: _sampleManifest(),
     );
@@ -122,7 +122,7 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(
-      find.text(l10n.backupExportSuccess('y300_backup_20261126.y300backup')),
+      find.text(l10n.backupExportSuccess('yuri300_backup_20261126.yuri300backup')),
       findsOneWidget,
     );
   });
@@ -133,7 +133,7 @@ void main() {
     final l10n = await AppLocalizations.delegate.load(const Locale('zh'));
     final manifest = _sampleManifest();
     operations.pickResult = LocalBackupInspection(
-      fileName: 'sample.y300backup',
+      fileName: 'sample.yuri300backup',
       archiveBytes: 4096,
       payload: LocalBackupPayload(
         manifest: manifest,
@@ -201,7 +201,7 @@ void main() {
   ) async {
     final l10n = await AppLocalizations.delegate.load(const Locale('zh'));
     operations.pickResult = LocalBackupInspection(
-      fileName: 'sample.y300backup',
+      fileName: 'sample.yuri300backup',
       archiveBytes: 2048,
       payload: LocalBackupPayload(
         manifest: _sampleManifest(),
@@ -231,7 +231,7 @@ void main() {
       final gate = Completer<void>();
       operations.restoreGate = gate;
       operations.pickResult = LocalBackupInspection(
-        fileName: 'sample.y300backup',
+        fileName: 'sample.yuri300backup',
         archiveBytes: 2048,
         payload: LocalBackupPayload(
           manifest: _sampleManifest(),

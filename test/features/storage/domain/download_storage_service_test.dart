@@ -3,12 +3,12 @@ import 'dart:io' as io;
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart' as p;
-import 'package:y300/features/storage/data/storage_location_repository.dart';
-import 'package:y300/features/storage/domain/download_storage_service.dart';
+import 'package:yuri300/features/storage/data/storage_location_repository.dart';
+import 'package:yuri300/features/storage/domain/download_storage_service.dart';
 
 void main() {
   test('prepareRoot creates active download storage files only', () async {
-    final temp = await io.Directory.systemTemp.createTemp('y300-storage-test-');
+    final temp = await io.Directory.systemTemp.createTemp('yuri300-storage-test-');
     addTearDown(() async {
       if (await temp.exists()) {
         await temp.delete(recursive: true);
@@ -34,7 +34,7 @@ void main() {
     'safeFileName removes unsafe characters and appends hash for long names',
     () async {
       final temp = await io.Directory.systemTemp.createTemp(
-        'y300-storage-test-',
+        'yuri300-storage-test-',
       );
       addTearDown(() async {
         if (await temp.exists()) {
@@ -57,7 +57,7 @@ void main() {
     'deleteComicDownloads removes all directories with the same work hash suffix',
     () async {
       final temp = await io.Directory.systemTemp.createTemp(
-        'y300-storage-test-',
+        'yuri300-storage-test-',
       );
       addTearDown(() async {
         if (await temp.exists()) {
@@ -94,7 +94,7 @@ void main() {
     'deleteNovelDownloads removes matching directories and returns false when absent',
     () async {
       final temp = await io.Directory.systemTemp.createTemp(
-        'y300-storage-test-',
+        'yuri300-storage-test-',
       );
       addTearDown(() async {
         if (await temp.exists()) {

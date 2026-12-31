@@ -1,24 +1,24 @@
 import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/cache/domain/models/image_cache_keys.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/comic/data/providers/comic_providers.dart';
-import 'package:y300/features/comic/domain/repositories/comic_repository.dart';
-import 'package:y300/features/comic/domain/models/comic_detail_models.dart';
-import 'package:y300/features/comic/domain/services/comic_episode_images_fetch_result.dart';
-import 'package:y300/features/comic/domain/services/comic_episode_images_unavailable.dart';
-import 'package:y300/features/comic/domain/services/comic_reader_events.dart';
-import 'package:y300/features/comic/domain/services/comic_reader_feature_flags.dart';
-import 'package:y300/features/comic/domain/services/comic_reading_state_writer.dart';
-import 'package:y300/features/comic/domain/services/comic_reader_service.dart';
-import 'package:y300/features/comic/data/providers/comic_reader_service_providers.dart';
-import 'package:y300/features/comic/domain/services/comic_episode_sequence.dart';
-import 'package:y300/features/comic/presentation/comic_presentation_models.dart';
-import 'package:y300/features/comic/presentation/services/comic_reader_image_recovery_coordinator.dart';
-import 'package:y300/features/library_shared/data/providers/library_cover_providers.dart';
-import 'package:y300/features/library_shared/domain/models/library_cover_asset.dart';
-import 'package:y300/features/reader_shared/domain/image_session/reader_image_session.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_keys.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/comic/data/providers/comic_providers.dart';
+import 'package:yuri300/features/comic/domain/repositories/comic_repository.dart';
+import 'package:yuri300/features/comic/domain/models/comic_detail_models.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_images_fetch_result.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_images_unavailable.dart';
+import 'package:yuri300/features/comic/domain/services/comic_reader_events.dart';
+import 'package:yuri300/features/comic/domain/services/comic_reader_feature_flags.dart';
+import 'package:yuri300/features/comic/domain/services/comic_reading_state_writer.dart';
+import 'package:yuri300/features/comic/domain/services/comic_reader_service.dart';
+import 'package:yuri300/features/comic/data/providers/comic_reader_service_providers.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_sequence.dart';
+import 'package:yuri300/features/comic/presentation/comic_presentation_models.dart';
+import 'package:yuri300/features/comic/presentation/services/comic_reader_image_recovery_coordinator.dart';
+import 'package:yuri300/features/library_shared/data/providers/library_cover_providers.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_cover_asset.dart';
+import 'package:yuri300/features/reader_shared/domain/image_session/reader_image_session.dart';
 
 class ComicReaderArgs {
   const ComicReaderArgs({required this.comicId, required this.episodeId});

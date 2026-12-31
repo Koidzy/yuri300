@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/messages/presentation/widgets/message_friend_picker_sheet.dart';
+import 'package:yuri300/features/messages/presentation/widgets/message_friend_picker_sheet.dart';
 
 Future<void> addMessageRecipient(WidgetTester tester, String username) async {
   await tester.tap(find.byKey(const Key('message-friends-open')));

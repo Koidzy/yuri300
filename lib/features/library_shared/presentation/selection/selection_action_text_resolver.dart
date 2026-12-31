@@ -1,5 +1,5 @@
-import 'package:y300/features/library_shared/domain/contracts/shelf_selection_action_adapter.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/library_shared/domain/contracts/shelf_selection_action_adapter.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 /// Resolves shared selection action copy without putting UI text in adapters.
 final class SelectionActionTextResolver {

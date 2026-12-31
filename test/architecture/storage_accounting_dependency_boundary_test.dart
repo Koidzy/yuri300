@@ -44,13 +44,13 @@ void main() {
   test('reverse assembly and business imports are rejected', () {
     expect(
       _violations(_cacheAdapters, '''
-import 'package:y300/features/fonts/data/services/font_library_storage_accounting_adapter.dart';
+import 'package:yuri300/features/fonts/data/services/font_library_storage_accounting_adapter.dart';
 '''),
       hasLength(1),
     );
     expect(
       _violations(_cacheAdapters, '''
-import 'package:y300/features/profile/domain/repositories/blog_draft_repository.dart';
+import 'package:yuri300/features/profile/domain/repositories/blog_draft_repository.dart';
 export '../../../../app/storage/storage_accounting_providers.dart';
 final storageAccountingServiceProvider = Provider(create);
 '''),
@@ -58,7 +58,7 @@ final storageAccountingServiceProvider = Provider(create);
     );
     expect(
       _violations(_neutralAdapters.first, '''
-import 'package:y300/features/novel/data/repositories/novel_repository.dart';
+import 'package:yuri300/features/novel/data/repositories/novel_repository.dart';
 '''),
       hasLength(1),
     );
@@ -67,27 +67,27 @@ import 'package:y300/features/novel/data/repositories/novel_repository.dart';
   test('owner adapters and app assembly remain valid', () {
     expect(
       _violations('lib/app/storage/accounting.dart', '''
-import 'package:y300/features/comic/data/services/comic_metadata_storage_accounting_adapter.dart';
+import 'package:yuri300/features/comic/data/services/comic_metadata_storage_accounting_adapter.dart';
 final storageAccountingServiceProvider = Provider(create);
 '''),
       isEmpty,
     );
     expect(
       _violations('lib/features/novel/data/services/accounting.dart', '''
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/storage/data/sqlite_metadata_storage_accounting_adapter.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/storage/data/sqlite_metadata_storage_accounting_adapter.dart';
 '''),
       isEmpty,
     );
     expect(
       _violations(_cacheAdapters, '''
 /* migration example /* nested note */
-import 'package:y300/features/profile/data/providers/blog_draft_providers.dart';
+import 'package:yuri300/features/profile/data/providers/blog_draft_providers.dart';
 */
-import 'package:y300/features/cache/domain/models/storage_usage_models.dart';
+import 'package:yuri300/features/cache/domain/models/storage_usage_models.dart';
 const example = """
 final storageAccountingServiceProvider = Provider(create);
-import 'package:y300/app/storage/storage_accounting_providers.dart';
+import 'package:yuri300/app/storage/storage_accounting_providers.dart';
 """;
 '''),
       isEmpty,
@@ -99,8 +99,8 @@ List<String> _violations(String path, String source) {
   final tokens = _directivesAndCode(source);
   final result = <String>[];
   for (final uri in tokens.uris) {
-    final target = uri.startsWith('package:y300/')
-        ? 'lib/${uri.substring('package:y300/'.length)}'
+    final target = uri.startsWith('package:yuri300/')
+        ? 'lib/${uri.substring('package:yuri300/'.length)}'
         : p.posix.normalize(p.posix.join(p.posix.dirname(path), uri));
     if (path.startsWith(_cacheRoot) && target.startsWith('lib/app/')) {
       result.add('$path -> $target');

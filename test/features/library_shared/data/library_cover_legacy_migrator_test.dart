@@ -3,11 +3,11 @@ import 'dart:io' as io;
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-import 'package:y300/features/cache/data/repositories/image_cache_repository.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/library_shared/data/services/library_cover_legacy_migrator.dart';
-import 'package:y300/features/library_shared/data/services/library_cover_store.dart';
-import 'package:y300/features/library_shared/domain/models/library_cover_asset.dart';
+import 'package:yuri300/features/cache/data/repositories/image_cache_repository.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_legacy_migrator.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_store.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_cover_asset.dart';
 
 void main() {
   sqfliteFfiInit();
@@ -21,7 +21,7 @@ void main() {
   setUp(() async {
     await deleteDatabase(databaseName);
     db = await AppDatabase.open(databaseName: databaseName);
-    root = await io.Directory.systemTemp.createTemp('y300-cover-migration-');
+    root = await io.Directory.systemTemp.createTemp('yuri300-cover-migration-');
     store = LocalLibraryCoverStore(
       rootPath: Future<String>.value(root.path),
       downloader: _NoDownload(),

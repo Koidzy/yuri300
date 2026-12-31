@@ -1,13 +1,13 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/data/models/novel_models.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_document.dart';
-import 'package:y300/features/novel/domain/models/novel_rich_block_text.dart';
-import 'package:y300/features/novel/domain/services/novel_reader_document_parser.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_document_build_service.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_preference_impact_analyzer.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_shared_preferences_bridge.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_converter.dart';
+import 'package:yuri300/features/novel/data/models/novel_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_document.dart';
+import 'package:yuri300/features/novel/domain/models/novel_rich_block_text.dart';
+import 'package:yuri300/features/novel/domain/services/novel_reader_document_parser.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_document_build_service.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_preference_impact_analyzer.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_shared_preferences_bridge.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_converter.dart';
 
 void main() {
   group('AdaptiveNovelReaderDocumentBuildService conversion', () {

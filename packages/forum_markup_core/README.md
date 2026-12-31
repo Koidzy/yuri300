@@ -1,6 +1,6 @@
 # forum_markup_core
 
-Y300 的本地纯 Dart 语法包，负责合法 `attach` / `attachimg` token 与无损
+Yuri300 的本地纯 Dart 语法包，负责合法 `attach` / `attachimg` token 与无损
 `collapse=0` 模型、解析和序列化。运行时无第三方依赖，通过仓库内 path 依赖使用。
 
 ```yaml

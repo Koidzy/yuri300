@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:y300/core/media/cover_focal_point.dart';
-import 'package:y300/shared/widgets/shelf/shelf_cover_image.dart';
-import 'package:y300/shared/widgets/shelf/shelf_grid_geometry.dart';
-import 'package:y300/shared/widgets/shelf/shelf_theme_palette.dart';
-import 'package:y300/shared/widgets/library_cover_placeholder.dart';
-import 'package:y300/features/library_shared/domain/models/library_cover_asset.dart';
+import 'package:yuri300/core/media/cover_focal_point.dart';
+import 'package:yuri300/shared/widgets/shelf/shelf_cover_image.dart';
+import 'package:yuri300/shared/widgets/shelf/shelf_grid_geometry.dart';
+import 'package:yuri300/shared/widgets/shelf/shelf_theme_palette.dart';
+import 'package:yuri300/shared/widgets/library_cover_placeholder.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_cover_asset.dart';
 
 typedef ShelfCoverLayerBuilder =
     Widget Function(BuildContext context, ShelfCoverLayerConfig config);

@@ -1,15 +1,15 @@
 import 'package:flutter/material.dart';
 import '../../../../test_support/localized_test_app.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/theme/app_theme.dart';
-import 'package:y300/features/library_shared/domain/contracts/detail_module_adapter.dart';
-import 'package:y300/features/library_shared/domain/models/library_filter_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_sort_models.dart';
-import 'package:y300/features/library_shared/domain/services/library_shelf_refresh_bus.dart';
-import 'package:y300/features/library_shared/presentation/pages/unified_detail_page.dart';
-import 'package:y300/features/library_shared/presentation/services/library_detail_text_resolver.dart';
-import 'package:y300/l10n/app_localizations_zh.dart';
+import 'package:yuri300/app/theme/app_theme.dart';
+import 'package:yuri300/features/library_shared/domain/contracts/detail_module_adapter.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_filter_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_sort_models.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_shelf_refresh_bus.dart';
+import 'package:yuri300/features/library_shared/presentation/pages/unified_detail_page.dart';
+import 'package:yuri300/features/library_shared/presentation/services/library_detail_text_resolver.dart';
+import 'package:yuri300/l10n/app_localizations_zh.dart';
 
 void main() {
   testWidgets('header long press remains a normal refresh without capability', (
@@ -538,7 +538,7 @@ void main() {
   ) async {
     const pageBackground = Color(0xFF123456);
     final adapter = _FakeDetailAdapter(
-      coverLocalPath: 'missing-y300-detail-cover.png',
+      coverLocalPath: 'missing-yuri300-detail-cover.png',
     );
 
     await tester.pumpWidget(
@@ -676,7 +676,7 @@ void main() {
           home: UnifiedDetailPage(
             key: const ValueKey('covered-detail-page'),
             adapter: _FakeDetailAdapter(
-              coverLocalPath: 'missing-y300-detail-cover.png',
+              coverLocalPath: 'missing-yuri300-detail-cover.png',
             ),
             workId: 'work-1',
             onOpenReader: (context, target) async {},
@@ -699,7 +699,7 @@ void main() {
     tester,
   ) async {
     final adapter =
-        _FakeDetailAdapter(coverLocalPath: 'missing-y300-detail-cover.png')
+        _FakeDetailAdapter(coverLocalPath: 'missing-yuri300-detail-cover.png')
           ..refreshResult = DetailRefreshResult.queued(
             estimatedDuration: const Duration(milliseconds: 10500),
             queuePosition: 1,
@@ -2517,10 +2517,10 @@ class _CoverEditableDetailAdapter extends _FakeDetailAdapter
       title: '测试作品',
       sourceTitle: '来源标题',
       coverLocalPath: hasSourceCover && !coverHidden
-          ? 'missing-y300-source-cover.png'
+          ? 'missing-yuri300-source-cover.png'
           : null,
       customCoverLocalPath: hasCustomCover && !coverHidden
-          ? 'missing-y300-custom-cover.png'
+          ? 'missing-yuri300-custom-cover.png'
           : null,
       inShelf: true,
       intro: '简介',

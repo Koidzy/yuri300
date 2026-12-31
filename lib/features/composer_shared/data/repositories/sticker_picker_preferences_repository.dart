@@ -1,5 +1,5 @@
-import 'package:y300/core/preferences/preference_keys.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
+import 'package:yuri300/core/preferences/preference_keys.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
 
 abstract class StickerPickerPreferencesRepository {
   Future<String?> loadLastGroupId();

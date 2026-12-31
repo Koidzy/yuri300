@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart'
     as forum;
-import 'package:y300/features/thread/data/services/thread_post_locator.dart';
+import 'package:yuri300/features/thread/data/services/thread_post_locator.dart';
 
 void main() {
   test('projects a package location for existing App routes', () async {

@@ -1,8 +1,8 @@
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/features/profile/data/local/blog_draft_database.dart';
-import 'package:y300/features/profile/data/services/blog_draft_codec.dart';
-import 'package:y300/features/profile/domain/models/blog_draft_snapshot.dart';
-import 'package:y300/features/profile/domain/repositories/blog_draft_repository.dart';
+import 'package:yuri300/features/profile/data/local/blog_draft_database.dart';
+import 'package:yuri300/features/profile/data/services/blog_draft_codec.dart';
+import 'package:yuri300/features/profile/domain/models/blog_draft_snapshot.dart';
+import 'package:yuri300/features/profile/domain/repositories/blog_draft_repository.dart';
 
 final class SqfliteBlogDraftRepository implements BlogDraftRepository {
   SqfliteBlogDraftRepository({

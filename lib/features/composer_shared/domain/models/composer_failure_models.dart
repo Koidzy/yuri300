@@ -1,4 +1,4 @@
-import 'package:y300/features/composer_shared/domain/models/composer_kind.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_kind.dart';
 
 sealed class ComposerFailure {
   const ComposerFailure({this.detail});

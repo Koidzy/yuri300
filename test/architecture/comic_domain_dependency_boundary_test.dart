@@ -53,12 +53,12 @@ void main() {
       'lib/features/comic/data/providers/comic_providers.dart',
     };
     final actual = _forbiddenDependencies(source, '''
-import 'package:y300/features/comic/data/providers/comic_providers.dart';
-import 'package:y300/features/comic/data/services/new_storage_adapter.dart';
+import 'package:yuri300/features/comic/data/providers/comic_providers.dart';
+import 'package:yuri300/features/comic/data/services/new_storage_adapter.dart';
 export
-  'package:y300/features/comic/presentation/comic_reader_page.dart';
+  'package:yuri300/features/comic/presentation/comic_reader_page.dart';
 import 'package:flutter/widgets.dart';
-import 'package:y300/app/navigation/reader_routes.dart';
+import 'package:yuri300/app/navigation/reader_routes.dart';
 ''');
     final newTargets = actual
         .map((edge) => edge.target)
@@ -77,7 +77,7 @@ import 'package:y300/app/navigation/reader_routes.dart';
     const source = '$_domainRoot/services/new_policy.dart';
     final actual = _forbiddenDependencies(source, '''
 import '../../data/repositories/comic_repository.dart';
-export 'package:y300/features/comic/data/repositories/comic_repository.dart';
+export 'package:yuri300/features/comic/data/repositories/comic_repository.dart';
 export '../services/comic_services_impl.dart';
 ''');
 
@@ -103,7 +103,7 @@ import
   if (dart.library.html)
     '../../presentation/web_adapter.dart';
 export /* explanatory comment */
-  'package:y300/core/network/new_provider.dart';
+  'package:yuri300/core/network/new_provider.dart';
 ''');
 
     expect(actual.map((edge) => edge.target).toSet(), {
@@ -124,10 +124,10 @@ import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 import '../models/comic_models.dart';
 import '../services/comic_post_aggregation_service.dart';
 import '../services/comic_reader_service.dart';
-import 'package:y300/features/library_shared/domain/services/library_shelf_refresh_bus.dart';
-import 'package:y300/core/config/app_config.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_shelf_refresh_bus.dart';
+import 'package:yuri300/core/config/app_config.dart';
 const example = """
-import 'package:y300/features/comic/data/services/example.dart';
+import 'package:yuri300/features/comic/data/services/example.dart';
 """;
 const rawExample = r"export 'package:flutter/widgets.dart';";
 ''';

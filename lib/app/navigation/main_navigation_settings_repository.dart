@@ -1,7 +1,7 @@
-import 'package:y300/app/navigation/main_navigation_settings.dart';
-import 'package:y300/app/navigation/main_navigation_settings_snapshot_codec.dart';
-import 'package:y300/core/preferences/preference_keys.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
+import 'package:yuri300/app/navigation/main_navigation_settings.dart';
+import 'package:yuri300/app/navigation/main_navigation_settings_snapshot_codec.dart';
+import 'package:yuri300/core/preferences/preference_keys.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
 
 abstract interface class MainNavigationSettingsRepository {
   Future<MainNavigationSettings> load();

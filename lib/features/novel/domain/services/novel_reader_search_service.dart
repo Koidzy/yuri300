@@ -1,8 +1,8 @@
-import 'package:y300/features/novel/domain/models/novel_reader_anchor_format.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_document.dart';
-import 'package:y300/features/novel/domain/models/novel_rich_block_text.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_marks.dart';
-import 'package:y300/features/novel/domain/services/novel_reader_text_coordinates.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_anchor_format.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_document.dart';
+import 'package:yuri300/features/novel/domain/models/novel_rich_block_text.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_marks.dart';
+import 'package:yuri300/features/novel/domain/services/novel_reader_text_coordinates.dart';
 
 class NovelReaderSearchService {
   const NovelReaderSearchService();

@@ -1,13 +1,13 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart'
     as forum;
-import 'package:y300/core/network/yamibo_forum_client_provider.dart';
-import 'package:y300/core/network/yamibo_forum_home_cache_owner.dart';
-import 'package:y300/core/network/yamibo/yamibo_session_store.dart';
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
-import 'package:y300/features/cache/domain/models/document_cache_models.dart';
-import 'package:y300/features/forum/data/models/forum_home_chrome_models.dart';
-import 'package:y300/features/forum/data/services/forum_home_carousel_dimension_resolver.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_provider.dart';
+import 'package:yuri300/core/network/yamibo_forum_home_cache_owner.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_session_store.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart';
+import 'package:yuri300/features/cache/domain/models/document_cache_models.dart';
+import 'package:yuri300/features/forum/data/models/forum_home_chrome_models.dart';
+import 'package:yuri300/features/forum/data/services/forum_home_carousel_dimension_resolver.dart';
 
 class ForumHomePayload {
   ForumHomePayload({
@@ -64,7 +64,7 @@ abstract class ForumHomeRepository {
   });
 }
 
-/// Projects the package's source-neutral home document into Y300 UI data.
+/// Projects the package's source-neutral home document into Yuri300 UI data.
 final class ForumHomeHtmlRepository
     implements ForumHomeRepository, forum.ForumDirectoryRepository {
   const ForumHomeHtmlRepository({

@@ -1,12 +1,12 @@
 import 'dart:async';
 
 import 'package:flutter/foundation.dart';
-import 'package:y300/features/comic/domain/models/comic_comment_models.dart';
-import 'package:y300/features/comic/presentation/comic_comment_content_projection.dart';
-import 'package:y300/features/comic/presentation/comic_comment_content_projector.dart';
-import 'package:y300/features/comic/presentation/controllers/comic_comment_session_controller.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_converter.dart';
+import 'package:yuri300/features/comic/domain/models/comic_comment_models.dart';
+import 'package:yuri300/features/comic/presentation/comic_comment_content_projection.dart';
+import 'package:yuri300/features/comic/presentation/comic_comment_content_projector.dart';
+import 'package:yuri300/features/comic/presentation/controllers/comic_comment_session_controller.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_converter.dart';
 
 /// Owns the display-only conversion generation for one reader comment session.
 ///

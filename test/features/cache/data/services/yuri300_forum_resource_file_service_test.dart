@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/cache/data/services/y300_forum_resource_file_service.dart';
+import 'package:yuri300/features/cache/data/services/yuri300_forum_resource_file_service.dart';
 
 void main() {
   final siteOrigin = Uri.parse('https://bbs.yamibo.com');
@@ -20,7 +20,7 @@ void main() {
           fileExtension: '.jpg',
         ),
       );
-      final service = Y300ForumResourceFileService(
+      final service = Yuri300ForumResourceFileService(
         client: client,
         siteOrigin: siteOrigin,
       );
@@ -64,7 +64,7 @@ void main() {
         ),
       ),
     );
-    final service = Y300ForumResourceFileService(
+    final service = Yuri300ForumResourceFileService(
       client: client,
       siteOrigin: siteOrigin,
     );
@@ -92,7 +92,7 @@ void main() {
           ),
         ),
       );
-      final service = Y300ForumResourceFileService(
+      final service = Yuri300ForumResourceFileService(
         client: client,
         siteOrigin: siteOrigin,
       );

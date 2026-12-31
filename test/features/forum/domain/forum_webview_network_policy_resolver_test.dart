@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/forum/domain/services/forum_webview_network_policy_resolver.dart';
+import 'package:yuri300/features/forum/domain/services/forum_webview_network_policy_resolver.dart';
 
 void main() {
   const resolver = DefaultForumWebViewNetworkPolicyResolver();

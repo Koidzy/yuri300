@@ -1,15 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/app/navigation/friend_routes.dart';
-import 'package:y300/app/navigation/message_routes.dart';
-import 'package:y300/core/config/app_config.dart';
-import 'package:y300/features/forum/presentation/webview/forum_webview_driver.dart';
-import 'package:y300/features/forum/presentation/webview/forum_webview_route_factory.dart';
-import 'package:y300/features/profile/presentation/profile_blog_page.dart';
-import 'package:y300/features/profile/presentation/profile_friend_action_sheet.dart';
-import 'package:y300/features/auth/application/verified_session_owner.dart';
-import 'package:y300/features/profile/presentation/threads/my_thread_page.dart';
+import 'package:yuri300/app/navigation/friend_routes.dart';
+import 'package:yuri300/app/navigation/message_routes.dart';
+import 'package:yuri300/core/config/app_config.dart';
+import 'package:yuri300/features/forum/presentation/webview/forum_webview_driver.dart';
+import 'package:yuri300/features/forum/presentation/webview/forum_webview_route_factory.dart';
+import 'package:yuri300/features/profile/presentation/profile_blog_page.dart';
+import 'package:yuri300/features/profile/presentation/profile_friend_action_sheet.dart';
+import 'package:yuri300/features/auth/application/verified_session_owner.dart';
+import 'package:yuri300/features/profile/presentation/threads/my_thread_page.dart';
 
 /// Native destinations remain useful while the remote profile is loading.
 /// Session-sensitive entries still verify their owner at the point of opening.

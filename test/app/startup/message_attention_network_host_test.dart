@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/app/startup/message_attention_network_host.dart';
-import 'package:y300/features/messages/application/message_attention_controller.dart';
+import 'package:yuri300/app/startup/message_attention_network_host.dart';
+import 'package:yuri300/features/messages/application/message_attention_controller.dart';
 
 const _owner = (sessionOwner: (uid: '42', revision: 1), sourceGeneration: 2);
 

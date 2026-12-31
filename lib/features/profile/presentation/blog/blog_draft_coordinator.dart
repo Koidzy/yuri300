@@ -1,9 +1,9 @@
 import 'dart:async';
 import 'package:flutter/foundation.dart';
-import 'package:y300/features/profile/domain/models/blog_draft_snapshot.dart';
-import 'package:y300/features/profile/domain/repositories/blog_draft_repository.dart';
-import 'package:y300/features/profile/presentation/blog/blog_draft_mapper.dart';
-import 'package:y300/features/profile/presentation/blog/blog_editor_state.dart';
+import 'package:yuri300/features/profile/domain/models/blog_draft_snapshot.dart';
+import 'package:yuri300/features/profile/domain/repositories/blog_draft_repository.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_draft_mapper.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_editor_state.dart';
 
 /// Owns local durability; no transport tickets, uploads or UI text live here.
 final class BlogDraftCoordinator extends ChangeNotifier {

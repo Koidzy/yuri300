@@ -2,21 +2,21 @@ import 'dart:async';
 import 'dart:developer' as developer;
 import 'dart:isolate';
 
-import 'package:y300/app/startup/crash_reporting.dart';
-import 'package:y300/app/startup/udp_log_broadcaster.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/services/library_shelf_refresh_bus.dart';
-import 'package:y300/features/novel/data/x300_pipeline/x300_novel_episode_composer.dart';
-import 'package:y300/features/novel/domain/models/novel_chapter_sync_models.dart';
-import 'package:y300/features/novel/domain/models/novel_source_models.dart';
-import 'package:y300/features/novel/domain/models/novel_thread_models.dart';
-import 'package:y300/features/novel/domain/repositories/novel_chapter_sync_repository.dart';
-import 'package:y300/features/novel/domain/repositories/novel_source_state_repository.dart';
-import 'package:y300/features/novel/domain/services/novel_chapter_directory_planner.dart';
-import 'package:y300/features/novel/domain/services/novel_chapter_sync_service.dart';
-import 'package:y300/features/novel/domain/services/novel_episode_composer.dart';
-import 'package:y300/features/novel/domain/services/novel_external_chapter_gateway.dart';
-import 'package:y300/features/novel/domain/services/novel_sync_request_governor.dart';
+import 'package:yuri300/app/startup/crash_reporting.dart';
+import 'package:yuri300/app/startup/udp_log_broadcaster.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_shelf_refresh_bus.dart';
+import 'package:yuri300/features/novel/data/x300_pipeline/x300_novel_episode_composer.dart';
+import 'package:yuri300/features/novel/domain/models/novel_chapter_sync_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_source_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_thread_models.dart';
+import 'package:yuri300/features/novel/domain/repositories/novel_chapter_sync_repository.dart';
+import 'package:yuri300/features/novel/domain/repositories/novel_source_state_repository.dart';
+import 'package:yuri300/features/novel/domain/services/novel_chapter_directory_planner.dart';
+import 'package:yuri300/features/novel/domain/services/novel_chapter_sync_service.dart';
+import 'package:yuri300/features/novel/domain/services/novel_episode_composer.dart';
+import 'package:yuri300/features/novel/domain/services/novel_external_chapter_gateway.dart';
+import 'package:yuri300/features/novel/domain/services/novel_sync_request_governor.dart';
 import 'package:content_title_core/content_title_core.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
@@ -83,7 +83,7 @@ class DefaultNovelChapterSyncService implements NovelChapterSyncService {
   static const Duration _htmlFirstPageTimeout = Duration(seconds: 15);
 
   /// 300X fires directory chapter requests with no artificial cooldown.
-  /// Y300 keeps a small staggered pool so a long directory does not burst
+  /// Yuri300 keeps a small staggered pool so a long directory does not burst
   /// into the WAF, while the 700ms governor stays reserved for the legacy
   /// author-crawl path. Values below 1 are clamped to 1.
   final int primaryChapterPoolSize;
@@ -1112,7 +1112,7 @@ class DefaultNovelChapterSyncService implements NovelChapterSyncService {
       for (final post in detail.posts) {
         // 300X's _loadFullThread collects the OP's floors by author *name*.
         // A uid-only filter here dropped floors whose uid link failed to
-        // parse, so chapters 300X still listed came back empty in y300. The
+        // parse, so chapters 300X still listed came back empty in yuri300. The
         // thread's opening floor is the OP; capture its name and fall back
         // to it when the uid is missing, matching 300X.
         if (opAuthorName.isEmpty && (post.isFirst || post.number == 1)) {

@@ -38,7 +38,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../reader_preferences/reader_preferences_provider.dart';
 import 'reader_capability.dart';
 import '../../domain/continuous_image/continuous_image_models.dart';
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart';
 import 'package:continuous_image_geometry/src/continuous_image_scroll_anchor_coordinator.dart';
 '''),
         hasLength(6),
@@ -57,7 +57,7 @@ import 'package:continuous_image_geometry/continuous_image_geometry.dart';
 
   test('engine barrel and other features cannot expose the compensation host', () {
     const edge =
-        "import 'package:y300/features/reader_shared/presentation/engine/reader_vertical_compensation_coordinator.dart';";
+        "import 'package:yuri300/features/reader_shared/presentation/engine/reader_vertical_compensation_coordinator.dart';";
     expect(_violations(_engine, edge), isEmpty);
     expect(
       _violations(

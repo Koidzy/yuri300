@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/profile/presentation/blog/blog_editor_state.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_editor_state.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 class BlogEditorAccessFields extends StatelessWidget {
@@ -23,7 +23,7 @@ class BlogEditorAccessFields extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final theme = Theme.of(context);
-    final native = theme.y300NativeContent;
+    final native = theme.yuri300NativeContent;
     final draft = state.draft;
     final options = state.options!;
     final enabled = !state.busy;
@@ -174,7 +174,7 @@ InputDecoration _settingDecoration(
   BuildContext context, {
   required String label,
 }) {
-  final native = Theme.of(context).y300NativeContent;
+  final native = Theme.of(context).yuri300NativeContent;
   return InputDecoration(
     labelText: label,
     labelStyle: TextStyle(color: native.supportingText),

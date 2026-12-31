@@ -1,6 +1,6 @@
 import 'package:flutter/painting.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/core/media/cover_focal_point.dart';
+import 'package:yuri300/core/media/cover_focal_point.dart';
 
 void main() {
   group('CoverFocalPoint', () {

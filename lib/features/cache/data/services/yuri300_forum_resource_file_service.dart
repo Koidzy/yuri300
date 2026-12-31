@@ -1,8 +1,8 @@
 import 'package:flutter_cache_manager/flutter_cache_manager.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
-class Y300ForumResourceFileService extends FileService {
-  Y300ForumResourceFileService({
+class Yuri300ForumResourceFileService extends FileService {
+  Yuri300ForumResourceFileService({
     required ForumResourceClient client,
     required Uri siteOrigin,
   }) : _client = client,

@@ -1,6 +1,6 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/library_shared/domain/services/library_cover_decode_policy.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_cover_decode_policy.dart';
 
 void main() {
   group('LibraryCoverDecodeTarget', () {

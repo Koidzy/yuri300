@@ -3,16 +3,16 @@ import 'dart:convert';
 import 'package:crypto/crypto.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:y300/core/config/app_config.dart';
-import 'package:y300/core/config/technical_storage_keys.dart';
-import 'package:y300/core/network/cookie_store.dart';
-import 'package:y300/core/network/yamibo/yamibo_auth_cookie.dart';
-import 'package:y300/core/network/yamibo_forum_transport_providers.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
+import 'package:yuri300/core/config/app_config.dart';
+import 'package:yuri300/core/config/technical_storage_keys.dart';
+import 'package:yuri300/core/network/cookie_store.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_auth_cookie.dart';
+import 'package:yuri300/core/network/yamibo_forum_transport_providers.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
 
 /// A local cache permission, never a verified session or command identity.
-final class Y300ForumHomeCacheOwner {
-  const Y300ForumHomeCacheOwner(this.accountId, this._isCurrent);
+final class Yuri300ForumHomeCacheOwner {
+  const Yuri300ForumHomeCacheOwner(this.accountId, this._isCurrent);
 
   final String accountId;
   final bool Function() _isCurrent;
@@ -23,8 +23,8 @@ final class Y300ForumHomeCacheOwner {
 /// Remembers the last remotely confirmed account for these exact auth
 /// cookies. Only a digest is persisted; WAF and other changing cookies do not
 /// affect the binding. A cold boot may use it solely to read that home's cache.
-final class Y300ForumHomeCacheOwnerStore {
-  Y300ForumHomeCacheOwnerStore({
+final class Yuri300ForumHomeCacheOwnerStore {
+  Yuri300ForumHomeCacheOwnerStore({
     required CookieStore cookies,
     Uri? siteUri,
     SharedPreferencesLoader? preferencesLoader,
@@ -61,7 +61,7 @@ final class Y300ForumHomeCacheOwnerStore {
     }
   }
 
-  Future<Y300ForumHomeCacheOwner?> restore({
+  Future<Yuri300ForumHomeCacheOwner?> restore({
     required bool Function() isCurrent,
   }) async {
     final revision = _cookies.revision;
@@ -86,7 +86,7 @@ final class Y300ForumHomeCacheOwnerStore {
       if (!canRead() || digest == null || record['authDigest'] != digest) {
         return null;
       }
-      return Y300ForumHomeCacheOwner(accountId, canRead);
+      return Yuri300ForumHomeCacheOwner(accountId, canRead);
     } catch (_) {
       return null;
     }
@@ -115,8 +115,8 @@ final class Y300ForumHomeCacheOwnerStore {
 }
 
 final yamiboForumHomeCacheOwnerStoreProvider =
-    Provider<Y300ForumHomeCacheOwnerStore>((ref) {
-      return Y300ForumHomeCacheOwnerStore(
+    Provider<Yuri300ForumHomeCacheOwnerStore>((ref) {
+      return Yuri300ForumHomeCacheOwnerStore(
         cookies: ref.watch(cookieStoreProvider),
       );
     });

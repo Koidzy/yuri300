@@ -1,5 +1,5 @@
-import 'package:y300/core/preferences/preference_keys.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
+import 'package:yuri300/core/preferences/preference_keys.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
 
 /// Retires the old custom cache-root preference without touching user files.
 ///

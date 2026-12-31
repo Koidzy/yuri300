@@ -1,6 +1,6 @@
-import 'package:y300/features/cache/domain/models/image_cache_keys.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/image_retention_classifier.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_keys.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/image_retention_classifier.dart';
 
 /// 论坛/帖子/头像/表情等原生图片的缓存请求构造器。
 ///

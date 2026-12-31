@@ -2,10 +2,10 @@ import 'dart:async';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/comic/domain/services/comic_comment_loader.dart';
-import 'package:y300/features/comic/domain/models/comic_comment_models.dart';
-import 'package:y300/features/comic/data/providers/comic_providers.dart';
-import 'package:y300/features/thread/data/providers/thread_repository_providers.dart';
+import 'package:yuri300/features/comic/domain/services/comic_comment_loader.dart';
+import 'package:yuri300/features/comic/domain/models/comic_comment_models.dart';
+import 'package:yuri300/features/comic/data/providers/comic_providers.dart';
+import 'package:yuri300/features/thread/data/providers/thread_repository_providers.dart';
 import '../../data/comic_comment_fixtures.dart';
 
 void main() {

@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import '../../../test_support/localized_test_app.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/theme/app_theme.dart';
-import 'package:y300/shared/widgets/shelf/fixed_slot_pager_header.dart';
-import 'package:y300/shared/widgets/shelf/shelf_theme_palette.dart';
+import 'package:yuri300/app/theme/app_theme.dart';
+import 'package:yuri300/shared/widgets/shelf/fixed_slot_pager_header.dart';
+import 'package:yuri300/shared/widgets/shelf/shelf_theme_palette.dart';
 
 void main() {
   testWidgets('FixedSlotPagerHeader paints an opaque surface background', (

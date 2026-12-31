@@ -2,10 +2,10 @@ import 'dart:convert';
 import 'dart:io' as io;
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/cache/data/services/cache_diagnostic_export_service.dart';
-import 'package:y300/features/cache/domain/models/storage_usage_models.dart';
-import 'package:y300/features/storage/domain/download_storage_models.dart';
-import 'package:y300/features/storage/domain/download_storage_service.dart';
+import 'package:yuri300/features/cache/data/services/cache_diagnostic_export_service.dart';
+import 'package:yuri300/features/cache/domain/models/storage_usage_models.dart';
+import 'package:yuri300/features/storage/domain/download_storage_models.dart';
+import 'package:yuri300/features/storage/domain/download_storage_service.dart';
 
 import '../../storage/test_support/ready_storage_root_access_gate.dart';
 

@@ -4,12 +4,12 @@ import 'dart:convert';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-import 'package:y300/core/config/technical_storage_keys.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/cache/data/services/forum_home_snapshot_mirror.dart';
-import 'package:y300/features/cache/data/services/parsed_snapshot_cache_service.dart';
-import 'package:y300/features/cache/domain/models/parsed_snapshot_cache_models.dart';
-import 'package:y300/features/cache/domain/models/storage_usage_models.dart';
+import 'package:yuri300/core/config/technical_storage_keys.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/cache/data/services/forum_home_snapshot_mirror.dart';
+import 'package:yuri300/features/cache/data/services/parsed_snapshot_cache_service.dart';
+import 'package:yuri300/features/cache/domain/models/parsed_snapshot_cache_models.dart';
+import 'package:yuri300/features/cache/domain/models/storage_usage_models.dart';
 
 const _home = SnapshotCacheDescriptor(
   cacheKey: 'forum_source_v1|parsing|1|10|snapshot|forum|home|logged_in|',

@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/comic/domain/services/comic_comment_diagnostics.dart';
+import 'package:yuri300/features/comic/domain/services/comic_comment_diagnostics.dart';
 
 void main() {
   test('tid diagnostics use a stable non-reversible summary', () {

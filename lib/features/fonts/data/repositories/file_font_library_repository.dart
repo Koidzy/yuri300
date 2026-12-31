@@ -5,12 +5,12 @@ import 'dart:isolate';
 import 'dart:typed_data';
 
 import 'package:path/path.dart' as p;
-import 'package:y300/features/fonts/data/services/font_library_index_codec.dart';
-import 'package:y300/features/fonts/domain/models/font_library_failure.dart';
-import 'package:y300/features/fonts/domain/models/imported_font.dart';
-import 'package:y300/features/fonts/domain/repositories/font_library_repository.dart';
-import 'package:y300/features/fonts/domain/repositories/font_library_storage_usage.dart';
-import 'package:y300/features/fonts/domain/services/font_file_validator.dart';
+import 'package:yuri300/features/fonts/data/services/font_library_index_codec.dart';
+import 'package:yuri300/features/fonts/domain/models/font_library_failure.dart';
+import 'package:yuri300/features/fonts/domain/models/imported_font.dart';
+import 'package:yuri300/features/fonts/domain/repositories/font_library_repository.dart';
+import 'package:yuri300/features/fonts/domain/repositories/font_library_storage_usage.dart';
+import 'package:yuri300/features/fonts/domain/services/font_file_validator.dart';
 
 typedef FontLibraryDirectoryProvider = Future<Directory> Function();
 

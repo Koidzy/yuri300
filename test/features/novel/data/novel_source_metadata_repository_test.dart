@@ -3,10 +3,10 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart' as p;
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/novel/data/repositories/sqflite_novel_source_metadata_repository.dart';
-import 'package:y300/features/novel/data/repositories/sqflite_novel_source_state_repository.dart';
-import 'package:y300/features/novel/domain/models/novel_source_models.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/novel/data/repositories/sqflite_novel_source_metadata_repository.dart';
+import 'package:yuri300/features/novel/data/repositories/sqflite_novel_source_state_repository.dart';
+import 'package:yuri300/features/novel/domain/models/novel_source_models.dart';
 
 void main() {
   sqfliteFfiInit();
@@ -18,7 +18,7 @@ void main() {
   late SqfliteNovelSourceMetadataRepository repository;
 
   setUp(() async {
-    temp = await Directory.systemTemp.createTemp('y300-novel-metadata-');
+    temp = await Directory.systemTemp.createTemp('yuri300-novel-metadata-');
     dbPath = p.join(temp.path, 'metadata.db');
     db = await AppDatabase.open(databaseName: dbPath);
     repository = SqfliteNovelSourceMetadataRepository(Future.value(db));

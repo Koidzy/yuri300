@@ -4,12 +4,12 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_preview_models.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_attachment_preview.dart';
-import 'package:y300/features/image_loading/data/app_image_cache_manager.dart';
-import 'package:y300/features/image_loading/data/app_image_providers.dart';
-import 'package:y300/features/image_loading/presentation/app_image.dart';
-import 'package:y300/shared/widgets/forum_media_loading_style.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_preview_models.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_attachment_preview.dart';
+import 'package:yuri300/features/image_loading/data/app_image_cache_manager.dart';
+import 'package:yuri300/features/image_loading/data/app_image_providers.dart';
+import 'package:yuri300/features/image_loading/presentation/app_image.dart';
+import 'package:yuri300/shared/widgets/forum_media_loading_style.dart';
 
 import '../../../test_support/localized_test_app.dart';
 

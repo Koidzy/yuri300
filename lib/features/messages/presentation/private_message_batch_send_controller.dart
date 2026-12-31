@@ -1,8 +1,8 @@
 import 'package:flutter/foundation.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/messages/domain/message_refresh_bus.dart';
-import 'package:y300/features/messages/domain/private_message_compose_repository.dart';
-import 'package:y300/features/messages/domain/private_message_recipient_selection.dart';
+import 'package:yuri300/features/messages/domain/message_refresh_bus.dart';
+import 'package:yuri300/features/messages/domain/private_message_compose_repository.dart';
+import 'package:yuri300/features/messages/domain/private_message_recipient_selection.dart';
 
 enum PrivateMessageBatchSendAttempt {
   completed,

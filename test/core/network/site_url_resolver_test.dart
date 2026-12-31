@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/core/network/site_url_resolver.dart';
+import 'package:yuri300/core/network/site_url_resolver.dart';
 
 void main() {
   const resolver = SiteUrlResolver();

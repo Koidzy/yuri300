@@ -2,10 +2,10 @@ import 'dart:ui';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:y300/features/cache/domain/models/forum_image_dimensions.dart';
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
-import 'package:y300/features/cache/domain/services/forum_image_dimension_index.dart';
-import 'package:y300/features/forum/data/services/forum_home_carousel_dimension_resolver.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_dimensions.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_dimension_index.dart';
+import 'package:yuri300/features/forum/data/services/forum_home_carousel_dimension_resolver.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

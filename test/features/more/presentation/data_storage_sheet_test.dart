@@ -7,24 +7,24 @@ import '../../../test_support/localized_test_app.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod/misc.dart' as riverpod_misc;
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/storage/storage_accounting_providers.dart';
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
-import 'package:y300/features/cache/domain/models/cache_capacity_models.dart';
-import 'package:y300/features/cache/domain/models/cache_diagnostic_models.dart';
-import 'package:y300/features/cache/domain/models/cache_maintenance_models.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/models/storage_usage_models.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
-import 'package:y300/features/more/data/data_storage_settings_repository.dart';
-import 'package:y300/features/more/presentation/data_storage_controller.dart';
-import 'package:y300/features/more/presentation/data_storage_formatters.dart';
-import 'package:y300/features/more/presentation/data_storage_sheet.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/features/storage/data/storage_providers.dart';
-import 'package:y300/features/storage/domain/download_storage_models.dart';
-import 'package:y300/features/storage/domain/download_storage_service.dart';
-import 'package:y300/features/storage/domain/storage_root_access_gate.dart';
-import 'package:y300/features/storage/domain/storage_root_migration.dart';
+import 'package:yuri300/app/storage/storage_accounting_providers.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart';
+import 'package:yuri300/features/cache/domain/models/cache_capacity_models.dart';
+import 'package:yuri300/features/cache/domain/models/cache_diagnostic_models.dart';
+import 'package:yuri300/features/cache/domain/models/cache_maintenance_models.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/models/storage_usage_models.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/features/more/data/data_storage_settings_repository.dart';
+import 'package:yuri300/features/more/presentation/data_storage_controller.dart';
+import 'package:yuri300/features/more/presentation/data_storage_formatters.dart';
+import 'package:yuri300/features/more/presentation/data_storage_sheet.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/features/storage/data/storage_providers.dart';
+import 'package:yuri300/features/storage/domain/download_storage_models.dart';
+import 'package:yuri300/features/storage/domain/download_storage_service.dart';
+import 'package:yuri300/features/storage/domain/storage_root_access_gate.dart';
+import 'package:yuri300/features/storage/domain/storage_root_migration.dart';
 
 import '../../storage/test_support/ready_storage_root_access_gate.dart';
 
@@ -338,7 +338,7 @@ void main() {
     final repo = _FakeDataStorageSettingsRepository(
       defaultPath: '/tmp/default-downloads',
       customPath: null,
-      pickedPath: '/mnt/y300-downloads',
+      pickedPath: '/mnt/yuri300-downloads',
     );
     await pumpDataStorageSheet(tester, overrides: _overridesWith(repo: repo));
 
@@ -354,12 +354,12 @@ void main() {
   ) async {
     final repo = _FakeDataStorageSettingsRepository(
       defaultPath: '/tmp/default-downloads',
-      customPath: '/mnt/y300-downloads',
+      customPath: '/mnt/yuri300-downloads',
     );
 
     await pumpDataStorageSheet(tester, overrides: _overridesWith(repo: repo));
 
-    expect(repo.customPath, '/mnt/y300-downloads');
+    expect(repo.customPath, '/mnt/yuri300-downloads');
     expect(
       find.byKey(const Key('data-storage-custom-directory')),
       findsNothing,
@@ -375,7 +375,7 @@ void main() {
   ) async {
     final repo = _FakeDataStorageSettingsRepository(
       defaultPath: '/tmp/default-downloads',
-      customPath: '/mnt/y300-downloads',
+      customPath: '/mnt/yuri300-downloads',
     );
     final gate = _FixedStorageRootAccessGate(
       initial: _blockedMigrationResult,
@@ -391,7 +391,7 @@ void main() {
       find.byKey(const Key('data-storage-migration-card')),
       findsOneWidget,
     );
-    expect(find.text('/mnt/y300-downloads'), findsOneWidget);
+    expect(find.text('/mnt/yuri300-downloads'), findsOneWidget);
     expect(find.text('/tmp/default-downloads'), findsOneWidget);
     expect(
       find.byKey(const Key('data-storage-choose-directory-button')),

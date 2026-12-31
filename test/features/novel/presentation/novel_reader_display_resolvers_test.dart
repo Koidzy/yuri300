@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/theme/app_theme.dart';
-import 'package:y300/app/theme/app_theme_family.dart';
-import 'package:y300/features/fonts/fonts.dart';
-import 'package:y300/features/novel/data/models/novel_models.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_display_resolvers.dart';
+import 'package:yuri300/app/theme/app_theme.dart';
+import 'package:yuri300/app/theme/app_theme_family.dart';
+import 'package:yuri300/features/fonts/fonts.dart';
+import 'package:yuri300/features/novel/data/models/novel_models.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_display_resolvers.dart';
 
 void main() {
   const themeResolver = NovelReaderThemeResolver();

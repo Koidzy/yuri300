@@ -1,10 +1,10 @@
 import 'dart:async';
 
-import 'package:y300/core/network/api_result.dart';
-import 'package:y300/features/composer_shared/data/repositories/composer_attachment_repository.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_failure_models.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_image_upload_failure_classifier.dart';
+import 'package:yuri300/core/network/api_result.dart';
+import 'package:yuri300/features/composer_shared/data/repositories/composer_attachment_repository.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_failure_models.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_image_upload_failure_classifier.dart';
 
 enum ComposerImageUploadEventType {
   started,

@@ -1,8 +1,8 @@
 import 'dart:convert';
 
 import 'package:crypto/crypto.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/features/forum/domain/services/yamibo_forum_link_resolver.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/forum/domain/services/yamibo_forum_link_resolver.dart';
 
 enum ForumClipboardLinkKind { thread, threadPost, forum, blog }
 

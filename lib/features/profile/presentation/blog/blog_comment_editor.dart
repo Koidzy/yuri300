@@ -2,14 +2,14 @@ import 'package:flutter/material.dart';
 import 'package:flutter_quill/flutter_quill.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:html/parser.dart' as html;
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/composer_shared/domain/models/sticker_models.dart';
-import 'package:y300/features/composer_shared/presentation/controllers/composer_sticker_text_controller.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_sticker_embed_builder.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_sticker_image.dart';
-import 'package:y300/features/profile/presentation/blog/blog_content_projection.dart';
-import 'package:y300/features/profile/presentation/blog/blog_content_projection_provider.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/composer_shared/domain/models/sticker_models.dart';
+import 'package:yuri300/features/composer_shared/presentation/controllers/composer_sticker_text_controller.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_sticker_embed_builder.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_sticker_image.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_content_projection.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_content_projection_provider.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 StickerItem blogCommentSticker(UserBlogCommentSmiley smiley) => StickerItem(
@@ -30,7 +30,7 @@ class BlogCommentInput extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final native = theme.y300NativeContent;
+    final native = theme.yuri300NativeContent;
     final style = theme.textTheme.bodyLarge!.copyWith(
       color: native.body,
       height: 1.6,
@@ -103,7 +103,7 @@ class BlogCommentToolbar extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final native = Theme.of(context).y300NativeContent;
+    final native = Theme.of(context).yuri300NativeContent;
     final l10n = AppLocalizations.of(context);
     return Material(
       color: native.card,
@@ -159,7 +159,7 @@ class BlogCommentReplyContext extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final native = Theme.of(context).y300NativeContent;
+    final native = Theme.of(context).yuri300NativeContent;
     final display = watchBlogDisplayText(
       ref,
       BlogContentSource.comment(comment),

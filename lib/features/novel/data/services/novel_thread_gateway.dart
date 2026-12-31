@@ -2,10 +2,10 @@ import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/core/network/yamibo_forum_client_provider.dart';
-import 'package:y300/features/novel/data/x300_pipeline/x300_novel_episode_composer.dart';
-import 'package:y300/features/novel/domain/models/novel_chapter_sync_models.dart';
-import 'package:y300/features/novel/domain/models/novel_thread_models.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_provider.dart';
+import 'package:yuri300/features/novel/data/x300_pipeline/x300_novel_episode_composer.dart';
+import 'package:yuri300/features/novel/domain/models/novel_chapter_sync_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_thread_models.dart';
 
 final class PackageNovelThreadGateway implements NovelThreadGateway {
   PackageNovelThreadGateway({ThreadRepository? threadDetail})

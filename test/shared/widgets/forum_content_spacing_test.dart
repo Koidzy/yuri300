@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/shared/widgets/forum_content_spacing.dart';
+import 'package:yuri300/shared/widgets/forum_content_spacing.dart';
 
 void main() {
   group('ForumContentSpacing derived tokens', () {

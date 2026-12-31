@@ -1,7 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 /// Actions exposed to a tail surface without leaking reader implementation
 /// details into the business module that renders it.

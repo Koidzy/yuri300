@@ -1,6 +1,6 @@
 import 'dart:convert';
 
-import 'package:y300/core/config/app_config.dart';
+import 'package:yuri300/core/config/app_config.dart';
 
 /// Stable logical image cache keys shared by comics, novels and future modules.
 ///

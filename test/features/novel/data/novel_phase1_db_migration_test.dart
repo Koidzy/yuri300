@@ -3,7 +3,7 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart' as p;
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-import 'package:y300/core/persistence/app_database.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
 
 import '../test_support/novel_phase0_persistence_baseline.dart';
 
@@ -15,7 +15,7 @@ void main() {
     'DB 28 to current preserves novel data and adds cover visibility state',
     () async {
       final temp = await Directory.systemTemp.createTemp(
-        'y300-novel-phase1-migration-',
+        'yuri300-novel-phase1-migration-',
       );
       final dbPath = p.join(temp.path, 'phase1.db');
       addTearDown(() async {

@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/comic/domain/repositories/comic_repository.dart';
-import 'package:y300/features/comic/domain/services/comic_duplicate_merge_service.dart';
+import 'package:yuri300/features/comic/domain/repositories/comic_repository.dart';
+import 'package:yuri300/features/comic/domain/services/comic_duplicate_merge_service.dart';
 
 void main() {
   group('ComicDuplicateMergeService', () {

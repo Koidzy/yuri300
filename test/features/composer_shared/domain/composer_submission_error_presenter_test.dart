@@ -1,11 +1,11 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/core/network/api_result.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_failure_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_kind.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_submission_failure_classifier.dart';
-import 'package:y300/features/composer_shared/presentation/services/composer_text_resolver.dart';
-import 'package:y300/l10n/app_localizations_zh.dart';
+import 'package:yuri300/core/network/api_result.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_failure_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_kind.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_submission_failure_classifier.dart';
+import 'package:yuri300/features/composer_shared/presentation/services/composer_text_resolver.dart';
+import 'package:yuri300/l10n/app_localizations_zh.dart';
 
 void main() {
   group('ComposerSubmissionFailureClassifier', () {

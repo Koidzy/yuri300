@@ -5,10 +5,10 @@ import 'dart:ui' as ui;
 import 'package:flutter/widgets.dart';
 import 'package:flutter_cache_manager/flutter_cache_manager.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/cache/domain/models/image_cache_keys.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
-import 'package:y300/features/messages/presentation/widgets/message_avatar.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_keys.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/features/messages/presentation/widgets/message_avatar.dart';
 
 Future<void> settleMessageAvatarImages(WidgetTester tester) async {
   if (find.byType(MessageAvatar).evaluate().isEmpty) return;

@@ -2,11 +2,11 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
-import 'package:y300/features/cache/presentation/widgets/delayed_image_loading_overlay.dart';
-import 'package:y300/features/cache/presentation/widgets/library_cached_image.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/features/cache/presentation/widgets/delayed_image_loading_overlay.dart';
+import 'package:yuri300/features/cache/presentation/widgets/library_cached_image.dart';
 
 enum CachedImageRemoteDisplayPolicy { eager, afterCacheWrite }
 

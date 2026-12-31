@@ -34,4 +34,4 @@ been used by an independent host, at least one alternative source adapter has
 validated the replacement boundaries, and Cookie, cache, resource streaming,
 and WAF Host ports have remained stable through a full minor cycle.
 
-The package version is independent of the Y300 application version.
+The package version is independent of the Yuri300 application version.

@@ -1,5 +1,5 @@
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/comic/domain/services/comic_episode_images_fetch_result.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_images_fetch_result.dart';
 
 abstract class ComicReaderService {
   /// 拉取单话首楼图片，区分"成功（含真无图）"和各类失败原因。

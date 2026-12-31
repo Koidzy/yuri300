@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/library_shared/presentation/reader/reader_models.dart';
-import 'package:y300/features/reader_shared/domain/continuous_image/continuous_image.dart';
-import 'package:y300/features/reader_shared/domain/export/reader_image_export.dart';
-import 'package:y300/features/reader_shared/domain/image_session/reader_image_session.dart';
-import 'package:y300/features/reader_shared/presentation/continuous_image/continuous_image_reader_view.dart';
-import 'package:y300/features/reader_shared/presentation/engine/reader_tail_surface.dart';
-import 'package:y300/features/reader_shared/presentation/services/reader_image_session_store.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/library_shared/presentation/reader/reader_models.dart';
+import 'package:yuri300/features/reader_shared/domain/continuous_image/continuous_image.dart';
+import 'package:yuri300/features/reader_shared/domain/export/reader_image_export.dart';
+import 'package:yuri300/features/reader_shared/domain/image_session/reader_image_session.dart';
+import 'package:yuri300/features/reader_shared/presentation/continuous_image/continuous_image_reader_view.dart';
+import 'package:yuri300/features/reader_shared/presentation/engine/reader_tail_surface.dart';
+import 'package:yuri300/features/reader_shared/presentation/services/reader_image_session_store.dart';
 
 enum ReaderKind { generic, thread, comic }
 

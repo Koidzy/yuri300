@@ -139,7 +139,7 @@ void main() {
         'description': note,
         'referer':
             'https://example.test/home.php?mod=space&uid=101&do=blog&id=11&mobile=2',
-        'handlekey': 'y300_blog_favorite',
+        'handlekey': 'yuri300_blog_favorite',
       });
       expect(post.context.silent, isTrue);
       expect(post.followRedirects, isFalse);
@@ -340,7 +340,7 @@ void main() {
     ),
     (
       'wrong handler',
-      blogFavoriteCallback().replaceAll('y300_blog_favorite', 'another_action'),
+      blogFavoriteCallback().replaceAll('yuri300_blog_favorite', 'another_action'),
     ),
     ('returned form', blogFavoriteForm()),
   ]) {

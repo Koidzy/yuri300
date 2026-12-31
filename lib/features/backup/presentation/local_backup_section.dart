@@ -2,11 +2,11 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/app/storage/local_backup_providers.dart';
-import 'package:y300/features/backup/domain/models/local_backup_models.dart';
-import 'package:y300/features/backup/presentation/local_backup_text_resolver.dart';
-import 'package:y300/features/backup/presentation/local_backup_ui_state.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/app/storage/local_backup_providers.dart';
+import 'package:yuri300/features/backup/domain/models/local_backup_models.dart';
+import 'package:yuri300/features/backup/presentation/local_backup_text_resolver.dart';
+import 'package:yuri300/features/backup/presentation/local_backup_ui_state.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 class LocalBackupSection extends ConsumerStatefulWidget {
   const LocalBackupSection({super.key, required this.enabled, this.onRestored});

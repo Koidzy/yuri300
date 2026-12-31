@@ -1,16 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/forum/presentation/widgets/forum_display_theme.dart';
+import 'package:yuri300/features/forum/presentation/widgets/forum_display_theme.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/tags/presentation/yamibo_tag_thread_page_controller.dart';
-import 'package:y300/features/thread/presentation/thread_detail_page.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/services/localized_error_summary.dart';
-import 'package:y300/shared/widgets/delayed_loading_status.dart';
-import 'package:y300/shared/widgets/forum_native_surface.dart';
-import 'package:y300/shared/widgets/native_page_dropdown_button.dart';
-import 'package:y300/shared/widgets/network_content_reveal.dart';
-import 'package:y300/shared/widgets/scroll_to_top.dart';
+import 'package:yuri300/features/tags/presentation/yamibo_tag_thread_page_controller.dart';
+import 'package:yuri300/features/thread/presentation/thread_detail_page.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/services/localized_error_summary.dart';
+import 'package:yuri300/shared/widgets/delayed_loading_status.dart';
+import 'package:yuri300/shared/widgets/forum_native_surface.dart';
+import 'package:yuri300/shared/widgets/native_page_dropdown_button.dart';
+import 'package:yuri300/shared/widgets/network_content_reveal.dart';
+import 'package:yuri300/shared/widgets/scroll_to_top.dart';
 
 class YamiboTagThreadPage extends ConsumerWidget {
   const YamiboTagThreadPage({

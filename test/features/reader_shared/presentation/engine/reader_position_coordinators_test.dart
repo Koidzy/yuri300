@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/reader_shared/presentation/engine/reader_restore_coordinator.dart';
-import 'package:y300/features/reader_shared/presentation/engine/reader_seek_coordinator.dart';
+import 'package:yuri300/features/reader_shared/presentation/engine/reader_restore_coordinator.dart';
+import 'package:yuri300/features/reader_shared/presentation/engine/reader_seek_coordinator.dart';
 
 void main() {
   test(

@@ -1,4 +1,4 @@
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
 
 /// 图片保留等级的**单一分类来源**。
 ///

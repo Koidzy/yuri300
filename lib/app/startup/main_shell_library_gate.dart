@@ -1,8 +1,8 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/presentation/widgets/library_shelf_loading.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/presentation/widgets/library_shelf_loading.dart';
 
 /// Shared by tab pages and pushed shelves within the owning shell.
 final mainShellLibraryReadinessProvider = Provider<ValueListenable<bool>?>(

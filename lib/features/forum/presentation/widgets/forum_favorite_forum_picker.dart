@@ -3,8 +3,8 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/forum/presentation/forum_text_resolver.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/forum/presentation/forum_text_resolver.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 class ForumFavoriteForumPicker extends StatefulWidget {
   const ForumFavoriteForumPicker({

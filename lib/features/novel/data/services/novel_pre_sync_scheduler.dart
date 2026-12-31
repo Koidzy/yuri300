@@ -1,12 +1,12 @@
 import 'dart:async';
 import 'dart:developer' as developer;
 
-import 'package:y300/features/novel/data/repositories/novel_repository.dart';
-import 'package:y300/features/novel/domain/models/novel_chapter_sync_models.dart';
-import 'package:y300/features/novel/domain/models/novel_source_models.dart';
-import 'package:y300/features/novel/domain/repositories/novel_source_state_repository.dart';
-import 'package:y300/features/novel/domain/services/novel_chapter_sync_service.dart';
-import 'package:y300/features/novel/domain/services/novel_source_metadata_recovery_service.dart';
+import 'package:yuri300/features/novel/data/repositories/novel_repository.dart';
+import 'package:yuri300/features/novel/domain/models/novel_chapter_sync_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_source_models.dart';
+import 'package:yuri300/features/novel/domain/repositories/novel_source_state_repository.dart';
+import 'package:yuri300/features/novel/domain/services/novel_chapter_sync_service.dart';
+import 'package:yuri300/features/novel/domain/services/novel_source_metadata_recovery_service.dart';
 
 /// Background pre-sync scheduler for novel chapters.
 ///

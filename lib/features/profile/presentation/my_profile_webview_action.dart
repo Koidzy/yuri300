@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/core/config/app_config.dart';
-import 'package:y300/features/auth/application/verified_session_owner.dart';
-import 'package:y300/features/profile/presentation/user_profile_page.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/core/config/app_config.dart';
+import 'package:yuri300/features/auth/application/verified_session_owner.dart';
+import 'package:yuri300/features/profile/presentation/user_profile_page.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 /// The managed self-profile WebView can opt into this native route action.
 class MyProfileWebViewAction extends ConsumerStatefulWidget {

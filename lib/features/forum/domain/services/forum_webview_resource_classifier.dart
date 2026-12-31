@@ -1,6 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/core/config/app_config.dart';
-import 'package:y300/features/forum/domain/models/forum_webview_resource_diagnostic_models.dart';
+import 'package:yuri300/core/config/app_config.dart';
+import 'package:yuri300/features/forum/domain/models/forum_webview_resource_diagnostic_models.dart';
 
 final forumWebViewResourceClassifierProvider =
     Provider<ForumWebViewResourceClassifier>((ref) {

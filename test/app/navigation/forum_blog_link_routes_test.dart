@@ -1,8 +1,8 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/navigation/forum_link_routes.dart';
-import 'package:y300/features/forum/domain/services/yamibo_forum_link_resolver.dart';
-import 'package:y300/features/profile/presentation/profile_blog_page.dart';
+import 'package:yuri300/app/navigation/forum_link_routes.dart';
+import 'package:yuri300/features/forum/domain/services/yamibo_forum_link_resolver.dart';
+import 'package:yuri300/features/profile/presentation/profile_blog_page.dart';
 
 void main() {
   const resolver = YamiboForumLinkResolver();

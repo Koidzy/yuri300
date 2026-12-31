@@ -1,12 +1,12 @@
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/reader_shared/data/export/platform_reader_image_export_sink.dart';
-import 'package:y300/features/reader_shared/domain/export/reader_image_export.dart';
+import 'package:yuri300/features/reader_shared/data/export/platform_reader_image_export_sink.dart';
+import 'package:yuri300/features/reader_shared/domain/export/reader_image_export.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  const channel = MethodChannel('y300.test/reader_image_export');
+  const channel = MethodChannel('yuri300.test/reader_image_export');
 
   tearDown(() async {
     TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
@@ -21,11 +21,11 @@ void main() {
             'sourcePath': 'cache/original.jpg',
             'displayName': 'page-1.jpg',
             'mimeType': 'image/jpeg',
-            'albumName': 'Y300',
+            'albumName': 'Yuri300',
           });
           return <String, Object?>{
             'locator': 'content://media/external/images/1',
-            'displayLocation': 'Pictures/Y300/page-1.jpg',
+            'displayLocation': 'Pictures/Yuri300/page-1.jpg',
           };
         });
     final sink = MethodChannelReaderImageExportSink(
@@ -37,12 +37,12 @@ void main() {
       sourcePath: 'cache/original.jpg',
       displayName: 'page-1.jpg',
       mimeType: 'image/jpeg',
-      albumName: 'Y300',
+      albumName: 'Yuri300',
     );
 
     expect(destination.platform, ReaderImageExportPlatform.android);
     expect(destination.locator, 'content://media/external/images/1');
-    expect(destination.displayLocation, 'Pictures/Y300/page-1.jpg');
+    expect(destination.displayLocation, 'Pictures/Yuri300/page-1.jpg');
   });
 
   test('preserves the iOS PhotoKit asset identifier', () async {

@@ -1,24 +1,24 @@
 import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/library_shared/domain/repositories/library_state_repository.dart';
-import 'package:y300/features/library_shared/data/services/library_cover_store.dart';
-import 'package:y300/features/library_shared/domain/contracts/detail_module_adapter.dart';
-import 'package:y300/features/library_shared/domain/models/library_filter_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_cover_asset.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_sort_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_state_models.dart';
-import 'package:y300/features/novel/data/models/novel_models.dart';
-import 'package:y300/features/novel/data/repositories/novel_repository.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_marks.dart';
-import 'package:y300/features/novel/domain/models/novel_chapter_sync_models.dart';
-import 'package:y300/features/novel/domain/models/novel_source_models.dart';
-import 'package:y300/features/novel/domain/repositories/novel_source_state_repository.dart';
-import 'package:y300/features/novel/domain/repositories/novel_reading_state_repository.dart';
-import 'package:y300/features/novel/application/novel_reading_mutation_barrier.dart';
-import 'package:y300/features/novel/domain/services/novel_chapter_update_service.dart';
-import 'package:y300/features/novel/presentation/adapters/novel_detail_adapter.dart';
+import 'package:yuri300/features/library_shared/domain/repositories/library_state_repository.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_store.dart';
+import 'package:yuri300/features/library_shared/domain/contracts/detail_module_adapter.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_filter_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_cover_asset.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_sort_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_state_models.dart';
+import 'package:yuri300/features/novel/data/models/novel_models.dart';
+import 'package:yuri300/features/novel/data/repositories/novel_repository.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_marks.dart';
+import 'package:yuri300/features/novel/domain/models/novel_chapter_sync_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_source_models.dart';
+import 'package:yuri300/features/novel/domain/repositories/novel_source_state_repository.dart';
+import 'package:yuri300/features/novel/domain/repositories/novel_reading_state_repository.dart';
+import 'package:yuri300/features/novel/application/novel_reading_mutation_barrier.dart';
+import 'package:yuri300/features/novel/domain/services/novel_chapter_update_service.dart';
+import 'package:yuri300/features/novel/presentation/adapters/novel_detail_adapter.dart';
 
 void main() {
   test(

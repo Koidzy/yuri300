@@ -4,13 +4,13 @@ import 'dart:io' as io;
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/library_shared/data/services/library_cover_decode_scheduler.dart';
-import 'package:y300/features/library_shared/data/services/library_cover_store.dart';
-import 'package:y300/features/library_shared/domain/models/library_cover_asset.dart';
-import 'package:y300/features/library_shared/domain/services/library_cover_decode_policy.dart';
-import 'package:y300/features/library_shared/presentation/images/library_cover_image.dart';
-import 'package:y300/features/library_shared/presentation/images/library_cover_image_provider.dart';
-import 'package:y300/shared/widgets/forum_media_loading_style.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_decode_scheduler.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_store.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_cover_asset.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_cover_decode_policy.dart';
+import 'package:yuri300/features/library_shared/presentation/images/library_cover_image.dart';
+import 'package:yuri300/features/library_shared/presentation/images/library_cover_image_provider.dart';
+import 'package:yuri300/shared/widgets/forum_media_loading_style.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

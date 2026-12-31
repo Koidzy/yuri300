@@ -4,16 +4,16 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/features/novel/application/novel_reading_mutation_barrier.dart';
-import 'package:y300/features/novel/data/repositories/local_novel_repository.dart';
-import 'package:y300/features/novel/domain/models/novel_reading_progress.dart';
-import 'package:y300/features/novel/domain/models/novel_source_reading_context.dart';
-import 'package:y300/features/novel/presentation/adapters/novel_source_reading_adapter.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_progress_committer.dart';
-import 'package:y300/features/thread/presentation/html_rendering/thread_post_html_first_body.dart';
-import 'package:y300/features/thread/presentation/services/thread_body_reading_coordinator.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/novel/application/novel_reading_mutation_barrier.dart';
+import 'package:yuri300/features/novel/data/repositories/local_novel_repository.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reading_progress.dart';
+import 'package:yuri300/features/novel/domain/models/novel_source_reading_context.dart';
+import 'package:yuri300/features/novel/presentation/adapters/novel_source_reading_adapter.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_progress_committer.dart';
+import 'package:yuri300/features/thread/presentation/html_rendering/thread_post_html_first_body.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_body_reading_coordinator.dart';
 
 import '../../../test_support/localized_test_app.dart';
 

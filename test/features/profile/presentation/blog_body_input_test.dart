@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_quill/flutter_quill.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/profile/presentation/blog/blog_body_input.dart';
-import 'package:y300/features/profile/presentation/blog/blog_quill_html_codec.dart';
-import 'package:y300/features/profile/presentation/blog/blog_rich_text_controller.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_body_input.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_quill_html_codec.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_rich_text_controller.dart';
 import '../../../test_support/localized_test_app.dart';
 
 void main() {

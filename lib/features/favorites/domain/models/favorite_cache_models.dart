@@ -1,5 +1,5 @@
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/thread/domain/thread_content_classifier.dart';
+import 'package:yuri300/features/thread/domain/thread_content_classifier.dart';
 
 const String favoriteSyncKey = 'myfavthread';
 const String favoriteComicAutoRefreshBackfillSyncKey =

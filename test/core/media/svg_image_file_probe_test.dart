@@ -2,7 +2,7 @@ import 'dart:convert';
 import 'dart:io' as io;
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/core/media/svg_image_file_probe.dart';
+import 'package:yuri300/core/media/svg_image_file_probe.dart';
 
 void main() {
   late io.Directory directory;

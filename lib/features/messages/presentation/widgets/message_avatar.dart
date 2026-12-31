@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/core/network/yamibo_forum_transport_providers.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/shared/widgets/forum_cached_avatar.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/core/network/yamibo_forum_transport_providers.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/shared/widgets/forum_cached_avatar.dart';
 
 enum MessageAvatarKind { user, group, system }
 
@@ -38,7 +38,7 @@ class MessageAvatar extends ConsumerWidget {
         fallbackPolicy: ForumAvatarFallbackPolicy.localDefaultAvatar,
       );
     }
-    final palette = Theme.of(context).y300NativeContent;
+    final palette = Theme.of(context).yuri300NativeContent;
     return SizedBox.square(
       dimension: size,
       child: ClipOval(

@@ -1,10 +1,10 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/history/domain/models/history_models.dart';
-import 'package:y300/features/history/domain/services/history_clock.dart';
-import 'package:y300/features/history/domain/services/history_diagnostic_recorder.dart';
-import 'package:y300/features/history/domain/services/history_use_cases.dart';
-import 'package:y300/features/history/domain/services/history_visit_draft_normalizer.dart';
-import 'package:y300/features/history/domain/services/record_history_visit_use_case.dart';
+import 'package:yuri300/features/history/domain/models/history_models.dart';
+import 'package:yuri300/features/history/domain/services/history_clock.dart';
+import 'package:yuri300/features/history/domain/services/history_diagnostic_recorder.dart';
+import 'package:yuri300/features/history/domain/services/history_use_cases.dart';
+import 'package:yuri300/features/history/domain/services/history_visit_draft_normalizer.dart';
+import 'package:yuri300/features/history/domain/services/record_history_visit_use_case.dart';
 
 import '../test_support/history_test_support.dart';
 

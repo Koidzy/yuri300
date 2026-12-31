@@ -1,9 +1,9 @@
-import 'package:y300/features/forum/domain/models/forum_webview_models.dart';
-import 'package:y300/features/forum/presentation/forum_display_state.dart';
-import 'package:y300/features/forum/presentation/forum_home_state.dart';
-import 'package:y300/features/forum/presentation/webview/forum_webview_state.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/services/localized_error_summary.dart';
+import 'package:yuri300/features/forum/domain/models/forum_webview_models.dart';
+import 'package:yuri300/features/forum/presentation/forum_display_state.dart';
+import 'package:yuri300/features/forum/presentation/forum_home_state.dart';
+import 'package:yuri300/features/forum/presentation/webview/forum_webview_state.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/services/localized_error_summary.dart';
 
 /// Presentation-only mapping for forum UI text.
 ///

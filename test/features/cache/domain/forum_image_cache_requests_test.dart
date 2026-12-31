@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/cache/domain/models/forum_image_cache_requests.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_cache_requests.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
 
 void main() {
   test('unused composer thumbnails use an isolated clearable cache role', () {

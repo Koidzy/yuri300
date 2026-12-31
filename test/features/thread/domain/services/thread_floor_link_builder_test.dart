@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/thread/domain/services/thread_floor_link_builder.dart';
+import 'package:yuri300/features/thread/domain/services/thread_floor_link_builder.dart';
 
 void main() {
   group('ThreadFloorLinkBuilder', () {

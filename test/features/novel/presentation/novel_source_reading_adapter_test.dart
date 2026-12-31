@@ -2,18 +2,18 @@ import 'dart:async';
 
 import 'package:fake_async/fake_async.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_state_models.dart';
-import 'package:y300/features/novel/application/novel_reading_mutation_barrier.dart';
-import 'package:y300/features/novel/data/repositories/novel_repository.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_preferences.dart';
-import 'package:y300/features/novel/domain/models/novel_reading_progress.dart';
-import 'package:y300/features/novel/domain/models/novel_reading_session.dart';
-import 'package:y300/features/novel/domain/models/novel_source_reading_context.dart';
-import 'package:y300/features/novel/domain/repositories/novel_reading_state_repository.dart';
-import 'package:y300/features/novel/presentation/adapters/novel_source_reading_adapter.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_progress_committer.dart';
-import 'package:y300/features/thread/domain/contracts/thread_body_reading_observer.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_state_models.dart';
+import 'package:yuri300/features/novel/application/novel_reading_mutation_barrier.dart';
+import 'package:yuri300/features/novel/data/repositories/novel_repository.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_preferences.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reading_progress.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reading_session.dart';
+import 'package:yuri300/features/novel/domain/models/novel_source_reading_context.dart';
+import 'package:yuri300/features/novel/domain/repositories/novel_reading_state_repository.dart';
+import 'package:yuri300/features/novel/presentation/adapters/novel_source_reading_adapter.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_progress_committer.dart';
+import 'package:yuri300/features/thread/domain/contracts/thread_body_reading_observer.dart';
 
 const _a = NovelSourceReadingChapter(
   episodeId: 'a',

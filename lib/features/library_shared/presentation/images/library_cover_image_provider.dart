@@ -6,13 +6,13 @@ import 'dart:ui' as ui;
 import 'package:crypto/crypto.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/painting.dart';
-import 'package:y300/features/library_shared/data/services/library_cover_store.dart';
-import 'package:y300/features/library_shared/data/services/library_cover_decode_scheduler.dart';
-import 'package:y300/features/library_shared/domain/models/library_cover_asset.dart';
-import 'package:y300/features/library_shared/domain/services/library_cover_decode_policy.dart';
-import 'package:y300/features/library_shared/data/services/library_cover_thumbnail_store.dart';
-import 'package:y300/features/library_shared/presentation/images/library_cover_thumbnail_writer.dart';
-import 'package:y300/features/library_shared/presentation/images/library_cover_load_trace.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_store.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_decode_scheduler.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_cover_asset.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_cover_decode_policy.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_thumbnail_store.dart';
+import 'package:yuri300/features/library_shared/presentation/images/library_cover_thumbnail_writer.dart';
+import 'package:yuri300/features/library_shared/presentation/images/library_cover_load_trace.dart';
 
 enum LibraryCoverUsage { shelf, detail, original }
 

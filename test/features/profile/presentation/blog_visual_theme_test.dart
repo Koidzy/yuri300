@@ -1,6 +1,6 @@
-import 'package:y300/app/content_rendering/native_forum_html_render_theme_factory.dart';
-import 'package:y300/features/profile/data/providers/blog_draft_providers.dart';
-import 'package:y300/features/profile/domain/models/blog_draft_snapshot.dart';
+import 'package:yuri300/app/content_rendering/native_forum_html_render_theme_factory.dart';
+import 'package:yuri300/features/profile/data/providers/blog_draft_providers.dart';
+import 'package:yuri300/features/profile/domain/models/blog_draft_snapshot.dart';
 
 import '../test_support/blog_draft_fixture.dart';
 
@@ -14,31 +14,31 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/localization/app_server_content_conversion_provider.dart';
-import 'package:y300/app/theme/app_theme.dart';
-import 'package:y300/app/theme/app_theme_family.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/core/media/image_display_provider.dart';
-import 'package:y300/core/network/yamibo_forum_transport_providers.dart';
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
-import 'package:y300/features/cache/presentation/widgets/cached_library_image.dart';
-import 'package:y300/features/composer_shared/data/providers/composer_providers.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_sticker_image_cache_loader.dart';
-import 'package:y300/features/profile/data/providers/profile_read_providers.dart';
-import 'package:y300/features/profile/presentation/blog/blog_comment_page.dart';
-import 'package:y300/features/profile/presentation/blog/blog_editor_page.dart';
-import 'package:y300/features/profile/presentation/blog/blog_surface.dart';
-import 'package:y300/features/profile/presentation/profile_blog_page.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_detail_theme.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/widgets/forum_default_avatar.dart';
-import 'package:y300/shared/widgets/forum_metric_pill.dart';
-import 'package:y300/shared/widgets/forum_native_surface.dart';
-import 'package:y300/shared/widgets/native_primary_tab_bar.dart';
+import 'package:yuri300/app/localization/app_server_content_conversion_provider.dart';
+import 'package:yuri300/app/theme/app_theme.dart';
+import 'package:yuri300/app/theme/app_theme_family.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/core/media/image_display_provider.dart';
+import 'package:yuri300/core/network/yamibo_forum_transport_providers.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/features/cache/presentation/widgets/cached_library_image.dart';
+import 'package:yuri300/features/composer_shared/data/providers/composer_providers.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_sticker_image_cache_loader.dart';
+import 'package:yuri300/features/profile/data/providers/profile_read_providers.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_comment_page.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_editor_page.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_surface.dart';
+import 'package:yuri300/features/profile/presentation/profile_blog_page.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_detail_theme.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/widgets/forum_default_avatar.dart';
+import 'package:yuri300/shared/widgets/forum_metric_pill.dart';
+import 'package:yuri300/shared/widgets/forum_native_surface.dart';
+import 'package:yuri300/shared/widgets/native_primary_tab_bar.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 import '../../../test_support/localized_test_app.dart';
@@ -161,7 +161,7 @@ void main() {
           );
           _checkSurfaces(tester, host.theme);
           final title = tester.widget<Text>(find.text(blogVisualTitle));
-          expect(title.style!.color, host.theme.y300NativeContent.itemTitle);
+          expect(title.style!.color, host.theme.yuri300NativeContent.itemTitle);
           final tabs = find.byKey(const Key('profile-blog-view-tabs'));
           expect(tester.getSize(tabs).height, greaterThanOrEqualTo(48));
           final bar = tester.widget<TabBar>(
@@ -170,9 +170,9 @@ void main() {
           final tabSurface = tester.widget<Material>(
             find.descendant(of: tabs, matching: find.byType(Material)).first,
           );
-          expect(tabSurface.color, host.theme.y300NativeContent.background);
-          expect(bar.labelColor, host.theme.y300NativeContent.accent);
-          expect(bar.unselectedLabelColor, host.theme.y300NativeContent.muted);
+          expect(tabSurface.color, host.theme.yuri300NativeContent.background);
+          expect(bar.labelColor, host.theme.yuri300NativeContent.accent);
+          expect(bar.unselectedLabelColor, host.theme.yuri300NativeContent.muted);
           expect(bar.indicator, isA<NativePrimaryTabIndicator>());
           expect(find.text(l10n.profileBlogTitle), findsOneWidget);
           await _save(tester, '$name-list');
@@ -369,7 +369,7 @@ void main() {
           expect(tester.widget<FilledButton>(submit).onPressed, isNotNull);
           expect(
             commentEditor.config.customStyles!.paragraph!.style.color,
-            host.theme.y300NativeContent.body,
+            host.theme.yuri300NativeContent.body,
           );
           await _save(tester, '$name-comment-input');
 
@@ -749,7 +749,7 @@ void _checkSurfaces(WidgetTester tester, ThemeData theme) {
             as BoxDecoration;
     expect(
       decoration.boxShadow,
-      ForumNativeSurfaceShadows.card(theme.y300NativeContent.stateLayer),
+      ForumNativeSurfaceShadows.card(theme.yuri300NativeContent.stateLayer),
     );
     expect(decoration.border, isNull);
     final material = tester.widget<Material>(
@@ -761,7 +761,7 @@ void _checkSurfaces(WidgetTester tester, ThemeData theme) {
           .first,
     );
     expect(material.elevation, 0);
-    expect(material.color, theme.y300NativeContent.card);
+    expect(material.color, theme.yuri300NativeContent.card);
     expect(material.clipBehavior, Clip.antiAlias);
   }
 }

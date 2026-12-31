@@ -109,7 +109,7 @@ import 'package:petitparser/petitparser.dart'
   if (dart.library.io == 'true') 'dart:io'
   if (dart.library.ui) 'package:flutter/widgets.dart';
 export 'dart:collection'
-  if (dart.library.html) 'package:y300/core/config/app_config.dart';
+  if (dart.library.html) 'package:yuri300/core/config/app_config.dart';
 import 'package:dio/dio.dart';
 import 'package:petitparser/src/parser/parser.dart';
 import 'package:characters/src/characters_impl.dart';
@@ -131,9 +131,9 @@ import 'package:characters/src/characters_impl.dart';
         'lib/features/comic/domain/services/new_policy.dart',
         '''
 import 'title/comic_title_rules.dart';
-export 'package:y300/features/comic/domain/services/title/comic_title_rules.dart';
-import 'package:y300/features/novel/domain/services/novel_title_sanitizer.dart';
-export 'package:y300/features/novel/domain/services/novel_chapter_title_policy.dart';
+export 'package:yuri300/features/comic/domain/services/title/comic_title_rules.dart';
+import 'package:yuri300/features/novel/domain/services/novel_title_sanitizer.dart';
+export 'package:yuri300/features/novel/domain/services/novel_chapter_title_policy.dart';
 import '../../../../../packages/content_title_core/lib/content_title_core.dart';
 import '../../../../../packages/content_title_core/lib/src/comic_title_rules.dart';
 ''',
@@ -169,7 +169,7 @@ import '../lib/src/comic/comic_title_rules.dart';
 export '$_publicEntry'
   if (dart.library.io) 'package:content_title_core/src/comic/comic_title_analysis.dart';
 import '../../../test/features/comic/domain/services/comic_title_parser_cases.dart';
-export 'package:y300/features/comic/domain/models/comic_models.dart';
+export 'package:yuri300/features/comic/domain/models/comic_models.dart';
 import 'package:flutter_test/flutter_test.dart';
 ''', _Scope.packageConsumer),
       {
@@ -250,7 +250,7 @@ import 'package:comic_title_core';
 // import 'package:flutter/widgets.dart';
 /* outer /* inner */ import 'dart:io'; */
 const sample = """
-export 'package:y300/features/comic/domain/services/title/comic_title_analyzer.dart';
+export 'package:yuri300/features/comic/domain/services/title/comic_title_analyzer.dart';
 """;
 const rawSample = r"import 'package:comic_title_core/src/private.dart';";
 ''';
@@ -258,7 +258,7 @@ const rawSample = r"import 'package:comic_title_core/src/private.dart';";
         _forbiddenTargets('lib/new_adapter.dart', '''
 $example
 import '$_publicEntry' show ComicTitleAnalyzer;
-import 'package:y300/features/comic/domain/models/comic_models.dart';
+import 'package:yuri300/features/comic/domain/models/comic_models.dart';
 ''', _Scope.appProduction),
         isEmpty,
       );

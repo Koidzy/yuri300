@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:html/parser.dart' as html_parser;
-import 'package:y300/features/novel/presentation/services/novel_reader_complex_html_flowability_inspector.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_protected_inline_node_adapter.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_complex_html_flowability_inspector.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_protected_inline_node_adapter.dart';
 
 void main() {
   const adapter = DefaultNovelReaderProtectedInlineNodeAdapter();
@@ -45,7 +45,7 @@ void main() {
         .querySelector('img')!;
     final registered = html_parser
         .parseFragment(
-          '<img data-y300-protected-inline="1" src="badge.png" '
+          '<img data-yuri300-protected-inline="1" src="badge.png" '
           'width="18" height="18">',
         )
         .querySelector('img')!;

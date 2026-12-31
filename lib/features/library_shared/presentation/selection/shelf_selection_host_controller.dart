@@ -1,8 +1,8 @@
 import 'dart:collection';
 
 import 'package:flutter/foundation.dart';
-import 'package:y300/features/library_shared/domain/contracts/shelf_selection_action_adapter.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/contracts/shelf_selection_action_adapter.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
 
 typedef SelectionHostAsyncVoidCallback = Future<void> Function();
 typedef SelectionHostLoadCategoriesCallback =

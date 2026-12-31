@@ -1,4 +1,4 @@
-import 'package:y300/features/library_shared/domain/contracts/shelf_module_adapter.dart';
+import 'package:yuri300/features/library_shared/domain/contracts/shelf_module_adapter.dart';
 
 class LibraryTaskNotificationText {
   const LibraryTaskNotificationText({required this.title, required this.body});

@@ -1,6 +1,6 @@
 import 'dart:convert';
 
-import 'package:y300/features/reader_shared/domain/reader_preferences/reader_preferences.dart';
+import 'package:yuri300/features/reader_shared/domain/reader_preferences/reader_preferences.dart';
 
 final class ReaderPreferencesSnapshotCodec {
   const ReaderPreferencesSnapshotCodec();

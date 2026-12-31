@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/comic/domain/services/comic_subject_parser.dart';
+import 'package:yuri300/features/comic/domain/services/comic_subject_parser.dart';
 
 import 'comic_title_parser_cases.dart';
 

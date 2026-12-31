@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/forum/domain/models/forum_webview_launch_models.dart';
-import 'package:y300/features/forum/presentation/webview/forum_webview_route_factory.dart';
-import 'package:y300/features/profile/data/providers/profile_read_providers.dart';
-import 'package:y300/features/profile/presentation/blog/blog_read_providers.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/forum/domain/models/forum_webview_launch_models.dart';
+import 'package:yuri300/features/forum/presentation/webview/forum_webview_route_factory.dart';
+import 'package:yuri300/features/profile/data/providers/profile_read_providers.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_read_providers.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 /// The package owns every protocol parameter. Browser return deliberately has

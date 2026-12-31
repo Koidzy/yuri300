@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/comic/domain/services/comic_recursive_thread_eligibility_policy.dart';
+import 'package:yuri300/features/comic/domain/services/comic_recursive_thread_eligibility_policy.dart';
 
 void main() {
   group('DefaultComicRecursiveThreadEligibilityPolicy', () {

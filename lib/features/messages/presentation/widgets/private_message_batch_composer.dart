@@ -3,21 +3,21 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_sticker_input.dart';
-import 'package:y300/features/messages/data/private_message_compose_repository_provider.dart';
-import 'package:y300/features/messages/domain/private_message_recipient_selection.dart';
-import 'package:y300/features/messages/presentation/message_command_text.dart';
-import 'package:y300/features/messages/presentation/message_feed_providers.dart';
-import 'package:y300/features/messages/presentation/message_friend_directory_controller.dart';
-import 'package:y300/features/messages/presentation/private_message_batch_send_controller.dart';
-import 'package:y300/features/messages/presentation/widgets/message_friend_picker_sheet.dart';
-import 'package:y300/features/messages/presentation/widgets/message_composer_row.dart';
-import 'package:y300/features/messages/presentation/widgets/private_message_batch_result_view.dart';
-import 'package:y300/features/messages/presentation/widgets/private_message_compose_canvas.dart';
-import 'package:y300/features/messages/presentation/widgets/private_message_recipient_bar.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/widgets/forum_native_surface.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_sticker_input.dart';
+import 'package:yuri300/features/messages/data/private_message_compose_repository_provider.dart';
+import 'package:yuri300/features/messages/domain/private_message_recipient_selection.dart';
+import 'package:yuri300/features/messages/presentation/message_command_text.dart';
+import 'package:yuri300/features/messages/presentation/message_feed_providers.dart';
+import 'package:yuri300/features/messages/presentation/message_friend_directory_controller.dart';
+import 'package:yuri300/features/messages/presentation/private_message_batch_send_controller.dart';
+import 'package:yuri300/features/messages/presentation/widgets/message_friend_picker_sheet.dart';
+import 'package:yuri300/features/messages/presentation/widgets/message_composer_row.dart';
+import 'package:yuri300/features/messages/presentation/widgets/private_message_batch_result_view.dart';
+import 'package:yuri300/features/messages/presentation/widgets/private_message_compose_canvas.dart';
+import 'package:yuri300/features/messages/presentation/widgets/private_message_recipient_bar.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/widgets/forum_native_surface.dart';
 
 /// A route/account-owned draft; only the immutable send snapshot crosses into
 /// the command controller. No message or recipient selection is persisted.
@@ -90,7 +90,7 @@ class _PrivateMessageBatchComposerState
         isScrollControlled: true,
         useSafeArea: true,
         showDragHandle: false,
-        backgroundColor: Theme.of(context).y300NativeContent.background,
+        backgroundColor: Theme.of(context).yuri300NativeContent.background,
         builder: (_) => MessageFriendPickerSheet(
           accountId: widget.accountId,
           controller: controller,
@@ -256,7 +256,7 @@ class _PrivateMessageBatchComposerState
   Widget _form(BuildContext context, double height) {
     final l10n = AppLocalizations.of(context);
     final theme = Theme.of(context);
-    final palette = theme.y300NativeContent;
+    final palette = theme.yuri300NativeContent;
     final error = privateMessageCommandText(l10n, _sender.value.result);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,

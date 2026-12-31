@@ -2,8 +2,8 @@ import 'package:continuous_image_geometry/continuous_image_geometry.dart';
 import 'package:flutter/material.dart';
 import '../../../../test_support/localized_test_app.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/reader_shared/domain/continuous_image/continuous_image.dart';
-import 'package:y300/features/reader_shared/presentation/continuous_image/continuous_image_extent_observer.dart';
+import 'package:yuri300/features/reader_shared/domain/continuous_image/continuous_image.dart';
+import 'package:yuri300/features/reader_shared/presentation/continuous_image/continuous_image_extent_observer.dart';
 
 void main() {
   testWidgets('ContinuousImageExtentObserver reports laid out extent', (

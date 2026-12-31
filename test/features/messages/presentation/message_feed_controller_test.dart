@@ -2,7 +2,7 @@ import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/messages/presentation/message_feed_controller.dart';
+import 'package:yuri300/features/messages/presentation/message_feed_controller.dart';
 
 void main() {
   late List<_Read> reads;

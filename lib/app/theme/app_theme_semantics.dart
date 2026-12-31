@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:y300/app/theme/app_theme_family.dart';
-import 'package:y300/app/theme/app_theme_palette.dart';
+import 'package:yuri300/app/theme/app_theme_family.dart';
+import 'package:yuri300/app/theme/app_theme_palette.dart';
 
 /// Semantic colors shared by native forum, thread, and profile surfaces.
 @immutable
-final class Y300NativeContentColors {
-  const Y300NativeContentColors({
+final class Yuri300NativeContentColors {
+  const Yuri300NativeContentColors({
     required this.background,
     required this.card,
     required this.elevatedCard,
@@ -59,12 +59,12 @@ final class Y300NativeContentColors {
   final Color notificationBadgeBackground;
   final Color translucentSurface;
 
-  factory Y300NativeContentColors.fromTheme(ThemeData theme) {
+  factory Yuri300NativeContentColors.fromTheme(ThemeData theme) {
     final scheme = theme.colorScheme;
     final isDark = scheme.brightness == Brightness.dark;
     final accent = theme.appBarTheme.backgroundColor ?? scheme.primary;
     final onAccent = theme.appBarTheme.foregroundColor ?? scheme.onPrimary;
-    return Y300NativeContentColors(
+    return Yuri300NativeContentColors(
       background: theme.scaffoldBackgroundColor,
       card: scheme.surfaceContainer,
       elevatedCard: scheme.surfaceContainerHighest.withValues(
@@ -103,8 +103,8 @@ final class Y300NativeContentColors {
     );
   }
 
-  Y300NativeContentColors lerp(Y300NativeContentColors other, double t) {
-    return Y300NativeContentColors(
+  Yuri300NativeContentColors lerp(Yuri300NativeContentColors other, double t) {
+    return Yuri300NativeContentColors(
       background: Color.lerp(background, other.background, t)!,
       card: Color.lerp(card, other.card, t)!,
       elevatedCard: Color.lerp(elevatedCard, other.elevatedCard, t)!,
@@ -168,8 +168,8 @@ final class Y300NativeContentColors {
 
 /// Cross-feature semantic colors that do not map cleanly to Material roles.
 @immutable
-final class Y300ThemeExtension extends ThemeExtension<Y300ThemeExtension> {
-  const Y300ThemeExtension({
+final class Yuri300ThemeExtension extends ThemeExtension<Yuri300ThemeExtension> {
+  const Yuri300ThemeExtension({
     required this.shelfCategoryBarBackground,
     required this.shelfCategorySelectedBackground,
     required this.shelfCategorySelectedForeground,
@@ -183,8 +183,8 @@ final class Y300ThemeExtension extends ThemeExtension<Y300ThemeExtension> {
     required this.nativeContent,
   });
 
-  factory Y300ThemeExtension.light(AppThemePalette palette) {
-    return Y300ThemeExtension(
+  factory Yuri300ThemeExtension.light(AppThemePalette palette) {
+    return Yuri300ThemeExtension(
       shelfCategoryBarBackground: palette.surfaceContainer,
       shelfCategorySelectedBackground: palette.primary,
       shelfCategorySelectedForeground: palette.onPrimary,
@@ -199,8 +199,8 @@ final class Y300ThemeExtension extends ThemeExtension<Y300ThemeExtension> {
     );
   }
 
-  factory Y300ThemeExtension.dark(AppThemePalette palette) {
-    return Y300ThemeExtension(
+  factory Yuri300ThemeExtension.dark(AppThemePalette palette) {
+    return Yuri300ThemeExtension(
       shelfCategoryBarBackground: palette.surfaceContainer,
       shelfCategorySelectedBackground: palette.primary,
       shelfCategorySelectedForeground: palette.onPrimary,
@@ -225,10 +225,10 @@ final class Y300ThemeExtension extends ThemeExtension<Y300ThemeExtension> {
   final Color readerOverlayScrim;
   final Color contentHighlightBackground;
   final Color coverPlaceholderBackground;
-  final Y300NativeContentColors nativeContent;
+  final Yuri300NativeContentColors nativeContent;
 
   @override
-  Y300ThemeExtension copyWith({
+  Yuri300ThemeExtension copyWith({
     Color? shelfCategoryBarBackground,
     Color? shelfCategorySelectedBackground,
     Color? shelfCategorySelectedForeground,
@@ -239,9 +239,9 @@ final class Y300ThemeExtension extends ThemeExtension<Y300ThemeExtension> {
     Color? readerOverlayScrim,
     Color? contentHighlightBackground,
     Color? coverPlaceholderBackground,
-    Y300NativeContentColors? nativeContent,
+    Yuri300NativeContentColors? nativeContent,
   }) {
-    return Y300ThemeExtension(
+    return Yuri300ThemeExtension(
       shelfCategoryBarBackground:
           shelfCategoryBarBackground ?? this.shelfCategoryBarBackground,
       shelfCategorySelectedBackground:
@@ -267,11 +267,11 @@ final class Y300ThemeExtension extends ThemeExtension<Y300ThemeExtension> {
   }
 
   @override
-  Y300ThemeExtension lerp(ThemeExtension<Y300ThemeExtension>? other, double t) {
-    if (other is! Y300ThemeExtension) {
+  Yuri300ThemeExtension lerp(ThemeExtension<Yuri300ThemeExtension>? other, double t) {
+    if (other is! Yuri300ThemeExtension) {
       return this;
     }
-    return Y300ThemeExtension(
+    return Yuri300ThemeExtension(
       shelfCategoryBarBackground: Color.lerp(
         shelfCategoryBarBackground,
         other.shelfCategoryBarBackground,
@@ -326,10 +326,10 @@ final class Y300ThemeExtension extends ThemeExtension<Y300ThemeExtension> {
     );
   }
 
-  static Y300NativeContentColors _nativeContent(AppThemePalette palette) {
+  static Yuri300NativeContentColors _nativeContent(AppThemePalette palette) {
     if (palette.family == AppThemeFamily.warmPaper &&
         palette.brightness == Brightness.light) {
-      return Y300NativeContentColors(
+      return Yuri300NativeContentColors(
         background: palette.scaffoldBackground,
         card: palette.surfaceContainer,
         elevatedCard: palette.surfaceContainer,
@@ -359,7 +359,7 @@ final class Y300ThemeExtension extends ThemeExtension<Y300ThemeExtension> {
     }
 
     final isDark = palette.brightness == Brightness.dark;
-    return Y300NativeContentColors(
+    return Yuri300NativeContentColors(
       background: palette.scaffoldBackground,
       card: palette.surfaceContainer,
       elevatedCard: palette.surfaceContainerHighest.withValues(
@@ -403,15 +403,15 @@ final class Y300ThemeExtension extends ThemeExtension<Y300ThemeExtension> {
   }
 }
 
-extension Y300ThemeContext on BuildContext {
-  Y300ThemeExtension get y300Theme {
-    return Theme.of(this).extension<Y300ThemeExtension>()!;
+extension Yuri300ThemeContext on BuildContext {
+  Yuri300ThemeExtension get yuri300Theme {
+    return Theme.of(this).extension<Yuri300ThemeExtension>()!;
   }
 }
 
-extension Y300ThemeData on ThemeData {
-  Y300NativeContentColors get y300NativeContent {
-    return extension<Y300ThemeExtension>()?.nativeContent ??
-        Y300NativeContentColors.fromTheme(this);
+extension Yuri300ThemeData on ThemeData {
+  Yuri300NativeContentColors get yuri300NativeContent {
+    return extension<Yuri300ThemeExtension>()?.nativeContent ??
+        Yuri300NativeContentColors.fromTheme(this);
   }
 }

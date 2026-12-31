@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/auth/presentation/login_page.dart';
-import 'package:y300/features/profile/presentation/blog/blog_surface.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/services/localized_error_summary.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/auth/presentation/login_page.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_surface.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/services/localized_error_summary.dart';
 
 class FriendLoginPrompt extends StatelessWidget {
   const FriendLoginPrompt({super.key});
@@ -12,7 +12,7 @@ class FriendLoginPrompt extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final palette = Theme.of(context).y300NativeContent;
+    final palette = Theme.of(context).yuri300NativeContent;
     return Center(
       child: SingleChildScrollView(
         padding: const EdgeInsets.all(24),
@@ -58,7 +58,7 @@ class FriendReadFailure extends StatelessWidget {
       return const FriendLoginPrompt();
     }
     final l10n = AppLocalizations.of(context);
-    final palette = Theme.of(context).y300NativeContent;
+    final palette = Theme.of(context).yuri300NativeContent;
     return Padding(
       padding: const EdgeInsets.all(24),
       child: Column(
@@ -93,7 +93,7 @@ class FriendEmptyState extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final palette = Theme.of(context).y300NativeContent;
+    final palette = Theme.of(context).yuri300NativeContent;
     final text = switch (scope) {
       ForumFriendFeedScope.friends => l10n.profileFriendsEmpty,
       ForumFriendFeedScope.online => l10n.profileFriendsOnlineEmpty,
@@ -145,7 +145,7 @@ class FriendRemovalVerification extends StatelessWidget {
               Text(
                 l10n.profileFriendRemovalUnknown,
                 style: theme.textTheme.bodySmall?.copyWith(
-                  color: theme.y300NativeContent.supportingText,
+                  color: theme.yuri300NativeContent.supportingText,
                 ),
               ),
               Align(

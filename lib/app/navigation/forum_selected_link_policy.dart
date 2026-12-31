@@ -1,7 +1,7 @@
 import 'package:html/dom.dart' as html_dom;
 import 'package:html/parser.dart' as html_parser;
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/features/forum/domain/services/yamibo_forum_link_resolver.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/forum/domain/services/yamibo_forum_link_resolver.dart';
 
 /// Local, source-preserving eligibility for the selected-text open action.
 /// The UI separately verifies selection boundaries against its source text;

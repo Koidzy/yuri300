@@ -1,9 +1,9 @@
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/comic/data/local/comic_local_models.dart';
-import 'package:y300/features/comic/domain/models/comic_detail_models.dart';
-import 'package:y300/features/comic/domain/models/comic_models.dart';
-import 'package:y300/features/comic/domain/services/comic_subject_parser.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/comic/data/local/comic_local_models.dart';
+import 'package:yuri300/features/comic/domain/models/comic_detail_models.dart';
+import 'package:yuri300/features/comic/domain/models/comic_models.dart';
+import 'package:yuri300/features/comic/domain/services/comic_subject_parser.dart';
 
 class ComicDetailStore {
   ComicDetailStore(this._dbFuture, {ComicSubjectParser? subjectParser});

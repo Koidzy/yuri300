@@ -1,10 +1,10 @@
 import 'dart:math';
 
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/comic/data/local/comic_local_models.dart';
-import 'package:y300/features/comic/domain/models/comic_shelf_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_operation_failure.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/comic/data/local/comic_local_models.dart';
+import 'package:yuri300/features/comic/domain/models/comic_shelf_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_operation_failure.dart';
 
 class ComicShelfStore {
   ComicShelfStore(this._dbFuture, {this.defaultCategoryId = 'default'});

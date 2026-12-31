@@ -1,6 +1,6 @@
 import 'package:flutter/widgets.dart';
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
 
 abstract interface class ForumImagePrecacheService {
   Future<ForumImagePrecacheResult> ensureDiskCached(ForumImageLoadSpec spec);

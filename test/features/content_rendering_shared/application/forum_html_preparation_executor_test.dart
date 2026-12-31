@@ -4,10 +4,10 @@ import 'dart:ui';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:html/dom.dart' as html_dom;
-import 'package:y300/core/network/site_url_resolver.dart';
-import 'package:y300/features/cache/domain/services/forum_image_request_resolver.dart';
-import 'package:y300/features/content_rendering_shared/application/host/cache_forum_html_prepared_image_resource.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/core/network/site_url_resolver.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_request_resolver.dart';
+import 'package:yuri300/features/content_rendering_shared/application/host/cache_forum_html_prepared_image_resource.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
 
 void main() {
   group('ForumHtmlPreparationExecutor', () {

@@ -24,7 +24,7 @@ void main() {
       expect(
         _violations(_shell, '''
 import '../../comic/data/providers/comic_download_queue_providers.dart';
-import 'package:y300/features/profile/presentation/account_display_controller.dart';
+import 'package:yuri300/features/profile/presentation/account_display_controller.dart';
 '''),
         hasLength(2),
       );
@@ -38,8 +38,8 @@ import '../storage/storage_accounting_providers.dart';
       expect(
         _violations(_shell, '''
 // import '../../comic/data/providers/comic_download_queue_providers.dart';
-import 'package:y300/app/startup/main_shell_startup_providers.dart';
-import 'package:y300/features/library_shared/presentation/selection/shelf_selection_bottom_bar.dart';
+import 'package:yuri300/app/startup/main_shell_startup_providers.dart';
+import 'package:yuri300/features/library_shared/presentation/selection/shelf_selection_bottom_bar.dart';
 '''),
         isEmpty,
       );

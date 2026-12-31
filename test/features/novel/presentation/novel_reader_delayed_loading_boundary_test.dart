@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/presentation/widgets/novel_reader_delayed_loading_boundary.dart';
+import 'package:yuri300/features/novel/presentation/widgets/novel_reader_delayed_loading_boundary.dart';
 
 void main() {
   testWidgets('delays the neutral loading surface', (tester) async {

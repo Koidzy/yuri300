@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/auth/presentation/login_page.dart';
-import 'package:y300/features/profile/presentation/blog/blog_editor_page.dart';
-import 'package:y300/features/profile/presentation/blog/blog_read_providers.dart';
+import 'package:yuri300/features/auth/presentation/login_page.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_editor_page.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_read_providers.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 Future<BlogEditorResult?> openBlogEditorPage(

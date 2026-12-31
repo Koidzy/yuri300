@@ -1,11 +1,11 @@
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/favorites/data/repositories/local_favorite_repository.dart';
-import 'package:y300/features/favorites/data/services/favorite_detail_context_loader.dart';
-import 'package:y300/features/favorites/domain/models/favorite_cache_models.dart';
-import 'package:y300/features/favorites/domain/models/favorite_content_ingest.dart';
-import 'package:y300/features/favorites/domain/models/favorite_detail_context.dart';
-import 'package:y300/features/favorites/domain/services/favorite_sync_request_governor.dart';
-import 'package:y300/features/favorites/domain/services/library_post_ingest_task_runner.dart';
+import 'package:yuri300/features/favorites/data/repositories/local_favorite_repository.dart';
+import 'package:yuri300/features/favorites/data/services/favorite_detail_context_loader.dart';
+import 'package:yuri300/features/favorites/domain/models/favorite_cache_models.dart';
+import 'package:yuri300/features/favorites/domain/models/favorite_content_ingest.dart';
+import 'package:yuri300/features/favorites/domain/models/favorite_detail_context.dart';
+import 'package:yuri300/features/favorites/domain/services/favorite_sync_request_governor.dart';
+import 'package:yuri300/features/favorites/domain/services/library_post_ingest_task_runner.dart';
 
 typedef FavoriteDetailFillProgress = void Function({
   required String subject,

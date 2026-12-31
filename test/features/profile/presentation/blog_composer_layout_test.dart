@@ -2,7 +2,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/profile/presentation/blog/blog_composer_layout.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_composer_layout.dart';
 
 const _bodyKey = Key('layout-body');
 const _toolbarKey = Key('layout-toolbar');

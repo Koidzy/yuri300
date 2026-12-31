@@ -1,4 +1,4 @@
-import 'package:y300/features/posting/domain/models/posting_models.dart';
+import 'package:yuri300/features/posting/domain/models/posting_models.dart';
 
 /// 发帖草稿 `extras` 编解码器。
 ///

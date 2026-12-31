@@ -1,4 +1,4 @@
-import 'package:y300/features/library_shared/domain/models/library_cover_asset.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_cover_asset.dart';
 
 /// 模块标识：用于区分漫画与小说的默认行为差异。
 enum LibraryModuleKey { comic, novel, favorite }

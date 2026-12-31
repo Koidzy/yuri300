@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/navigation/forum_selected_link_policy.dart';
-import 'package:y300/features/forum/domain/services/yamibo_forum_link_resolver.dart';
+import 'package:yuri300/app/navigation/forum_selected_link_policy.dart';
+import 'package:yuri300/features/forum/domain/services/yamibo_forum_link_resolver.dart';
 
 void main() {
   const policy = ForumSelectedLinkPolicy();

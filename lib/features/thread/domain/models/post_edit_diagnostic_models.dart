@@ -1,4 +1,4 @@
-import 'package:y300/features/thread/domain/models/post_edit_models.dart';
+import 'package:yuri300/features/thread/domain/models/post_edit_models.dart';
 
 /// Stable, locale-neutral reasons used by post-edit diagnostics.
 ///

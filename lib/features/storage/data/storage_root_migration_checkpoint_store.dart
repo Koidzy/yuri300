@@ -1,9 +1,9 @@
 import 'dart:convert';
 
-import 'package:y300/core/config/technical_storage_keys.dart';
-import 'package:y300/core/preferences/preference_key.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
-import 'package:y300/features/storage/domain/storage_root_migration.dart';
+import 'package:yuri300/core/config/technical_storage_keys.dart';
+import 'package:yuri300/core/preferences/preference_key.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
+import 'package:yuri300/features/storage/domain/storage_root_migration.dart';
 
 final class StorageRootMigrationCheckpoint {
   const StorageRootMigrationCheckpoint({

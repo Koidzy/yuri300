@@ -7,20 +7,20 @@ import '../../../test_support/localized_test_app.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
-import 'package:y300/features/cache/domain/services/forum_image_precache_service.dart';
-import 'package:y300/features/cache/presentation/widgets/cached_library_image.dart';
-import 'package:y300/features/reader_shared/domain/continuous_image/continuous_image.dart';
-import 'package:y300/features/reader_shared/presentation/continuous_image/continuous_image_reader_view.dart';
-import 'package:y300/features/reader_shared/presentation/engine/engine.dart';
-import 'package:y300/features/reader_shared/presentation/reader_preferences/reader_preferences_provider.dart';
-import 'package:y300/features/thread/domain/models/thread_image_open_models.dart';
-import 'package:y300/features/thread/domain/models/thread_image_reader_exit_result.dart';
-import 'package:y300/features/thread/presentation/thread_image_reader_page.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_precache_service.dart';
+import 'package:yuri300/features/cache/presentation/widgets/cached_library_image.dart';
+import 'package:yuri300/features/reader_shared/domain/continuous_image/continuous_image.dart';
+import 'package:yuri300/features/reader_shared/presentation/continuous_image/continuous_image_reader_view.dart';
+import 'package:yuri300/features/reader_shared/presentation/engine/engine.dart';
+import 'package:yuri300/features/reader_shared/presentation/reader_preferences/reader_preferences_provider.dart';
+import 'package:yuri300/features/thread/domain/models/thread_image_open_models.dart';
+import 'package:yuri300/features/thread/domain/models/thread_image_reader_exit_result.dart';
+import 'package:yuri300/features/thread/presentation/thread_image_reader_page.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 void main() {
   setUp(() {

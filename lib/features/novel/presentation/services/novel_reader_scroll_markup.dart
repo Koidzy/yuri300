@@ -17,7 +17,7 @@ final class NovelReaderScrollMarkupProjection {
 /// canonical HTML keep using the original document.
 abstract final class NovelReaderScrollMarkup {
   static const int chunkCodeUnits = 1600;
-  static const _chunkPrefix = '<y300-novel-text-chunk';
+  static const _chunkPrefix = '<yuri300-novel-text-chunk';
   static final _potentialBreak = RegExp(
     r'</?br(?=[\s/>])',
     caseSensitive: false,
@@ -51,7 +51,7 @@ abstract final class NovelReaderScrollMarkup {
     var pending = dom.DocumentFragment();
     for (final node in fragment.nodes.toList(growable: false)) {
       pending.append(node);
-      if (node is dom.Element && node.localName == 'y300-novel-text-chunk') {
+      if (node is dom.Element && node.localName == 'yuri300-novel-text-chunk') {
         result.add(pending.outerHtml);
         pending = dom.DocumentFragment();
       }
@@ -96,7 +96,7 @@ abstract final class NovelReaderScrollMarkup {
       } else {
         chunks.add(run.sublist(start));
         for (final nodes in chunks) {
-          final block = dom.Element.tag('y300-novel-text-chunk')
+          final block = dom.Element.tag('yuri300-novel-text-chunk')
             ..attributes['style'] = 'display:block;margin:0';
           for (final node in nodes) {
             block.append(node);

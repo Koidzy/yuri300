@@ -1,6 +1,6 @@
 # html_pagination_core
 
-Y300 的本地纯 Dart HTML 切片与分页边界决策核心。通过仓库内 path 依赖使用，
+Yuri300 的本地纯 Dart HTML 切片与分页边界决策核心。通过仓库内 path 依赖使用，
 运行时仅依赖 `characters` 和 `html`；不依赖 Flutter，不执行字体排版。
 
 唯一公开入口为 `package:html_pagination_core/html_pagination_core.dart`。

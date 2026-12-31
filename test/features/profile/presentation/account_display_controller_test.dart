@@ -3,12 +3,12 @@ import 'dart:async';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod/legacy.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/core/preferences/preference_key.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
-import 'package:y300/core/preferences/preferences_providers.dart';
-import 'package:y300/features/auth/application/auth_session_controller.dart';
-import 'package:y300/features/profile/presentation/account_display_controller.dart';
-import 'package:y300/features/auth/application/verified_session_owner.dart';
+import 'package:yuri300/core/preferences/preference_key.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
+import 'package:yuri300/core/preferences/preferences_providers.dart';
+import 'package:yuri300/features/auth/application/auth_session_controller.dart';
+import 'package:yuri300/features/profile/presentation/account_display_controller.dart';
+import 'package:yuri300/features/auth/application/verified_session_owner.dart';
 
 final _auth = StateProvider<Future<AuthSessionViewState>>(
   (_) => Future.value(

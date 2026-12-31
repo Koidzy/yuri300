@@ -1,11 +1,11 @@
 import 'package:flutter/widgets.dart';
-import 'package:y300/core/network/api_result.dart';
-import 'package:y300/features/comic/presentation/comic_comment_content_projection.dart';
-import 'package:y300/features/thread/domain/models/thread_ui_feedback.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/features/thread/presentation/thread_detail_content_projector.dart';
-import 'package:y300/features/thread/presentation/thread_detail_state.dart';
-import 'package:y300/features/thread/data/repositories/thread_post_ratings_repository.dart';
+import 'package:yuri300/core/network/api_result.dart';
+import 'package:yuri300/features/comic/presentation/comic_comment_content_projection.dart';
+import 'package:yuri300/features/thread/domain/models/thread_ui_feedback.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/thread/presentation/thread_detail_content_projector.dart';
+import 'package:yuri300/features/thread/presentation/thread_detail_state.dart';
+import 'package:yuri300/features/thread/data/repositories/thread_post_ratings_repository.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart'
     show ThreadPost;
 

@@ -1,17 +1,17 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/composer_shared/presentation/services/read_access_feedback.dart';
-import 'package:y300/features/thread/domain/models/post_edit_models.dart';
-import 'package:y300/features/thread/domain/models/post_edit_composer_models.dart';
-import 'package:y300/features/thread/data/providers/post_edit_providers.dart';
-import 'package:y300/features/thread/presentation/post_edit_composer_page.dart';
-import 'package:y300/features/thread/presentation/post_edit_composer_state.dart';
-import 'package:y300/features/thread/presentation/post_edit_native_entry_gate.dart';
-import 'package:y300/features/forum/presentation/webview/forum_webview_driver.dart';
-import 'package:y300/features/forum/presentation/webview/forum_webview_route_factory.dart';
-import 'package:y300/features/forum/domain/models/forum_webview_launch_models.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/composer_shared/presentation/services/read_access_feedback.dart';
+import 'package:yuri300/features/thread/domain/models/post_edit_models.dart';
+import 'package:yuri300/features/thread/domain/models/post_edit_composer_models.dart';
+import 'package:yuri300/features/thread/data/providers/post_edit_providers.dart';
+import 'package:yuri300/features/thread/presentation/post_edit_composer_page.dart';
+import 'package:yuri300/features/thread/presentation/post_edit_composer_state.dart';
+import 'package:yuri300/features/thread/presentation/post_edit_native_entry_gate.dart';
+import 'package:yuri300/features/forum/presentation/webview/forum_webview_driver.dart';
+import 'package:yuri300/features/forum/presentation/webview/forum_webview_route_factory.dart';
+import 'package:yuri300/features/forum/domain/models/forum_webview_launch_models.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 class ThreadPostEditFlow {
   const ThreadPostEditFlow({

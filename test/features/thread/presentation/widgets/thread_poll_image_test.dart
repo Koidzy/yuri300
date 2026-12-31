@@ -5,15 +5,15 @@ import 'dart:ui' as ui;
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/theme/app_theme.dart';
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
-import 'package:y300/features/cache/presentation/widgets/cached_library_image.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_detail_theme.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_detail_widgets.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_poll_option_image.dart';
-import 'package:y300/shared/widgets/forum_media_loading_style.dart';
+import 'package:yuri300/app/theme/app_theme.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/features/cache/presentation/widgets/cached_library_image.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_detail_theme.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_detail_widgets.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_poll_option_image.dart';
+import 'package:yuri300/shared/widgets/forum_media_loading_style.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 import '../../../../test_support/localized_test_app.dart';
@@ -24,7 +24,7 @@ void main() {
     (tester) async {
       final file = await tester.runAsync(() async {
         final directory = await Directory.systemTemp.createTemp(
-          'y300-poll-image-',
+          'yuri300-poll-image-',
         );
         final image = await createTestImage(
           width: 60,

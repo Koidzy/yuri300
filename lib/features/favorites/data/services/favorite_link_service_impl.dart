@@ -1,6 +1,6 @@
-import 'package:y300/features/favorites/data/repositories/local_favorite_repository.dart';
-import 'package:y300/features/favorites/domain/services/favorite_link_service.dart';
-import 'package:y300/features/thread/domain/thread_content_classifier.dart';
+import 'package:yuri300/features/favorites/data/repositories/local_favorite_repository.dart';
+import 'package:yuri300/features/favorites/domain/services/favorite_link_service.dart';
+import 'package:yuri300/features/thread/domain/thread_content_classifier.dart';
 
 /// 默认 [FavoriteLinkService]：基于 `favorite_threads` 表查询，不改 schema。
 ///

@@ -4,9 +4,9 @@ import 'dart:typed_data';
 import 'dart:ui' as ui;
 
 import 'package:flutter/scheduler.dart';
-import 'package:y300/features/library_shared/data/services/library_cover_decode_scheduler.dart';
-import 'package:y300/features/library_shared/data/services/library_cover_thumbnail_store.dart';
-import 'package:y300/features/library_shared/presentation/images/library_cover_load_trace.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_decode_scheduler.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_thumbnail_store.dart';
+import 'package:yuri300/features/library_shared/presentation/images/library_cover_load_trace.dart';
 
 typedef CoverThumbnailEncoder = Future<Uint8List?> Function(ui.Image image);
 

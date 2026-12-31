@@ -1,9 +1,9 @@
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/identity_text_converter.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/opencc_text_converter.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_converter_factory.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/identity_text_converter.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/opencc_text_converter.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_converter_factory.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

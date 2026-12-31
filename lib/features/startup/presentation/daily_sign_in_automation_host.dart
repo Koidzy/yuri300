@@ -2,8 +2,8 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/profile/presentation/daily_sign_in_controller.dart';
-import 'package:y300/features/auth/application/verified_session_owner.dart';
+import 'package:yuri300/features/profile/presentation/daily_sign_in_controller.dart';
+import 'package:yuri300/features/auth/application/verified_session_owner.dart';
 
 /// Gives each verified account one automatic sign-in run per app launch.
 ///

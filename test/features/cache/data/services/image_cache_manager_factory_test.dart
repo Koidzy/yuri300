@@ -8,15 +8,15 @@ import 'package:flutter_cache_manager/flutter_cache_manager.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart' as p;
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/cache/data/providers/image_cache_directory_provider.dart';
-import 'package:y300/features/cache/data/repositories/image_cache_repository.dart';
-import 'package:y300/features/cache/data/services/cache_budget_coordinator.dart';
-import 'package:y300/features/cache/data/services/app_image_cache_info_repository.dart';
-import 'package:y300/features/cache/data/services/default_image_cache_service.dart';
-import 'package:y300/features/cache/data/services/image_cache_file_access.dart';
-import 'package:y300/features/cache/data/services/image_cache_manager_factory.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_directory_provider.dart';
+import 'package:yuri300/features/cache/data/repositories/image_cache_repository.dart';
+import 'package:yuri300/features/cache/data/services/cache_budget_coordinator.dart';
+import 'package:yuri300/features/cache/data/services/app_image_cache_info_repository.dart';
+import 'package:yuri300/features/cache/data/services/default_image_cache_service.dart';
+import 'package:yuri300/features/cache/data/services/image_cache_file_access.dart';
+import 'package:yuri300/features/cache/data/services/image_cache_manager_factory.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
 
 void main() {
   final binding = TestWidgetsFlutterBinding.ensureInitialized();
@@ -32,7 +32,7 @@ void main() {
 
   setUp(() async {
     cacheRoot = await Directory.systemTemp.createTemp(
-      'y300_image_cache_manager_',
+      'yuri300_image_cache_manager_',
     );
     binding.defaultBinaryMessenger.setMockMethodCallHandler(
       pathProviderChannel,

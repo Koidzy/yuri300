@@ -1,17 +1,17 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/localization/app_server_content_conversion_provider.dart';
-import 'package:y300/features/comic/data/providers/comic_providers.dart';
-import 'package:y300/features/comic/domain/models/comic_comment_models.dart';
-import 'package:y300/features/comic/domain/services/comic_comment_loader.dart';
-import 'package:y300/features/comic/presentation/controllers/comic_comment_session_controller.dart';
-import 'package:y300/features/comic/presentation/providers/comic_comment_providers.dart';
-import 'package:y300/features/comic/presentation/widgets/comic_comment_tail_surface.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/html_text_node_conversion_service.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/plain_text_batch_conversion_service.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_converter.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_converter_factory.dart';
+import 'package:yuri300/app/localization/app_server_content_conversion_provider.dart';
+import 'package:yuri300/features/comic/data/providers/comic_providers.dart';
+import 'package:yuri300/features/comic/domain/models/comic_comment_models.dart';
+import 'package:yuri300/features/comic/domain/services/comic_comment_loader.dart';
+import 'package:yuri300/features/comic/presentation/controllers/comic_comment_session_controller.dart';
+import 'package:yuri300/features/comic/presentation/providers/comic_comment_providers.dart';
+import 'package:yuri300/features/comic/presentation/widgets/comic_comment_tail_surface.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/html_text_node_conversion_service.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/plain_text_batch_conversion_service.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_converter.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_converter_factory.dart';
 
 final _testModeControllerProvider =
     AsyncNotifierProvider<_TestModeController, TextConversionMode>(

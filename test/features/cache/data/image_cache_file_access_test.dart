@@ -1,7 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/cache/data/services/image_cache_file_access.dart';
+import 'package:yuri300/features/cache/data/services/image_cache_file_access.dart';
 
 void main() {
   test(

@@ -2,14 +2,14 @@ import 'dart:io';
 import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/backup/data/services/file_picker_local_backup_file_gateway.dart';
-import 'package:y300/features/backup/domain/models/local_backup_models.dart';
+import 'package:yuri300/features/backup/data/services/file_picker_local_backup_file_gateway.dart';
+import 'package:yuri300/features/backup/domain/models/local_backup_models.dart';
 
 void main() {
   late Directory tempDir;
 
   setUp(() async {
-    tempDir = await Directory.systemTemp.createTemp('y300_backup_gateway_');
+    tempDir = await Directory.systemTemp.createTemp('yuri300_backup_gateway_');
   });
 
   tearDown(() async {
@@ -19,7 +19,7 @@ void main() {
   });
 
   test(
-    'appends .y300backup suffix on desktop file:// URI when missing',
+    'appends .yuri300backup suffix on desktop file:// URI when missing',
     () async {
       final rawPath = '${tempDir.path}${Platform.pathSeparator}my_export';
       final bytes = Uint8List.fromList(<int>[0x50, 0x4B, 1, 2, 3]);
@@ -29,7 +29,7 @@ void main() {
       );
 
       final saved = await gateway.saveBackupFile(
-        suggestedFileName: 'y300_backup_default.y300backup',
+        suggestedFileName: 'yuri300_backup_default.yuri300backup',
         bytes: bytes,
       );
 
@@ -55,7 +55,7 @@ void main() {
     );
 
     final saved = await gateway.saveBackupFile(
-      suggestedFileName: 'suggested.y300backup',
+      suggestedFileName: 'suggested.yuri300backup',
       bytes: newBytes,
     );
 
@@ -77,7 +77,7 @@ void main() {
     );
 
     final saved = await gateway.saveBackupFile(
-      suggestedFileName: 'existing.y300backup',
+      suggestedFileName: 'existing.yuri300backup',
       bytes: newBytes,
     );
 
@@ -90,14 +90,14 @@ void main() {
 
   test('returns content:// URI directly without filesystem writes', () async {
     final contentUri = Uri.parse(
-      'content://com.android.externalstorage.documents/document/primary%3Abackup.y300backup',
+      'content://com.android.externalstorage.documents/document/primary%3Abackup.yuri300backup',
     );
     final gateway = FilePickerLocalBackupFileGateway(
       saveFile: ({required fileName, required bytes}) async => contentUri,
     );
 
     final saved = await gateway.saveBackupFile(
-      suggestedFileName: 'backup.y300backup',
+      suggestedFileName: 'backup.yuri300backup',
       bytes: Uint8List.fromList(<int>[1, 2, 3]),
     );
 

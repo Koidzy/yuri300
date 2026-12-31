@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/application/novel_reading_mutation_barrier.dart';
+import 'package:yuri300/features/novel/application/novel_reading_mutation_barrier.dart';
 
 void main() {
   test('chapter mutation retires only that chapter producer', () {

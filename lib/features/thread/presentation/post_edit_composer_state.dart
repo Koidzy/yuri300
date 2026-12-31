@@ -1,12 +1,12 @@
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_failure_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_insertion_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_draft_attachment_verification_models.dart';
-import 'package:y300/features/composer_shared/presentation/controllers/composer_state_base.dart';
-import 'package:y300/features/thread/domain/models/post_edit_composer_models.dart';
-import 'package:y300/features/thread/domain/models/post_edit_models.dart';
-import 'package:y300/features/thread/domain/models/post_edit_submit_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_failure_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_insertion_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_draft_attachment_verification_models.dart';
+import 'package:yuri300/features/composer_shared/presentation/controllers/composer_state_base.dart';
+import 'package:yuri300/features/thread/domain/models/post_edit_composer_models.dart';
+import 'package:yuri300/features/thread/domain/models/post_edit_models.dart';
+import 'package:yuri300/features/thread/domain/models/post_edit_submit_models.dart';
 
 final class PostEditComposerArgs {
   const PostEditComposerArgs({required this.target, required this.preparation});

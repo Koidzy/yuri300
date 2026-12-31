@@ -1,5 +1,5 @@
-import 'package:y300/features/novel/domain/models/novel_chapter_sync_models.dart';
-import 'package:y300/features/novel/domain/models/novel_source_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_chapter_sync_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_source_models.dart';
 
 abstract interface class NovelSourceStateRepository {
   Future<NovelSourceState?> getSourceState({required String novelId});

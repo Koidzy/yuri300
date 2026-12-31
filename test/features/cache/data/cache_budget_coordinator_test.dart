@@ -1,8 +1,8 @@
 import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/cache/data/services/cache_budget_coordinator.dart';
-import 'package:y300/features/cache/domain/models/cache_capacity_models.dart';
+import 'package:yuri300/features/cache/data/services/cache_budget_coordinator.dart';
+import 'package:yuri300/features/cache/domain/models/cache_capacity_models.dart';
 
 void main() {
   test(

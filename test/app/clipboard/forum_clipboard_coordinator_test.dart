@@ -1,9 +1,9 @@
 import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/clipboard/forum_clipboard_coordinator.dart';
-import 'package:y300/app/clipboard/forum_clipboard_link_policy.dart';
-import 'package:y300/core/clipboard/self_copy_fingerprint_registry.dart';
+import 'package:yuri300/app/clipboard/forum_clipboard_coordinator.dart';
+import 'package:yuri300/app/clipboard/forum_clipboard_link_policy.dart';
+import 'package:yuri300/core/clipboard/self_copy_fingerprint_registry.dart';
 
 void main() {
   const url = 'https://bbs.yamibo.com/thread-123-1-1.html';

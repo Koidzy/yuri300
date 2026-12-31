@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
-import 'package:y300/features/storage/data/storage_root_migration_checkpoint_store.dart';
-import 'package:y300/features/storage/domain/storage_root_migration.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
+import 'package:yuri300/features/storage/data/storage_root_migration_checkpoint_store.dart';
+import 'package:yuri300/features/storage/domain/storage_root_migration.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

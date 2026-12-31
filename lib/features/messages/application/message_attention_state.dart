@@ -1,6 +1,6 @@
 import 'package:flutter/foundation.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/auth/domain/models/verified_session_owner.dart';
+import 'package:yuri300/features/auth/domain/models/verified_session_owner.dart';
 
 /// Local request ownership includes both authentication and source lifetime.
 typedef MessageAttentionOwner = ({

@@ -53,8 +53,8 @@ import 'package:flutter/scheduler.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../widgets/composer_quill_prototype_editor.dart';
 import '../../data/providers/composer_providers.dart';
-import 'package:y300/app/theme/app_theme.dart';
-import 'package:y300/features/thread/domain/new_model.dart';
+import 'package:yuri300/app/theme/app_theme.dart';
+import 'package:yuri300/features/thread/domain/new_model.dart';
 '''),
         hasLength(7),
       );
@@ -70,7 +70,7 @@ import '../../domain/models/composer_insertion_models.dart';
       );
       expect(
         _violations('lib/features/reply/presentation/new_controller.dart', '''
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_document_sync_coordinator.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_document_sync_coordinator.dart';
 '''),
         hasLength(1),
       );
@@ -81,14 +81,14 @@ import 'package:y300/features/composer_shared/presentation/quill/composer_quill_
     expect(
       _violations(_draftCoordinator, '''
 import '../data/repositories/new_repository.dart';
-export 'package:y300/features/composer_shared/presentation/controllers/new_controller.dart';
+export 'package:yuri300/features/composer_shared/presentation/controllers/new_controller.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 '''),
       hasLength(3),
     );
     expect(
       _violations('lib/features/reply/presentation/new_controller.dart', '''
-import 'package:y300/features/composer_shared/data/repositories/composer_draft_repository.dart';
+import 'package:yuri300/features/composer_shared/data/repositories/composer_draft_repository.dart';
 '''),
       hasLength(1),
     );
@@ -96,7 +96,7 @@ import 'package:y300/features/composer_shared/data/repositories/composer_draft_r
       _violations(_draftCoordinator, '''
 import 'dart:async';
 import '../domain/repositories/composer_draft_repository.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_draft_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_draft_models.dart';
 // import 'package:flutter/widgets.dart';
 '''),
       isEmpty,
@@ -114,7 +114,7 @@ import 'package:y300/features/composer_shared/domain/models/composer_draft_model
         expect(
           _violations(source, '''
 import '../data/services/new_upload_adapter.dart';
-export 'package:y300/features/composer_shared/presentation/controllers/new_controller.dart';
+export 'package:yuri300/features/composer_shared/presentation/controllers/new_controller.dart';
 import 'package:flutter/widgets.dart';
 import 'dart:ui';
 '''),
@@ -124,8 +124,8 @@ import 'dart:ui';
           _violations(source, '''
 import 'dart:async';
 import 'composer_upload_batch.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_image_upload_coordinator.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_image_upload_coordinator.dart';
 '''),
           isEmpty,
         );

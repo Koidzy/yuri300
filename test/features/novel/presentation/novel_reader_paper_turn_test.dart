@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_preferences.dart';
-import 'package:y300/features/novel/presentation/widgets/novel_reader_page_motion.dart';
-import 'package:y300/features/novel/presentation/widgets/novel_reader_paper_turn.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_preferences.dart';
+import 'package:yuri300/features/novel/presentation/widgets/novel_reader_page_motion.dart';
+import 'package:yuri300/features/novel/presentation/widgets/novel_reader_paper_turn.dart';
 
 void main() {
   for (final reverse in [false, true]) {

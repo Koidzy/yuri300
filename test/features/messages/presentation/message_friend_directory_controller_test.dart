@@ -2,8 +2,8 @@ import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/messages/domain/private_message_compose_repository.dart';
-import 'package:y300/features/messages/presentation/message_friend_directory_controller.dart';
+import 'package:yuri300/features/messages/domain/private_message_compose_repository.dart';
+import 'package:yuri300/features/messages/presentation/message_friend_directory_controller.dart';
 
 void main() {
   late _ComposeRepository repository;

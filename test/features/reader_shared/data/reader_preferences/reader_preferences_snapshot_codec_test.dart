@@ -1,8 +1,8 @@
 import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/reader_shared/data/reader_preferences/reader_preferences_snapshot_codec.dart';
-import 'package:y300/features/reader_shared/domain/reader_preferences/reader_preferences.dart';
+import 'package:yuri300/features/reader_shared/data/reader_preferences/reader_preferences_snapshot_codec.dart';
+import 'package:yuri300/features/reader_shared/domain/reader_preferences/reader_preferences.dart';
 
 void main() {
   const codec = ReaderPreferencesSnapshotCodec();

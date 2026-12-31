@@ -1,5 +1,5 @@
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/features/library_shared/domain/models/library_operation_failure.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_operation_failure.dart';
 
 abstract final class LibraryErrorSummary {
   static const int maxLength = 160;

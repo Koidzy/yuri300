@@ -1,5 +1,5 @@
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/core/persistence/app_database.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
 
 class ComicCoverStore {
   ComicCoverStore(this._dbFuture);

@@ -101,7 +101,7 @@ abstract interface class ForumImageSourcePipeline {
   });
 }
 
-/// Canonical DOM-first image projection shared by package adapters and Y300.
+/// Canonical DOM-first image projection shared by package adapters and Yuri300.
 final class DefaultForumImageSourcePipeline
     implements ForumImageSourcePipeline {
   /// Creates a [DefaultForumImageSourcePipeline].

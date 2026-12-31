@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/messages/presentation/message_feed_controller.dart';
-import 'package:y300/features/messages/presentation/widgets/message_feed_view.dart';
-import 'package:y300/features/messages/presentation/widgets/message_read_status.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/services/localized_error_summary.dart';
-import 'package:y300/shared/widgets/delayed_loading_status.dart';
-import 'package:y300/shared/widgets/navigation/navigation_dock_insets.dart';
-import 'package:y300/shared/widgets/network_content_reveal.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/messages/presentation/message_feed_controller.dart';
+import 'package:yuri300/features/messages/presentation/widgets/message_feed_view.dart';
+import 'package:yuri300/features/messages/presentation/widgets/message_read_status.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/services/localized_error_summary.dart';
+import 'package:yuri300/shared/widgets/delayed_loading_status.dart';
+import 'package:yuri300/shared/widgets/navigation/navigation_dock_insets.dart';
+import 'package:yuri300/shared/widgets/network_content_reveal.dart';
 
 /// Shared list chrome; private messages and notifications keep separate state.
 class MessageFeedList<P> extends StatelessWidget {
@@ -88,7 +88,7 @@ class MessageFeedList<P> extends StatelessWidget {
                             Icon(
                               emptyIcon,
                               size: 40,
-                              color: Theme.of(context).y300NativeContent.muted,
+                              color: Theme.of(context).yuri300NativeContent.muted,
                             ),
                             const SizedBox(height: 12),
                             Text(
@@ -97,7 +97,7 @@ class MessageFeedList<P> extends StatelessWidget {
                               style: Theme.of(context).textTheme.bodyMedium
                                   ?.copyWith(
                                     color: Theme.of(context)
-                                        .y300NativeContent
+                                        .yuri300NativeContent
                                         .supportingText,
                                   ),
                             ),

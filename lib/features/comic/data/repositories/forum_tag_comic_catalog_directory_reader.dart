@@ -1,6 +1,6 @@
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/comic/domain/models/comic_models.dart';
-import 'package:y300/features/comic/domain/repositories/comic_catalog_directory_reader.dart';
+import 'package:yuri300/features/comic/domain/models/comic_models.dart';
+import 'package:yuri300/features/comic/domain/repositories/comic_catalog_directory_reader.dart';
 
 final class ForumTagComicCatalogDirectoryReader
     implements ComicCatalogDirectoryReader {

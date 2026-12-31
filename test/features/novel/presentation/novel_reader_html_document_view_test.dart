@@ -7,19 +7,19 @@ import '../../../test_support/localized_test_app.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_widget_from_html_core/flutter_widget_from_html_core.dart';
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
-import 'package:y300/features/cache/domain/models/forum_image_dimensions.dart';
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/forum_image_dimension_index.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
-import 'package:y300/features/cache/presentation/widgets/cached_library_image.dart';
-import 'package:y300/features/novel/data/models/novel_models.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_document.dart';
-import 'package:y300/features/novel/presentation/services/novel_html_chapter_render_preparer.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_display_resolvers.dart';
-import 'package:y300/features/novel/presentation/widgets/novel_reader_html_document_view.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_dimensions.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_dimension_index.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/features/cache/presentation/widgets/cached_library_image.dart';
+import 'package:yuri300/features/novel/data/models/novel_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_document.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_html_chapter_render_preparer.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_display_resolvers.dart';
+import 'package:yuri300/features/novel/presentation/widgets/novel_reader_html_document_view.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
 
 void main() {
   testWidgets(
@@ -318,7 +318,7 @@ void main() {
         _host(
           theme: _lightTheme,
           preparer: preparer,
-          typography: _fontTypography('Y300ImportedFont_fixtureA'),
+          typography: _fontTypography('Yuri300ImportedFont_fixtureA'),
           onContentReady: () => ready++,
         ),
       );
@@ -337,7 +337,7 @@ void main() {
           .onBodyBuilt;
       expect(
         tester.widget<HtmlWidget>(rendererFinder).textStyle?.fontFamily,
-        'Y300ImportedFont_fixtureA',
+        'Yuri300ImportedFont_fixtureA',
       );
       expect(ready, 1);
 
@@ -345,7 +345,7 @@ void main() {
         _host(
           theme: _lightTheme,
           preparer: preparer,
-          typography: _fontTypography('Y300ImportedFont_fixtureB'),
+          typography: _fontTypography('Yuri300ImportedFont_fixtureB'),
           onContentReady: () => ready++,
         ),
       );
@@ -353,7 +353,7 @@ void main() {
       expect(preparer.calls, hasLength(1));
       expect(tester.element(rendererFinder), same(rendererElement));
       final style = tester.widget<HtmlWidget>(rendererFinder).textStyle!;
-      expect(style.fontFamily, 'Y300ImportedFont_fixtureB');
+      expect(style.fontFamily, 'Yuri300ImportedFont_fixtureB');
       expect(style.fontSize, 20);
       expect(style.height, 1.6);
       expect(style.fontWeight, FontWeight.w400);
@@ -382,14 +382,14 @@ void main() {
         typography: _fontTypography(family),
       );
 
-      await tester.pumpWidget(host('Y300ImportedFont_fixtureA'));
+      await tester.pumpWidget(host('Yuri300ImportedFont_fixtureA'));
       await tester.pumpAndSettle();
       expect(
         _styleForText(tester, '默认正文').fontFamily,
-        'Y300ImportedFont_fixtureA',
+        'Yuri300ImportedFont_fixtureA',
       );
       final author = _styleForText(tester, '作者强调');
-      expect(author.fontFamily, 'Y300ImportedFont_fixtureA');
+      expect(author.fontFamily, 'Yuri300ImportedFont_fixtureA');
       expect(author.fontWeight, FontWeight.w700);
       expect(author.fontStyle, FontStyle.italic);
       await tester.tap(
@@ -400,14 +400,14 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.textContaining('展开内容', findRichText: true), findsOneWidget);
 
-      await tester.pumpWidget(host('Y300ImportedFont_fixtureB'));
+      await tester.pumpWidget(host('Yuri300ImportedFont_fixtureB'));
       await tester.pumpAndSettle();
       expect(
         _styleForText(tester, '默认正文').fontFamily,
-        'Y300ImportedFont_fixtureB',
+        'Yuri300ImportedFont_fixtureB',
       );
       final changedAuthor = _styleForText(tester, '作者强调');
-      expect(changedAuthor.fontFamily, 'Y300ImportedFont_fixtureB');
+      expect(changedAuthor.fontFamily, 'Yuri300ImportedFont_fixtureB');
       expect(changedAuthor.fontWeight, FontWeight.w700);
       expect(changedAuthor.fontStyle, FontStyle.italic);
       expect(find.textContaining('展开内容', findRichText: true), findsOneWidget);

@@ -4,13 +4,13 @@ import 'package:flutter/material.dart';
 import '../../../../test_support/localized_test_app.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/reader_shared/domain/continuous_image/continuous_image.dart';
-import 'package:y300/features/reader_shared/presentation/engine/engine.dart';
-import 'package:y300/features/reader_shared/presentation/services/reader_image_session_store.dart';
-import 'package:y300/features/thread/domain/models/thread_image_open_models.dart';
-import 'package:y300/features/thread/domain/models/thread_image_reader_exit_result.dart';
-import 'package:y300/features/thread/presentation/services/thread_image_reader_capability.dart';
-import 'package:y300/l10n/app_localizations_zh.dart';
+import 'package:yuri300/features/reader_shared/domain/continuous_image/continuous_image.dart';
+import 'package:yuri300/features/reader_shared/presentation/engine/engine.dart';
+import 'package:yuri300/features/reader_shared/presentation/services/reader_image_session_store.dart';
+import 'package:yuri300/features/thread/domain/models/thread_image_open_models.dart';
+import 'package:yuri300/features/thread/domain/models/thread_image_reader_exit_result.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_image_reader_capability.dart';
+import 'package:yuri300/l10n/app_localizations_zh.dart';
 
 void main() {
   ThreadImageReaderCapability positionCapability({

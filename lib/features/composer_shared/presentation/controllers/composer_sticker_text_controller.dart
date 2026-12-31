@@ -2,9 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_quill/flutter_quill.dart';
 import 'package:flutter_quill/quill_delta.dart';
-import 'package:y300/features/composer_shared/domain/models/sticker_models.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_embeds.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_sticker_text_codec.dart';
+import 'package:yuri300/features/composer_shared/domain/models/sticker_models.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_embeds.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_sticker_text_codec.dart';
 
 /// Lossless plain-text editing with caller-provided sticker metadata.
 ///

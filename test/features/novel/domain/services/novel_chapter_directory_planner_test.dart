@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/domain/services/novel_chapter_directory_planner.dart';
+import 'package:yuri300/features/novel/domain/services/novel_chapter_directory_planner.dart';
 
 void main() {
   const planner = NovelChapterDirectoryPlanner();

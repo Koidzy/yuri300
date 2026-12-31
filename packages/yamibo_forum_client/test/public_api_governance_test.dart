@@ -171,7 +171,7 @@ void main() {
       final readme = File('README.md').readAsStringSync();
 
       expect(readme, contains('GPL-3.0-only'));
-      expect(readme, contains('Y300 parity and unmigrated APIs'));
+      expect(readme, contains('Yuri300 parity and unmigrated APIs'));
       expect(
         readme,
         contains('Forum and thread favorite target-state commands'),

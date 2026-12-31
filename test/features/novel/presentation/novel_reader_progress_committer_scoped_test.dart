@@ -1,12 +1,12 @@
 import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/data/repositories/novel_repository.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_preferences.dart';
-import 'package:y300/features/novel/domain/models/novel_reading_progress.dart';
-import 'package:y300/features/novel/domain/repositories/novel_reading_state_repository.dart';
-import 'package:y300/features/novel/domain/services/novel_reader_progress_policy.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_progress_committer.dart';
+import 'package:yuri300/features/novel/data/repositories/novel_repository.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_preferences.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reading_progress.dart';
+import 'package:yuri300/features/novel/domain/repositories/novel_reading_state_repository.dart';
+import 'package:yuri300/features/novel/domain/services/novel_reader_progress_policy.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_progress_committer.dart';
 
 void main() {
   const snapshot = NovelReaderProgressSnapshot(

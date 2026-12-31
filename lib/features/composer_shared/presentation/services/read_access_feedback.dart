@@ -1,5 +1,5 @@
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 /// A proven write may still need a separate notice about the saved permission.
 String? readAccessFeedback(

@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/comic/domain/services/comic_consecutive_op_post_parser.dart';
-import 'package:y300/features/comic/domain/services/comic_post_parsing_engine.dart';
+import 'package:yuri300/features/comic/domain/services/comic_consecutive_op_post_parser.dart';
+import 'package:yuri300/features/comic/domain/services/comic_post_parsing_engine.dart';
 
 void main() {
   group('ComicConsecutiveOpPostParser', () {

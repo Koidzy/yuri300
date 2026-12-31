@@ -2,9 +2,9 @@ import 'dart:typed_data';
 
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/fonts/data/services/file_picker_font_import_picker.dart';
-import 'package:y300/features/fonts/domain/models/font_library_failure.dart';
-import 'package:y300/features/fonts/domain/services/font_file_validator.dart';
+import 'package:yuri300/features/fonts/data/services/file_picker_font_import_picker.dart';
+import 'package:yuri300/features/fonts/domain/models/font_library_failure.dart';
+import 'package:yuri300/features/fonts/domain/services/font_file_validator.dart';
 
 void main() {
   test('a cancelled picker returns no import', () async {

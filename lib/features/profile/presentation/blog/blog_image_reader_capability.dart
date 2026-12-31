@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/presentation/widgets/image_retry_placeholder.dart';
-import 'package:y300/features/library_shared/presentation/reader/reader.dart';
-import 'package:y300/features/profile/presentation/blog/blog_image_reader_request.dart';
-import 'package:y300/features/reader_shared/domain/continuous_image/continuous_image.dart';
-import 'package:y300/features/reader_shared/domain/export/reader_image_export.dart';
-import 'package:y300/features/reader_shared/presentation/engine/engine.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/presentation/widgets/image_retry_placeholder.dart';
+import 'package:yuri300/features/library_shared/presentation/reader/reader.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_image_reader_request.dart';
+import 'package:yuri300/features/reader_shared/domain/continuous_image/continuous_image.dart';
+import 'package:yuri300/features/reader_shared/domain/export/reader_image_export.dart';
+import 'package:yuri300/features/reader_shared/presentation/engine/engine.dart';
 
 /// Blog ownership stays separate from thread and comic download semantics.
 final class BlogImageReaderCapability extends ReaderCapability {
@@ -61,8 +61,8 @@ final class BlogImageReaderCapability extends ReaderCapability {
   ReaderImageExportMetadata? exportMetadataFor(ContinuousImageItem item) =>
       ReaderImageExportMetadata(
         baseName:
-            'Y300-blog-${cacheRequestFor(item).ownerId}-${item.index + 1}',
-        albumName: 'Y300',
+            'Yuri300-blog-${cacheRequestFor(item).ownerId}-${item.index + 1}',
+        albumName: 'Yuri300',
       );
 
   @override

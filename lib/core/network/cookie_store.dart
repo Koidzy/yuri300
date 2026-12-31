@@ -1,7 +1,7 @@
 import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:y300/core/config/technical_storage_keys.dart';
+import 'package:yuri300/core/config/technical_storage_keys.dart';
 
 /// 轻量 Cookie 存储：按 host 维度持久化键值对
 class CookieStore {

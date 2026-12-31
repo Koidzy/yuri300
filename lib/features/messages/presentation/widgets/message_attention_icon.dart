@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 /// A shared navigation/entry icon for new-arrival attention, without a count.
 class MessageAttentionIcon extends StatelessWidget {

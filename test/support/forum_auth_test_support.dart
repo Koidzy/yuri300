@@ -1,7 +1,7 @@
 import 'package:flutter_riverpod/misc.dart' show Override;
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/core/network/api_result.dart';
-import 'package:y300/features/auth/data/providers/auth_contract_providers.dart';
+import 'package:yuri300/core/network/api_result.dart';
+import 'package:yuri300/features/auth/data/providers/auth_contract_providers.dart';
 
 /// Legacy-shaped test harness that keeps large widget fixtures concise while
 /// production code consumes the three source-neutral package contracts.

@@ -1,6 +1,6 @@
-import 'package:y300/features/library_shared/domain/contracts/shelf_module_adapter.dart';
-import 'package:y300/features/library_shared/domain/services/library_task_notification_bridge.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/library_shared/domain/contracts/shelf_module_adapter.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_task_notification_bridge.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 abstract final class LibraryTaskTextResolver {
   static String message(

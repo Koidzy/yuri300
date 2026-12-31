@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_attach_bbcode_service.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_attach_bbcode_service.dart';
 
 void main() {
   group('ComposerAttachBbCodeService', () {

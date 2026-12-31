@@ -2,19 +2,19 @@ import 'package:flutter/material.dart';
 import '../../../test_support/localized_test_app.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/library_shared/data/providers/library_state_providers.dart';
-import 'package:y300/features/library_shared/data/providers/library_view_preferences_providers.dart';
-import 'package:y300/features/library_shared/domain/repositories/library_state_repository.dart';
-import 'package:y300/features/library_shared/domain/contracts/library_view_preferences_repository.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_state_models.dart';
-import 'package:y300/features/library_shared/presentation/selection/shelf_selection_host_controller.dart';
-import 'package:y300/features/library_shared/presentation/selection/shelf_selection_host_providers.dart';
-import 'package:y300/features/novel/data/models/novel_models.dart';
-import 'package:y300/features/novel/data/providers/novel_providers.dart';
-import 'package:y300/features/novel/data/repositories/novel_repository.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_marks.dart';
-import 'package:y300/features/novel/presentation/novel_shelf_page.dart';
+import 'package:yuri300/features/library_shared/data/providers/library_state_providers.dart';
+import 'package:yuri300/features/library_shared/data/providers/library_view_preferences_providers.dart';
+import 'package:yuri300/features/library_shared/domain/repositories/library_state_repository.dart';
+import 'package:yuri300/features/library_shared/domain/contracts/library_view_preferences_repository.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_state_models.dart';
+import 'package:yuri300/features/library_shared/presentation/selection/shelf_selection_host_controller.dart';
+import 'package:yuri300/features/library_shared/presentation/selection/shelf_selection_host_providers.dart';
+import 'package:yuri300/features/novel/data/models/novel_models.dart';
+import 'package:yuri300/features/novel/data/providers/novel_providers.dart';
+import 'package:yuri300/features/novel/data/repositories/novel_repository.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_marks.dart';
+import 'package:yuri300/features/novel/presentation/novel_shelf_page.dart';
 
 void main() {
   testWidgets('NovelShelfPage builds unified shelf shell with module title', (

@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/profile/presentation/blog/blog_editor_state.dart';
-import 'package:y300/features/profile/presentation/blog/blog_editor_access_fields.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_editor_state.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_editor_access_fields.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 class BlogEditorSettingsFields extends StatelessWidget {
@@ -36,7 +36,7 @@ class BlogEditorSettingsFields extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final theme = Theme.of(context);
-    final native = theme.y300NativeContent;
+    final native = theme.yuri300NativeContent;
     final draft = state.draft;
     final options = state.options!;
     final enabled = !state.busy;
@@ -165,7 +165,7 @@ class BlogEditorSettingsSummary extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final theme = Theme.of(context);
-    final native = theme.y300NativeContent;
+    final native = theme.yuri300NativeContent;
     final options = state.options!;
     final draft = state.draft;
     final newCategory = draft.newPersonalCategory.trim();
@@ -225,7 +225,7 @@ class _CategoryField extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final theme = Theme.of(context);
-    final native = theme.y300NativeContent;
+    final native = theme.yuri300NativeContent;
     final labels = <String, String>{
       if (choices.isEmpty) '0': l10n.profileBlogNoCategory,
       for (final category in choices)
@@ -289,7 +289,7 @@ class BlogEditorServerMetadata extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final theme = Theme.of(context);
-    final native = theme.y300NativeContent;
+    final native = theme.yuri300NativeContent;
     return DefaultTextStyle.merge(
       style: TextStyle(color: native.body),
       child: Column(
@@ -334,7 +334,7 @@ InputDecoration _settingDecoration(
   BuildContext context, {
   required String label,
 }) {
-  final native = Theme.of(context).y300NativeContent;
+  final native = Theme.of(context).yuri300NativeContent;
   return InputDecoration(
     labelText: label,
     labelStyle: TextStyle(color: native.supportingText),

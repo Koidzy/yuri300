@@ -4,18 +4,18 @@ import 'package:content_title_core/content_title_core.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart' as p;
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/library_shared/data/repositories/local_library_state_repository.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/novel/data/repositories/local_novel_repository.dart';
-import 'package:y300/features/novel/data/repositories/sqflite_novel_chapter_sync_repository.dart';
-import 'package:y300/features/novel/data/repositories/sqflite_novel_source_metadata_repository.dart';
-import 'package:y300/features/novel/data/repositories/sqflite_novel_source_state_repository.dart';
-import 'package:y300/features/novel/data/services/default_novel_chapter_sync_service.dart';
-import 'package:y300/features/novel/domain/models/novel_chapter_sync_models.dart';
-import 'package:y300/features/novel/domain/models/novel_source_models.dart';
-import 'package:y300/features/novel/domain/models/novel_thread_models.dart';
-import 'package:y300/features/novel/domain/services/novel_sync_request_governor.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/library_shared/data/repositories/local_library_state_repository.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/novel/data/repositories/local_novel_repository.dart';
+import 'package:yuri300/features/novel/data/repositories/sqflite_novel_chapter_sync_repository.dart';
+import 'package:yuri300/features/novel/data/repositories/sqflite_novel_source_metadata_repository.dart';
+import 'package:yuri300/features/novel/data/repositories/sqflite_novel_source_state_repository.dart';
+import 'package:yuri300/features/novel/data/services/default_novel_chapter_sync_service.dart';
+import 'package:yuri300/features/novel/domain/models/novel_chapter_sync_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_source_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_thread_models.dart';
+import 'package:yuri300/features/novel/domain/services/novel_sync_request_governor.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 import '../test_support/novel_fake_episode_composer.dart';
@@ -38,7 +38,7 @@ void main() {
   late DefaultNovelChapterSyncService sync;
 
   setUp(() async {
-    temp = await Directory.systemTemp.createTemp('y300-novel-preservation-');
+    temp = await Directory.systemTemp.createTemp('yuri300-novel-preservation-');
     dbPath = p.join(temp.path, 'novel.db');
     db = await AppDatabase.open(databaseName: dbPath);
     await seedNovelRepository(db, seed: _seed);

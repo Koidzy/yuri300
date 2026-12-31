@@ -1,4 +1,4 @@
-import 'package:y300/features/cache/domain/models/storage_usage_models.dart';
+import 'package:yuri300/features/cache/domain/models/storage_usage_models.dart';
 
 import '../../domain/repositories/font_library_storage_usage.dart';
 

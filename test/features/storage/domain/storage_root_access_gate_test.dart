@@ -1,8 +1,8 @@
 import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/storage/data/default_storage_root_access_gate.dart';
-import 'package:y300/features/storage/domain/storage_root_migration.dart';
+import 'package:yuri300/features/storage/data/default_storage_root_access_gate.dart';
+import 'package:yuri300/features/storage/domain/storage_root_migration.dart';
 
 void main() {
   test('concurrent readiness calls share one migration attempt', () async {

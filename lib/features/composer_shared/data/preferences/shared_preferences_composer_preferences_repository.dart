@@ -1,8 +1,8 @@
-import 'package:y300/core/preferences/preference_keys.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
-import 'package:y300/features/composer_shared/data/preferences/composer_preferences_snapshot_codec.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_preferences.dart';
-import 'package:y300/features/composer_shared/domain/repositories/composer_preferences_repository.dart';
+import 'package:yuri300/core/preferences/preference_keys.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
+import 'package:yuri300/features/composer_shared/data/preferences/composer_preferences_snapshot_codec.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_preferences.dart';
+import 'package:yuri300/features/composer_shared/domain/repositories/composer_preferences_repository.dart';
 
 class SharedPreferencesComposerPreferencesRepository
     implements ComposerPreferencesRepository {

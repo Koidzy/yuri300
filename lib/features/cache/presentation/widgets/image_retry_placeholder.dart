@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 /// 图片加载失败后的统一重试占位。
 ///

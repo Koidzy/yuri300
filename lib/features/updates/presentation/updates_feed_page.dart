@@ -2,17 +2,17 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/app/navigation/thread_entry_opener.dart';
-import 'package:y300/features/library_shared/domain/models/library_cover_asset.dart';
-import 'package:y300/features/library_shared/presentation/images/library_cover_image.dart';
-import 'package:y300/features/search/presentation/forum_search_page.dart';
-import 'package:y300/features/thread/presentation/thread_detail_page.dart';
-import 'package:y300/features/updates/domain/updates_feed_models.dart';
-import 'package:y300/features/updates/domain/updates_feed_grouping.dart';
-import 'package:y300/features/updates/data/providers/updates_providers.dart';
-import 'package:y300/features/updates/presentation/updates_feed_controller.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/widgets/glass_surface.dart';
+import 'package:yuri300/app/navigation/thread_entry_opener.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_cover_asset.dart';
+import 'package:yuri300/features/library_shared/presentation/images/library_cover_image.dart';
+import 'package:yuri300/features/search/presentation/forum_search_page.dart';
+import 'package:yuri300/features/thread/presentation/thread_detail_page.dart';
+import 'package:yuri300/features/updates/domain/updates_feed_models.dart';
+import 'package:yuri300/features/updates/domain/updates_feed_grouping.dart';
+import 'package:yuri300/features/updates/data/providers/updates_providers.dart';
+import 'package:yuri300/features/updates/presentation/updates_feed_controller.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/widgets/glass_surface.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 /// Real-time update feed ported from the 300X catalog: newly posted or newly

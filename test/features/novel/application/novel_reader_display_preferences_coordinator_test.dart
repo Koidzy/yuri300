@@ -2,8 +2,8 @@ import 'dart:async';
 
 import 'package:fake_async/fake_async.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/application/novel_reader_display_preferences_coordinator.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_preferences.dart';
+import 'package:yuri300/features/novel/application/novel_reader_display_preferences_coordinator.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_preferences.dart';
 
 void main() {
   test('previews leading and latest trailing values, debounces one save', () {

@@ -1,4 +1,4 @@
-import 'package:y300/features/comic/domain/models/comic_models.dart';
+import 'package:yuri300/features/comic/domain/models/comic_models.dart';
 
 /// 为无目录帖子自身承载的图片章节命名，包括单帖漫画和带历史章节链接的
 /// 连载章节帖。目录判定与链接合并由 ComicInitialEpisodeAssembler 负责。

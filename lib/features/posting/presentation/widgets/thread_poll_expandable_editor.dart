@@ -1,8 +1,8 @@
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 import 'package:flutter/material.dart';
-import 'package:y300/features/posting/domain/models/posting_models.dart';
-import 'package:y300/features/posting/presentation/widgets/thread_poll_editor.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/posting/domain/models/posting_models.dart';
+import 'package:yuri300/features/posting/presentation/widgets/thread_poll_editor.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 class ThreadPollExpandableEditor extends StatelessWidget {
   const ThreadPollExpandableEditor({

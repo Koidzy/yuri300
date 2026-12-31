@@ -70,7 +70,7 @@ String blogOperationCallback(
 }) {
   final editor =
       action == UserBlogAction.create || action == UserBlogAction.edit;
-  final handle = editor ? 'y300_blog_editor' : 'y300_blog_action';
+  final handle = editor ? 'yuri300_blog_editor' : 'yuri300_blog_action';
   final name = '${success ? 'succeedhandle' : 'errorhandle'}_$handle';
   final url =
       destination ??

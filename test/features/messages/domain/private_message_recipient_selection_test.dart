@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/messages/domain/private_message_recipient_selection.dart';
+import 'package:yuri300/features/messages/domain/private_message_recipient_selection.dart';
 
 void main() {
   test(

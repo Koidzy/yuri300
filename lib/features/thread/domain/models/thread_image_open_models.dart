@@ -1,5 +1,5 @@
-import 'package:y300/features/thread/domain/models/thread_image_layout_hint.dart';
-import 'package:y300/features/reader_shared/domain/continuous_image/continuous_image.dart';
+import 'package:yuri300/features/thread/domain/models/thread_image_layout_hint.dart';
+import 'package:yuri300/features/reader_shared/domain/continuous_image/continuous_image.dart';
 
 class ThreadPostImageGroup {
   const ThreadPostImageGroup({

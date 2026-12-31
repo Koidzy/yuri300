@@ -1,6 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/favorites/data/providers/favorite_directory_providers.dart';
+import 'package:yuri300/features/favorites/data/providers/favorite_directory_providers.dart';
 
 /// Applies the server-declared forum favorite action without duplicating the
 /// Discuz favorite endpoints in presentation code.

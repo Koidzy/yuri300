@@ -1,5 +1,5 @@
-import 'package:y300/core/network/yamibo_forum_client_provider.dart';
-import 'package:y300/features/thread/data/services/thread_detail_document_decoder.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_provider.dart';
+import 'package:yuri300/features/thread/data/services/thread_detail_document_decoder.dart';
 
 import '../../../test_support/utf8_test_fixture.dart';
 import 'novel_title_fixtures.dart';
@@ -12,7 +12,7 @@ final class NovelPaginationHtmlFixtureLoader {
   NovelPaginationHtmlFixtureLoader({ThreadDetailDocumentDecoder? decoder})
     : decoder =
           decoder ??
-          ThreadDetailDocumentDecoder(createY300ThreadDetailHtmlDecoder());
+          ThreadDetailDocumentDecoder(createYuri300ThreadDetailHtmlDecoder());
 
   final ThreadDetailDocumentDecoder decoder;
 

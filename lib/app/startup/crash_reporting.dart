@@ -3,7 +3,7 @@ import 'dart:io';
 
 import 'package:flutter/foundation.dart';
 import 'package:path_provider/path_provider.dart';
-import 'package:y300/app/startup/udp_log_broadcaster.dart';
+import 'package:yuri300/app/startup/udp_log_broadcaster.dart';
 
 /// 全局崩溃兜底 + 运行轨迹面包屑。
 ///

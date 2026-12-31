@@ -3,13 +3,13 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart' as p;
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/novel/data/repositories/sqflite_novel_source_metadata_repository.dart';
-import 'package:y300/features/novel/data/repositories/sqflite_novel_source_state_repository.dart';
-import 'package:y300/features/novel/data/services/default_novel_source_metadata_recovery_service.dart';
-import 'package:y300/features/novel/domain/models/novel_source_models.dart';
-import 'package:y300/features/novel/domain/models/novel_thread_models.dart';
-import 'package:y300/features/novel/domain/services/novel_source_metadata_parser.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/novel/data/repositories/sqflite_novel_source_metadata_repository.dart';
+import 'package:yuri300/features/novel/data/repositories/sqflite_novel_source_state_repository.dart';
+import 'package:yuri300/features/novel/data/services/default_novel_source_metadata_recovery_service.dart';
+import 'package:yuri300/features/novel/domain/models/novel_source_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_thread_models.dart';
+import 'package:yuri300/features/novel/domain/services/novel_source_metadata_parser.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 void main() {
@@ -20,7 +20,7 @@ void main() {
     'legacy recovery loads one version=4 first page and keeps rebuild state',
     () async {
       final temp = await Directory.systemTemp.createTemp(
-        'y300-novel-recovery-',
+        'yuri300-novel-recovery-',
       );
       final dbPath = p.join(temp.path, 'recovery.db');
       final db = await AppDatabase.open(databaseName: dbPath);

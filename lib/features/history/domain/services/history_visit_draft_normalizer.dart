@@ -1,6 +1,6 @@
 import 'package:characters/characters.dart';
-import 'package:y300/features/history/domain/models/blog_history_target.dart';
-import 'package:y300/features/history/domain/models/history_models.dart';
+import 'package:yuri300/features/history/domain/models/blog_history_target.dart';
+import 'package:yuri300/features/history/domain/models/history_models.dart';
 
 class HistoryVisitDraftNormalizer {
   const HistoryVisitDraftNormalizer({this.maxTitleCharacters = 200});

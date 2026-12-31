@@ -1,8 +1,8 @@
-import 'package:y300/core/config/app_config.dart';
-import 'package:y300/features/history/domain/models/history_models.dart';
+import 'package:yuri300/core/config/app_config.dart';
+import 'package:yuri300/features/history/domain/models/history_models.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/thread/domain/services/forum_post_image_source_collector.dart';
-import 'package:y300/features/thread/presentation/thread_detail_state.dart';
+import 'package:yuri300/features/thread/domain/services/forum_post_image_source_collector.dart';
+import 'package:yuri300/features/thread/presentation/thread_detail_state.dart';
 
 class ThreadHistoryVisitMapper {
   const ThreadHistoryVisitMapper({

@@ -1,8 +1,8 @@
-import 'package:y300/core/preferences/preference_keys.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
-import 'package:y300/features/novel/data/preferences/novel_interaction_preferences_legacy_source.dart';
-import 'package:y300/features/novel/domain/models/novel_interaction_models.dart';
-import 'package:y300/features/novel/domain/repositories/novel_interaction_preferences_repository.dart';
+import 'package:yuri300/core/preferences/preference_keys.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
+import 'package:yuri300/features/novel/data/preferences/novel_interaction_preferences_legacy_source.dart';
+import 'package:yuri300/features/novel/domain/models/novel_interaction_models.dart';
+import 'package:yuri300/features/novel/domain/repositories/novel_interaction_preferences_repository.dart';
 
 final class SharedPreferencesNovelInteractionPreferencesRepository
     implements NovelInteractionPreferencesRepository {

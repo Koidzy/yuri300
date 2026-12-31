@@ -1,8 +1,8 @@
 import 'package:flutter_quill/flutter_quill.dart';
 import 'package:flutter_quill/quill_delta.dart';
 import 'package:forum_markup_core/forum_markup_core.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_embeds.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_size_mapping.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_embeds.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_size_mapping.dart';
 
 const _attachGrammar = ComposerAttachBbCodeGrammar();
 const _collapseParser = ComposerCollapseDocumentParser();

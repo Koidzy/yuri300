@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/localization/app_locale_resolution.dart';
-import 'package:y300/app/settings/app_appearance_settings.dart';
+import 'package:yuri300/app/localization/app_locale_resolution.dart';
+import 'package:yuri300/app/settings/app_appearance_settings.dart';
 
 void main() {
   group('localeForAppLanguage', () {

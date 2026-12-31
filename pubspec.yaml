@@ -1,5 +1,5 @@
-name: y300
-description: "YYURI 三百 - 百合会论坛第三方客户端"
+name: yuri300
+description: "yuri300 - 百合会论坛第三方客户端"
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev

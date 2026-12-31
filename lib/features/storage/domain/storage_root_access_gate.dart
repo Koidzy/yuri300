@@ -1,4 +1,4 @@
-import 'package:y300/features/storage/domain/storage_root_migration.dart';
+import 'package:yuri300/features/storage/domain/storage_root_migration.dart';
 
 /// Coordinates process-wide access to the shared download storage root.
 ///

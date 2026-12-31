@@ -1,6 +1,6 @@
 // 移植自 300X-1.0.11 lib/features/library/data/chapter_content_selector.dart。
 // 原样保留 300X 的正文提取判据：按作者名收同作者续楼、权限壳拒绝、
-// substantiveQuote 过滤、单帖块范围切块。仅把包名 x300 改写为 y300 内相对路径。
+// substantiveQuote 过滤、单帖块范围切块。仅把包名 x300 改写为 yuri300 内相对路径。
 
 import 'x300_source_models.dart';
 

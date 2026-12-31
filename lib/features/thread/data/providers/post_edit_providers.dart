@@ -1,9 +1,9 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/core/network/yamibo_forum_client_provider.dart';
-import 'package:y300/features/thread/data/services/post_edit_contract_diagnostic_recorder.dart';
-import 'package:y300/features/thread/domain/models/post_edit_diagnostic_models.dart';
-import 'package:y300/features/thread/domain/models/post_edit_models.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_provider.dart';
+import 'package:yuri300/features/thread/data/services/post_edit_contract_diagnostic_recorder.dart';
+import 'package:yuri300/features/thread/domain/models/post_edit_diagnostic_models.dart';
+import 'package:yuri300/features/thread/domain/models/post_edit_models.dart';
 
 final postEditContractDiagnosticRecorderProvider =
     Provider<PostEditContractDiagnosticRecorder>((ref) {

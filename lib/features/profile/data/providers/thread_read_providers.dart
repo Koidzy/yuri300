@@ -1,8 +1,8 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/core/network/yamibo_forum_client_provider.dart';
-import 'package:y300/features/auth/application/verified_session_owner.dart';
-import 'package:y300/features/profile/presentation/threads/user_thread_controller.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_provider.dart';
+import 'package:yuri300/features/auth/application/verified_session_owner.dart';
+import 'package:yuri300/features/profile/presentation/threads/user_thread_controller.dart';
 
 final userThreadDirectoryRepositoryProvider =
     Provider<UserThreadDirectoryRepository>((ref) {

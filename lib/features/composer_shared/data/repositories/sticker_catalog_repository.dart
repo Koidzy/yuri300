@@ -1,7 +1,7 @@
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart'
     as forum;
-import 'package:y300/features/composer_shared/domain/models/sticker_models.dart';
-import 'package:y300/features/composer_shared/domain/services/sticker_image_resolver.dart';
+import 'package:yuri300/features/composer_shared/domain/models/sticker_models.dart';
+import 'package:yuri300/features/composer_shared/domain/services/sticker_image_resolver.dart';
 
 abstract class StickerCatalogRepository {
   Future<List<StickerGroup>> loadStickerGroups();

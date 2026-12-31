@@ -3,12 +3,12 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:html/parser.dart' as html_parser;
-import 'package:y300/app/theme/app_theme.dart';
-import 'package:y300/features/novel/data/models/novel_models.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_display_resolvers.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/app/theme/app_theme.dart';
+import 'package:yuri300/features/novel/data/models/novel_models.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_display_resolvers.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
 import 'forum_html_test_theme.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_detail_theme.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_detail_theme.dart';
 
 const _fixturePath =
     'test/features/thread/presentation/html_rendering/fixtures/'

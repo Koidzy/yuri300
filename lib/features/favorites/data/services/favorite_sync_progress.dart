@@ -1,5 +1,5 @@
 import 'package:flutter/foundation.dart';
-import 'package:y300/features/favorites/domain/services/favorite_parse_service.dart';
+import 'package:yuri300/features/favorites/domain/services/favorite_parse_service.dart';
 
 enum FavoriteSyncProgressPhase {
   idle,

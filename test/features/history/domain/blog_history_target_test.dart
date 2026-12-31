@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/history/domain/models/blog_history_target.dart';
-import 'package:y300/features/history/domain/models/history_models.dart';
+import 'package:yuri300/features/history/domain/models/blog_history_target.dart';
+import 'package:yuri300/features/history/domain/models/history_models.dart';
 
 void main() {
   test('normalizes and round-trips the owner and blog identities', () {

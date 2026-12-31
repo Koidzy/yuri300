@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/forum/domain/models/forum_webview_resource_diagnostic_models.dart';
-import 'package:y300/features/forum/domain/services/forum_webview_resource_classifier.dart';
+import 'package:yuri300/features/forum/domain/models/forum_webview_resource_diagnostic_models.dart';
+import 'package:yuri300/features/forum/domain/services/forum_webview_resource_classifier.dart';
 
 void main() {
   const classifier = DefaultForumWebViewResourceClassifier();

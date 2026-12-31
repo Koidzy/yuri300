@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:y300/features/cache/data/repositories/image_cache_repository.dart';
+import 'package:yuri300/features/cache/data/repositories/image_cache_repository.dart';
 
 /// Records LRU access without making a cache hit wait for SQLite writes.
 abstract interface class ImageCacheAccessRecorder {

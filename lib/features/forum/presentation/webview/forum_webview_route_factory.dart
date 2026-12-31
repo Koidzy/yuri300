@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/app/navigation/forum_link_routes.dart';
-import 'package:y300/features/forum/domain/services/yamibo_forum_link_resolver.dart';
-import 'package:y300/features/auth/application/verified_session_owner.dart';
-import 'package:y300/features/forum/presentation/webview/forum_webview_controller.dart';
-import 'package:y300/features/forum/presentation/webview/forum_webview_driver.dart';
-import 'package:y300/features/forum/presentation/webview/forum_webview_page.dart';
-import 'package:y300/features/forum/presentation/webview/forum_webview_account_guard.dart';
+import 'package:yuri300/app/navigation/forum_link_routes.dart';
+import 'package:yuri300/features/forum/domain/services/yamibo_forum_link_resolver.dart';
+import 'package:yuri300/features/auth/application/verified_session_owner.dart';
+import 'package:yuri300/features/forum/presentation/webview/forum_webview_controller.dart';
+import 'package:yuri300/features/forum/presentation/webview/forum_webview_driver.dart';
+import 'package:yuri300/features/forum/presentation/webview/forum_webview_page.dart';
+import 'package:yuri300/features/forum/presentation/webview/forum_webview_account_guard.dart';
 
 typedef ForumWebViewRouteFactory =
     Route<Object?> Function(ForumWebViewLaunchConfig config);

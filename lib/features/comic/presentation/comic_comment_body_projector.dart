@@ -1,7 +1,7 @@
 import 'package:html/dom.dart' as dom;
 import 'package:html/parser.dart' as html;
-import 'package:y300/core/network/site_url_resolver.dart';
-import 'package:y300/features/comic/presentation/comic_comment_content_projection.dart';
+import 'package:yuri300/core/network/site_url_resolver.dart';
+import 'package:yuri300/features/comic/presentation/comic_comment_content_projection.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 /// Removes reader images from a display copy, never from the source post.

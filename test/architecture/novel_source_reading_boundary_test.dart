@@ -42,9 +42,9 @@ void main() {
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'dart:ui';
-import 'package:y300/core/database/app_database.dart';
-import 'package:y300/features/novel/data/repositories/local_novel_repository.dart';
-import 'package:y300/features/novel/presentation/adapters/novel_source_reading_adapter.dart';
+import 'package:yuri300/core/database/app_database.dart';
+import 'package:yuri300/features/novel/data/repositories/local_novel_repository.dart';
+import 'package:yuri300/features/novel/presentation/adapters/novel_source_reading_adapter.dart';
 '''),
         hasLength(6),
       );
@@ -54,24 +54,24 @@ import 'package:y300/features/novel/presentation/adapters/novel_source_reading_a
   test('thread and novel producer communicate through domain contracts', () {
     expect(
       _violations('${_threadRoot}presentation/new_body.dart', '''
-import 'package:y300/features/novel/domain/models/novel_source_reading_context.dart';
-import 'package:y300/features/novel/presentation/adapters/novel_source_reading_adapter.dart';
+import 'package:yuri300/features/novel/domain/models/novel_source_reading_context.dart';
+import 'package:yuri300/features/novel/presentation/adapters/novel_source_reading_adapter.dart';
 import 'package:sqflite/sqflite.dart';
 '''),
       hasLength(3),
     );
     expect(
       _violations(_sourceAdapter, '''
-import 'package:y300/core/database/app_database.dart';
-import 'package:y300/features/novel/data/repositories/local_novel_repository.dart';
-import 'package:y300/features/thread/presentation/thread_detail_page.dart';
+import 'package:yuri300/core/database/app_database.dart';
+import 'package:yuri300/features/novel/data/repositories/local_novel_repository.dart';
+import 'package:yuri300/features/thread/presentation/thread_detail_page.dart';
 '''),
       hasLength(3),
     );
     expect(
       _violations(_sourceAdapter, '''
-import 'package:y300/features/novel/domain/repositories/novel_reading_state_repository.dart';
-import 'package:y300/features/thread/domain/contracts/thread_body_reading_observer.dart';
+import 'package:yuri300/features/novel/domain/repositories/novel_reading_state_repository.dart';
+import 'package:yuri300/features/thread/domain/contracts/thread_body_reading_observer.dart';
 '''),
       isEmpty,
     );

@@ -3,7 +3,7 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart' as p;
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-import 'package:y300/core/persistence/app_database.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
 
 void main() {
   sqfliteFfiInit();
@@ -13,7 +13,7 @@ void main() {
     'v42 singleton migration retains future metadata, old read evidence and recent pointer',
     () async {
       final directory = await Directory.systemTemp.createTemp(
-        'y300-novel-v43-',
+        'yuri300-novel-v43-',
       );
       final path = p.join(directory.path, 'old.db');
       Database? database;
@@ -121,7 +121,7 @@ void main() {
     'v40 upgrade preserves cache payloads and adds v41 metadata defaults',
     () async {
       final directory = await Directory.systemTemp.createTemp(
-        'y300-cache-v41-',
+        'yuri300-cache-v41-',
       );
       final databasePath = p.join(directory.path, AppDatabase.dbName);
       Database? database;
@@ -269,7 +269,7 @@ void main() {
     'v41 novel marks retain legacy rows and match fresh schema columns',
     () async {
       final directory = await Directory.systemTemp.createTemp(
-        'y300-novel-v42-',
+        'yuri300-novel-v42-',
       );
       final databasePath = p.join(directory.path, 'legacy.db');
       Database? database;

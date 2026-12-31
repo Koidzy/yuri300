@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_detail_entry_reveal.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_detail_widgets.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_detail_entry_reveal.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_detail_widgets.dart';
 
 import '../../../../test_support/localized_test_app.dart';
 

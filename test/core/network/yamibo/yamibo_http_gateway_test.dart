@@ -7,12 +7,12 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:logger/logger.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client.dart' as forum;
-import 'package:y300/core/network/browser_user_agents.dart';
-import 'package:y300/core/network/cookie_store.dart';
-import 'package:y300/core/network/waf/waf.dart';
-import 'package:y300/core/network/yamibo_forum_client_host_adapters.dart';
-import 'package:y300/core/network/yamibo/yamibo_http_gateway.dart';
-import 'package:y300/core/network/yamibo/yamibo_request_context.dart';
+import 'package:yuri300/core/network/browser_user_agents.dart';
+import 'package:yuri300/core/network/cookie_store.dart';
+import 'package:yuri300/core/network/waf/waf.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_host_adapters.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_http_gateway.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_request_context.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -130,7 +130,7 @@ void main() {
         ),
         siteUri: siteOrigin,
       );
-      final network = Y300ForumClientNetworkAdapter(
+      final network = Yuri300ForumClientNetworkAdapter(
         gateway: gateway,
         apiOrigin: siteOrigin.resolve('/api/mobile/index.php'),
         siteOrigin: siteOrigin,
@@ -610,7 +610,7 @@ void main() {
         logOutput: logOutput,
         wafChallengeRecoveryCoordinator: coordinator,
       );
-      final network = Y300ForumClientNetworkAdapter(
+      final network = Yuri300ForumClientNetworkAdapter(
         gateway: gateway,
         apiOrigin: Uri.parse('https://bbs.yamibo.com/api/mobile/index.php'),
         siteOrigin: Uri.parse('https://bbs.yamibo.com'),
@@ -705,7 +705,7 @@ void main() {
         ),
         _ScriptedResponse(textBody: 'unexpected redirected GET'),
       ]);
-      final network = Y300ForumClientNetworkAdapter(
+      final network = Yuri300ForumClientNetworkAdapter(
         gateway: _buildGateway(adapter: adapter),
         apiOrigin: Uri.parse('https://bbs.yamibo.com/api/mobile/index.php'),
         siteOrigin: Uri.parse('https://bbs.yamibo.com'),
@@ -1026,7 +1026,7 @@ void _wafHeaderTests() {
           cookieStore: store,
           wafChallengeRecoveryCoordinator: coordinator,
         );
-        final network = Y300ForumClientNetworkAdapter(
+        final network = Yuri300ForumClientNetworkAdapter(
           gateway: gateway,
           apiOrigin: uri,
           siteOrigin: uri,
@@ -1194,7 +1194,7 @@ void _wafHeaderTests() {
         bytesBody: [1],
       ),
     ]);
-    final network = Y300ForumClientNetworkAdapter(
+    final network = Yuri300ForumClientNetworkAdapter(
       gateway: _buildGateway(adapter: adapter),
       apiOrigin: uri,
       siteOrigin: uri,
@@ -1362,7 +1362,7 @@ void _signInRecoveryTests() {
           siteOrigin: siteOrigin,
           userAgent: 'test-agent',
         ),
-        network: Y300ForumClientNetworkAdapter(
+        network: Yuri300ForumClientNetworkAdapter(
           gateway: gateway,
           siteOrigin: siteOrigin,
           apiOrigin: siteOrigin.resolve('/api/mobile/index.php'),

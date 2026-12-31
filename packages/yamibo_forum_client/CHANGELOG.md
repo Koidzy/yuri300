@@ -149,7 +149,7 @@ and versions follow the policy in [VERSIONING.md](VERSIONING.md).
 
 - Independent source-neutral preparation and command contracts for thread
   creation, ordinary replies, and prepared post replies.
-- Discuz v4 adapters for current Y300 ordinary-thread, poll, tag, attachment,
+- Discuz v4 adapters for current Yuri300 ordinary-thread, poll, tag, attachment,
   signature, notification, and reply fields.
 - Minimum read-access submission in the inclusive `0..255` range, with
   optional v4 thread read-back evidence for non-zero values.
@@ -214,7 +214,7 @@ and versions follow the policy in [VERSIONING.md](VERSIONING.md).
 - Password login, authoritative session resolution, and standard logout
   contracts with a verified Discuz v4 adapter.
 - A Host Cookie port in the advanced builder and a canonical formhash provider
-  exposed by the client facade for commands still migrating from Y300.
+  exposed by the client facade for commands still migrating from Yuri300.
 
 ### Changed
 
@@ -240,7 +240,7 @@ and versions follow the policy in [VERSIONING.md](VERSIONING.md).
 ### Changed
 
 - The package is now documented as a third-party-readable client core rather
-  than a private Y300 implementation detail.
+  than a private Yuri300 implementation detail.
 - Public read contracts and Host ports have an explicit pre-1.0 compatibility
   policy.
 
@@ -248,5 +248,5 @@ and versions follow the policy in [VERSIONING.md](VERSIONING.md).
 
 ### Added
 
-- Initial extraction of Y300's source-neutral read contracts, HTML/Discuz
+- Initial extraction of Yuri300's source-neutral read contracts, HTML/Discuz
   adapters, standard source plan, cache codecs, and contract tests.

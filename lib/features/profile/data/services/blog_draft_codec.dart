@@ -1,5 +1,5 @@
 import 'dart:convert';
-import 'package:y300/features/profile/domain/models/blog_draft_snapshot.dart';
+import 'package:yuri300/features/profile/domain/models/blog_draft_snapshot.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 /// Explicit allowlist: passwords, tokens and local file paths cannot leak here.

@@ -1,13 +1,13 @@
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/favorites/data/providers/favorite_directory_providers.dart';
+import 'package:yuri300/features/favorites/data/providers/favorite_directory_providers.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/forum/domain/models/forum_webview_models.dart';
-import 'package:y300/features/forum/presentation/webview/forum_webview_controller.dart';
-import 'package:y300/features/tags/data/repositories/forum_tag_repository.dart';
-import 'package:y300/features/tags/data/providers/tag_providers.dart';
-import 'package:y300/features/tags/domain/forum_tag_lookup.dart';
-import 'package:y300/features/tags/domain/forum_tag_models.dart';
+import 'package:yuri300/features/forum/domain/models/forum_webview_models.dart';
+import 'package:yuri300/features/forum/presentation/webview/forum_webview_controller.dart';
+import 'package:yuri300/features/tags/data/repositories/forum_tag_repository.dart';
+import 'package:yuri300/features/tags/data/providers/tag_providers.dart';
+import 'package:yuri300/features/tags/domain/forum_tag_lookup.dart';
+import 'package:yuri300/features/tags/domain/forum_tag_models.dart';
 
 import '../../../support/favorite_command_test_support.dart';
 

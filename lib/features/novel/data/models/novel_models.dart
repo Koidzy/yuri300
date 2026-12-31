@@ -1,6 +1,6 @@
-export 'package:y300/features/novel/domain/models/novel_reading_progress.dart';
+export 'package:yuri300/features/novel/domain/models/novel_reading_progress.dart';
 
-export 'package:y300/features/novel/domain/models/novel_reader_preferences.dart';
+export 'package:yuri300/features/novel/domain/models/novel_reader_preferences.dart';
 
 class NovelItem {
   const NovelItem({

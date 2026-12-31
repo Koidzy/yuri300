@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:forum_content_renderer/forum_content_renderer.dart';
-import 'package:y300/features/fonts/fonts.dart';
+import 'package:yuri300/features/fonts/fonts.dart';
 
 import '../../domain/models/forum_html_reader_preferences.dart';
 import 'forum_html_style_policy.dart';

@@ -1,9 +1,9 @@
 import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/comic/domain/models/comic_comment_models.dart';
-import 'package:y300/features/comic/domain/services/comic_comment_loader.dart';
-import 'package:y300/features/comic/presentation/controllers/comic_comment_session_controller.dart';
+import 'package:yuri300/features/comic/domain/models/comic_comment_models.dart';
+import 'package:yuri300/features/comic/domain/services/comic_comment_loader.dart';
+import 'package:yuri300/features/comic/presentation/controllers/comic_comment_session_controller.dart';
 
 void main() {
   test(

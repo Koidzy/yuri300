@@ -97,7 +97,7 @@ final class CssInlineStyleDeclarationCodec {
     checked: false,
     lessSupport: false,
     useColors: false,
-    inputFile: 'y300-inline-style',
+    inputFile: 'yuri300-inline-style',
   );
 
   CssInlineStyleDeclarationList? tryParse(String style) {
@@ -116,7 +116,7 @@ final class CssInlineStyleDeclarationCodec {
     }
     final errors = <css_parser.Message>[];
     try {
-      final source = '.__y300_inline__ { $style }';
+      final source = '.__yuri300_inline__ { $style }';
       final sheet = css_parser.parse(
         _maskUnsupportedVarFunctions(source),
         errors: errors,

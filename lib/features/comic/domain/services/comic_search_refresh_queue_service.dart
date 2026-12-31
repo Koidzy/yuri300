@@ -1,13 +1,13 @@
 import 'dart:async';
 
 import 'package:flutter/foundation.dart';
-import 'package:y300/features/comic/domain/repositories/comic_search_refresh_queue_repository.dart';
+import 'package:yuri300/features/comic/domain/repositories/comic_search_refresh_queue_repository.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/comic/domain/services/comic_refresh_outcome_applier.dart';
-import 'package:y300/features/comic/domain/services/comic_search_refresh_queue_models.dart';
-import 'package:y300/features/comic/domain/services/comic_episode_refresh_service.dart';
-import 'package:y300/features/library_shared/domain/services/library_shelf_refresh_bus.dart';
-import 'package:y300/features/search/domain/services/forum_search_timing_policy.dart';
+import 'package:yuri300/features/comic/domain/services/comic_refresh_outcome_applier.dart';
+import 'package:yuri300/features/comic/domain/services/comic_search_refresh_queue_models.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_refresh_service.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_shelf_refresh_bus.dart';
+import 'package:yuri300/features/search/domain/services/forum_search_timing_policy.dart';
 
 class ComicSearchRefreshRetryPolicy {
   const ComicSearchRefreshRetryPolicy({

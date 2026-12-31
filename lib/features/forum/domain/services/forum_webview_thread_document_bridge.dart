@@ -1,8 +1,8 @@
 import 'dart:convert';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/forum/domain/models/forum_webview_models.dart';
-import 'package:y300/features/forum/domain/services/forum_webview_navigator.dart';
+import 'package:yuri300/features/forum/domain/models/forum_webview_models.dart';
+import 'package:yuri300/features/forum/domain/services/forum_webview_navigator.dart';
 
 final forumWebViewThreadDocumentBridgeProvider =
     Provider<ForumWebViewThreadDocumentBridge>((ref) {

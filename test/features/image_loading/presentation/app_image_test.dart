@@ -3,10 +3,10 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/image_loading/data/app_image_cache_manager.dart';
-import 'package:y300/features/image_loading/data/app_image_providers.dart';
-import 'package:y300/features/image_loading/domain/app_image_source.dart';
-import 'package:y300/features/image_loading/presentation/app_image.dart';
+import 'package:yuri300/features/image_loading/data/app_image_cache_manager.dart';
+import 'package:yuri300/features/image_loading/data/app_image_providers.dart';
+import 'package:yuri300/features/image_loading/domain/app_image_source.dart';
+import 'package:yuri300/features/image_loading/presentation/app_image.dart';
 
 import '../../../test_support/localized_test_app.dart';
 

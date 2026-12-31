@@ -2,12 +2,12 @@ import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/history/data/providers/history_providers.dart';
-import 'package:y300/features/history/domain/models/history_models.dart';
-import 'package:y300/features/history/domain/repositories/history_repository.dart';
-import 'package:y300/features/history/domain/services/history_use_cases.dart';
-import 'package:y300/features/history/presentation/history_text_resolver.dart';
-import 'package:y300/features/history/presentation/models/history_view_state.dart';
+import 'package:yuri300/features/history/data/providers/history_providers.dart';
+import 'package:yuri300/features/history/domain/models/history_models.dart';
+import 'package:yuri300/features/history/domain/repositories/history_repository.dart';
+import 'package:yuri300/features/history/domain/services/history_use_cases.dart';
+import 'package:yuri300/features/history/presentation/history_text_resolver.dart';
+import 'package:yuri300/features/history/presentation/models/history_view_state.dart';
 
 final historyControllerProvider = Provider<HistoryController>((ref) {
   final controller = HistoryController(

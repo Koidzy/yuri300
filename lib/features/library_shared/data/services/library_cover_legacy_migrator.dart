@@ -3,11 +3,11 @@ import 'dart:io' as io;
 import 'package:crypto/crypto.dart';
 
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/features/cache/data/repositories/image_cache_repository.dart';
-import 'package:y300/features/cache/domain/models/image_cache_keys.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/library_shared/data/services/library_cover_store.dart';
-import 'package:y300/features/library_shared/domain/models/library_cover_asset.dart';
+import 'package:yuri300/features/cache/data/repositories/image_cache_repository.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_keys.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_store.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_cover_asset.dart';
 
 class LibraryCoverLegacyMigrator {
   const LibraryCoverLegacyMigrator({

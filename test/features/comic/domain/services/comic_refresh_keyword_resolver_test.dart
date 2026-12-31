@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/comic/domain/services/comic_episode_refresh_service.dart';
-import 'package:y300/features/comic/domain/services/comic_reader_feature_flags.dart';
-import 'package:y300/features/comic/domain/services/comic_refresh_keyword_resolver.dart';
-import 'package:y300/features/comic/domain/services/comic_subject_parser.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_refresh_service.dart';
+import 'package:yuri300/features/comic/domain/services/comic_reader_feature_flags.dart';
+import 'package:yuri300/features/comic/domain/services/comic_refresh_keyword_resolver.dart';
+import 'package:yuri300/features/comic/domain/services/comic_subject_parser.dart';
 
 void main() {
   group('DefaultComicRefreshKeywordResolver phase 1 baseline', () {

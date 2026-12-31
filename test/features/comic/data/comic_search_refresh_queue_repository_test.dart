@@ -1,9 +1,9 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/comic/data/repositories/local_comic_search_refresh_queue_repository.dart';
-import 'package:y300/features/comic/domain/services/comic_search_refresh_queue_models.dart';
-import 'package:y300/features/comic/domain/services/comic_episode_refresh_service.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/comic/data/repositories/local_comic_search_refresh_queue_repository.dart';
+import 'package:yuri300/features/comic/domain/services/comic_search_refresh_queue_models.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_refresh_service.dart';
 
 void main() {
   sqfliteFfiInit();

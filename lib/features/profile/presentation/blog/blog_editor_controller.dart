@@ -1,5 +1,5 @@
 import 'package:flutter/foundation.dart';
-import 'package:y300/features/profile/presentation/blog/blog_editor_state.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_editor_state.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 /// One transient publishing/editing session, with no persisted draft or ticket.

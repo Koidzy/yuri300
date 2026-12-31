@@ -2,13 +2,13 @@ import 'dart:async';
 
 import 'package:content_title_core/content_title_core.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/data/services/default_novel_chapter_sync_service.dart';
-import 'package:y300/features/novel/domain/models/novel_chapter_sync_models.dart';
-import 'package:y300/features/novel/domain/models/novel_source_models.dart';
-import 'package:y300/features/novel/domain/models/novel_thread_models.dart';
-import 'package:y300/features/novel/domain/repositories/novel_chapter_sync_repository.dart';
-import 'package:y300/features/novel/domain/repositories/novel_source_state_repository.dart';
-import 'package:y300/features/novel/domain/services/novel_sync_request_governor.dart';
+import 'package:yuri300/features/novel/data/services/default_novel_chapter_sync_service.dart';
+import 'package:yuri300/features/novel/domain/models/novel_chapter_sync_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_source_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_thread_models.dart';
+import 'package:yuri300/features/novel/domain/repositories/novel_chapter_sync_repository.dart';
+import 'package:yuri300/features/novel/domain/repositories/novel_source_state_repository.dart';
+import 'package:yuri300/features/novel/domain/services/novel_sync_request_governor.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 import '../test_support/novel_fake_episode_composer.dart';

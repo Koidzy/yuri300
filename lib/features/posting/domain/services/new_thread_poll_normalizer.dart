@@ -1,4 +1,4 @@
-import 'package:y300/features/posting/domain/models/posting_models.dart';
+import 'package:yuri300/features/posting/domain/models/posting_models.dart';
 
 /// 把用户态投票草稿规整成可以直接进入提交载荷的形态。
 ///

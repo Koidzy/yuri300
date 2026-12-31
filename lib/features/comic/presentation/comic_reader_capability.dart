@@ -1,22 +1,22 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
-import 'package:y300/features/cache/domain/models/image_cache_keys.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/presentation/widgets/image_retry_placeholder.dart';
-import 'package:y300/features/comic/domain/models/comic_detail_models.dart';
-import 'package:y300/features/comic/domain/services/comic_episode_sequence.dart';
-import 'package:y300/features/comic/presentation/comic_text_resolver.dart';
-import 'package:y300/features/comic/presentation/controllers/comic_reader_controller.dart';
-import 'package:y300/features/comic/presentation/services/comic_reader_continuous_image_adapter.dart';
-import 'package:y300/features/library_shared/presentation/reader/reader.dart';
-import 'package:y300/features/reader_shared/domain/continuous_image/continuous_image.dart';
-import 'package:y300/features/reader_shared/domain/export/reader_image_export.dart';
-import 'package:y300/features/reader_shared/domain/image_session/reader_image_session.dart';
-import 'package:y300/features/reader_shared/domain/reader_preferences/reader_preferences.dart';
-import 'package:y300/features/reader_shared/presentation/engine/engine.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_keys.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/presentation/widgets/image_retry_placeholder.dart';
+import 'package:yuri300/features/comic/domain/models/comic_detail_models.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_sequence.dart';
+import 'package:yuri300/features/comic/presentation/comic_text_resolver.dart';
+import 'package:yuri300/features/comic/presentation/controllers/comic_reader_controller.dart';
+import 'package:yuri300/features/comic/presentation/services/comic_reader_continuous_image_adapter.dart';
+import 'package:yuri300/features/library_shared/presentation/reader/reader.dart';
+import 'package:yuri300/features/reader_shared/domain/continuous_image/continuous_image.dart';
+import 'package:yuri300/features/reader_shared/domain/export/reader_image_export.dart';
+import 'package:yuri300/features/reader_shared/domain/image_session/reader_image_session.dart';
+import 'package:yuri300/features/reader_shared/domain/reader_preferences/reader_preferences.dart';
+import 'package:yuri300/features/reader_shared/presentation/engine/engine.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 /// 漫画阅读器的"专属能力"实现。
 ///
@@ -181,7 +181,7 @@ class ComicReaderCapability extends ReaderCapability {
     return ReaderImageExportMetadata(
       baseName:
           '${viewState.comicTitle}-${viewState.episodeTitle}-${item.index + 1}',
-      albumName: 'Y300',
+      albumName: 'Yuri300',
     );
   }
 

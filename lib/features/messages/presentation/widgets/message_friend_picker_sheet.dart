@@ -4,12 +4,12 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/messages/domain/private_message_recipient_selection.dart';
-import 'package:y300/features/messages/presentation/message_feed_providers.dart';
-import 'package:y300/features/messages/presentation/message_friend_directory_controller.dart';
-import 'package:y300/features/messages/presentation/widgets/message_avatar.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/messages/domain/private_message_recipient_selection.dart';
+import 'package:yuri300/features/messages/presentation/message_feed_providers.dart';
+import 'package:yuri300/features/messages/presentation/message_friend_directory_controller.dart';
+import 'package:yuri300/features/messages/presentation/widgets/message_avatar.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 /// The caller disposes [controller] when this sheet closes. Selection belongs
 /// to the compose route, so closing or filtering never discards recipients.
@@ -114,7 +114,7 @@ class _MessageFriendPickerSheetState
       // Do not paint the previous owner's names during the closing frame.
       return const SizedBox.shrink();
     }
-    final palette = Theme.of(context).y300NativeContent;
+    final palette = Theme.of(context).yuri300NativeContent;
     final l10n = AppLocalizations.of(context);
     final media = MediaQuery.of(context);
     return LayoutBuilder(
@@ -313,7 +313,7 @@ class _MessageFriendPickerSheetState
   }
 
   Widget _emptyStatus(BuildContext context, MessageFriendDirectoryState state) {
-    final palette = Theme.of(context).y300NativeContent;
+    final palette = Theme.of(context).yuri300NativeContent;
     final l10n = AppLocalizations.of(context);
     return ConstrainedBox(
       constraints: const BoxConstraints(minHeight: 124),
@@ -361,7 +361,7 @@ class _MessageFriendPickerSheetState
 
   Widget _searchField(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final palette = Theme.of(context).y300NativeContent;
+    final palette = Theme.of(context).yuri300NativeContent;
     final error = switch (_recipientNotice) {
       AddPrivateMessageRecipientResult.invalid => l10n.messageRecipientInvalid,
       AddPrivateMessageRecipientResult.full =>

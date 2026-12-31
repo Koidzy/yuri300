@@ -1,8 +1,8 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/identity_text_converter.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/opencc_text_converter.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_converter.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/identity_text_converter.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/opencc_text_converter.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_converter.dart';
 
 /// Returns a [TextConverter] for the given [mode].
 ///

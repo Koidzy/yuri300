@@ -1,10 +1,10 @@
 import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/app/startup/udp_log_broadcaster.dart';
-import 'package:y300/core/network/yamibo_forum_client_provider.dart';
-import 'package:y300/features/forum/data/providers/forum_display_repository_providers.dart';
-import 'package:y300/features/updates/domain/updates_feed_models.dart';
+import 'package:yuri300/app/startup/udp_log_broadcaster.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_provider.dart';
+import 'package:yuri300/features/forum/data/providers/forum_display_repository_providers.dart';
+import 'package:yuri300/features/updates/domain/updates_feed_models.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 final updatesFeedControllerProvider = AsyncNotifierProvider.autoDispose
@@ -181,7 +181,7 @@ class UpdatesFeedController extends AsyncNotifier<UpdatesFeedSnapshot> {
   }
 
   Future<UpdatesFeedSnapshot> _loadPages({
-    required Y300ForumSourceScope scope,
+    required Yuri300ForumSourceScope scope,
     required ForumDisplayRepository repository,
     required UpdatesFeedSnapshot? previous,
     required UpdatesFeedSort sort,
@@ -299,7 +299,7 @@ class UpdatesFeedController extends AsyncNotifier<UpdatesFeedSnapshot> {
     );
   }
 
-  bool _isCurrent(Y300ForumSourceScope scope, int generation) =>
+  bool _isCurrent(Yuri300ForumSourceScope scope, int generation) =>
       ref.mounted && scope.isCurrent && generation == _requestGeneration;
 
   static String _selectionKey(
@@ -318,7 +318,7 @@ class UpdatesFeedController extends AsyncNotifier<UpdatesFeedSnapshot> {
     return snapshot;
   }
 
-  void _ensureCurrent(Y300ForumSourceScope scope) {
+  void _ensureCurrent(Yuri300ForumSourceScope scope) {
     if (!ref.mounted || !scope.isCurrent) {
       throw StateError('forum_source_scope_expired');
     }

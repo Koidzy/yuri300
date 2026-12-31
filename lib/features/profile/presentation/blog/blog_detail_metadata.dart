@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
 
 class BlogDetailMetadata extends StatelessWidget {
   const BlogDetailMetadata({
@@ -15,7 +15,7 @@ class BlogDetailMetadata extends StatelessWidget {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final dateStyle = theme.textTheme.labelSmall?.copyWith(
-      color: theme.y300NativeContent.soft,
+      color: theme.yuri300NativeContent.soft,
       height: 1.1,
     );
     return Wrap(
@@ -62,7 +62,7 @@ class BlogDetailCategoryLink extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final color = theme.y300NativeContent.accent;
+    final color = theme.yuri300NativeContent.accent;
     return Tooltip(
       message: label,
       child: InkWell(

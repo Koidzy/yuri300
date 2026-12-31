@@ -1,9 +1,9 @@
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_attach_bbcode_service.dart';
-import 'package:y300/features/posting/domain/models/posting_models.dart';
-import 'package:y300/features/posting/domain/services/new_thread_poll_normalizer.dart';
-import 'package:y300/features/posting/domain/services/new_thread_tags_normalizer.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_attach_bbcode_service.dart';
+import 'package:yuri300/features/posting/domain/models/posting_models.dart';
+import 'package:yuri300/features/posting/domain/services/new_thread_poll_normalizer.dart';
+import 'package:yuri300/features/posting/domain/services/new_thread_tags_normalizer.dart';
 
 class ThreadCreationDraftInput {
   const ThreadCreationDraftInput({

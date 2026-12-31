@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/comic/domain/services/comic_post_parsing_engine.dart';
+import 'package:yuri300/features/comic/domain/services/comic_post_parsing_engine.dart';
 
 import 'deathpair_discovery_fixture.dart';
 import 'magical_girl_discovery_fixture.dart';

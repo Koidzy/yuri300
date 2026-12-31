@@ -3,10 +3,10 @@ import 'dart:async';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:y300/app/navigation/main_navigation_settings.dart';
-import 'package:y300/app/navigation/main_navigation_settings_controller.dart';
-import 'package:y300/app/navigation/main_navigation_settings_repository.dart';
-import 'package:y300/app/navigation/main_navigation_settings_snapshot_codec.dart';
+import 'package:yuri300/app/navigation/main_navigation_settings.dart';
+import 'package:yuri300/app/navigation/main_navigation_settings_controller.dart';
+import 'package:yuri300/app/navigation/main_navigation_settings_repository.dart';
+import 'package:yuri300/app/navigation/main_navigation_settings_snapshot_codec.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

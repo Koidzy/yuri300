@@ -1,8 +1,8 @@
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart'
     as forum;
-import 'package:y300/core/network/api_result.dart';
-import 'package:y300/features/thread/domain/repositories/thread_post_locator.dart';
-export 'package:y300/features/thread/domain/repositories/thread_post_locator.dart';
+import 'package:yuri300/core/network/api_result.dart';
+import 'package:yuri300/features/thread/domain/repositories/thread_post_locator.dart';
+export 'package:yuri300/features/thread/domain/repositories/thread_post_locator.dart';
 
 /// Compatibility projection for existing App routing consumers.
 final class PackageThreadPostLocator implements ThreadPostLocator {

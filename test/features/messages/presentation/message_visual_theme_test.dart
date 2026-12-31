@@ -10,27 +10,27 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_quill/flutter_quill.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/app/theme/app_theme.dart';
-import 'package:y300/app/theme/app_theme_family.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
-import 'package:y300/features/messages/application/message_attention_providers.dart';
-import 'package:y300/features/messages/data/message_repository_provider.dart';
-import 'package:y300/features/messages/data/private_message_compose_repository_provider.dart';
-import 'package:y300/features/messages/domain/private_message_compose_repository.dart';
-import 'package:y300/features/messages/presentation/message_center_page.dart';
-import 'package:y300/features/messages/presentation/message_feed_providers.dart';
-import 'package:y300/features/messages/presentation/new_private_message_page.dart';
-import 'package:y300/features/messages/presentation/widgets/message_friend_picker_sheet.dart';
-import 'package:y300/features/messages/presentation/private_conversation_page.dart';
-import 'package:y300/features/messages/presentation/widgets/message_read_status.dart';
-import 'package:y300/features/messages/presentation/widgets/message_surface.dart';
-import 'package:y300/features/messages/presentation/widgets/message_avatar.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/widgets/forum_native_surface.dart';
-import 'package:y300/shared/widgets/forum_cached_avatar.dart';
-import 'package:y300/shared/widgets/native_primary_tab_bar.dart';
+import 'package:yuri300/app/theme/app_theme.dart';
+import 'package:yuri300/app/theme/app_theme_family.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart';
+import 'package:yuri300/features/messages/application/message_attention_providers.dart';
+import 'package:yuri300/features/messages/data/message_repository_provider.dart';
+import 'package:yuri300/features/messages/data/private_message_compose_repository_provider.dart';
+import 'package:yuri300/features/messages/domain/private_message_compose_repository.dart';
+import 'package:yuri300/features/messages/presentation/message_center_page.dart';
+import 'package:yuri300/features/messages/presentation/message_feed_providers.dart';
+import 'package:yuri300/features/messages/presentation/new_private_message_page.dart';
+import 'package:yuri300/features/messages/presentation/widgets/message_friend_picker_sheet.dart';
+import 'package:yuri300/features/messages/presentation/private_conversation_page.dart';
+import 'package:yuri300/features/messages/presentation/widgets/message_read_status.dart';
+import 'package:yuri300/features/messages/presentation/widgets/message_surface.dart';
+import 'package:yuri300/features/messages/presentation/widgets/message_avatar.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/widgets/forum_native_surface.dart';
+import 'package:yuri300/shared/widgets/forum_cached_avatar.dart';
+import 'package:yuri300/shared/widgets/native_primary_tab_bar.dart';
 
 import '../../../test_support/localized_test_app.dart';
 import '../support/message_test_repository.dart';
@@ -76,7 +76,7 @@ void main() {
         '${family.name} ${brightness.name} uses native message surfaces throughout',
         (tester) async {
           final theme = AppTheme.build(family: family, brightness: brightness);
-          final palette = theme.y300NativeContent;
+          final palette = theme.yuri300NativeContent;
           final harness = _Harness(tester, theme);
           await harness.size(const Size(390, 844));
           await harness.show(_center());
@@ -488,7 +488,7 @@ void main() {
     'loading, failure, empty and logged-out states use native surfaces',
     (tester) async {
       final theme = AppTheme.light();
-      final palette = theme.y300NativeContent;
+      final palette = theme.yuri300NativeContent;
       final harness = _Harness(tester, theme);
       await harness.size(const Size(390, 844));
       await harness.show(_center());
@@ -729,7 +729,7 @@ void _expectSurfaces(WidgetTester tester, ThemeData theme) {
     expect(box.borderRadius, const BorderRadius.all(Radius.circular(12)));
     expect(
       box.boxShadow,
-      ForumNativeSurfaceShadows.card(theme.y300NativeContent.stateLayer),
+      ForumNativeSurfaceShadows.card(theme.yuri300NativeContent.stateLayer),
     );
     final material = tester.widget<Material>(
       find.descendant(of: finder, matching: find.byType(Material)).first,
@@ -749,7 +749,7 @@ void _expectInputTheme(
   final field = tester.widget<QuillEditor>(input);
   expect(
     field.config.customStyles!.paragraph!.style.color,
-    theme.y300NativeContent.body,
+    theme.yuri300NativeContent.body,
   );
   final surface = find
       .ancestor(of: input, matching: find.byType(InputDecorator))
@@ -844,7 +844,7 @@ void _expectInputTheme(
   final background = sendWidget.style?.backgroundColor?.resolve({});
   expect(
     background,
-    composeDock ? theme.y300NativeContent.accent : Colors.transparent,
+    composeDock ? theme.yuri300NativeContent.accent : Colors.transparent,
   );
   if (sendWidget.onPressed != null) {
     final iconFinder = find.descendant(of: send, matching: find.byType(Icon));
@@ -852,8 +852,8 @@ void _expectInputTheme(
     expect(
       icon.color ?? IconTheme.of(tester.element(iconFinder)).color,
       composeDock
-          ? theme.y300NativeContent.onAccent
-          : theme.y300NativeContent.accent,
+          ? theme.yuri300NativeContent.onAccent
+          : theme.yuri300NativeContent.accent,
     );
   }
 }

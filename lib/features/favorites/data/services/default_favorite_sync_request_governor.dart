@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:y300/features/favorites/domain/services/favorite_sync_request_governor.dart';
+import 'package:yuri300/features/favorites/domain/services/favorite_sync_request_governor.dart';
 
 /// Slot-based pacing governor.
 ///

@@ -3,30 +3,30 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/app/navigation/main_navigation_settings.dart';
-import 'package:y300/app/navigation/main_navigation_settings_controller.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/core/config/app_config.dart';
-import 'package:y300/features/auth/application/auth_session_controller.dart';
-import 'package:y300/features/auth/presentation/login_webview_page.dart';
-import 'package:y300/features/forum/presentation/forum_home_controller.dart';
-import 'package:y300/features/forum/presentation/webview/forum_webview_driver.dart';
-import 'package:y300/features/forum/presentation/webview/forum_webview_route_factory.dart';
-import 'package:y300/features/messages/application/message_attention_providers.dart';
-import 'package:y300/features/messages/presentation/widgets/message_attention_icon.dart';
-import 'package:y300/features/more/presentation/data_storage_sheet.dart';
-import 'package:y300/features/more/presentation/more_debug_tools.dart';
-import 'package:y300/features/more/presentation/more_profile_identity_section.dart';
-import 'package:y300/features/more/presentation/navigation_management_page.dart';
-import 'package:y300/features/profile/presentation/current_account_summary_controller.dart';
-import 'package:y300/features/profile/presentation/current_account_avatar_controller.dart';
-import 'package:y300/features/profile/presentation/user_profile_controller.dart';
-import 'package:y300/features/auth/application/verified_session_owner.dart';
-import 'package:y300/features/profile/presentation/profile_action_navigation.dart';
-import 'package:y300/features/profile/presentation/widgets/profile_content.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/services/localized_error_summary.dart';
-import 'package:y300/shared/widgets/glass_surface.dart';
+import 'package:yuri300/app/navigation/main_navigation_settings.dart';
+import 'package:yuri300/app/navigation/main_navigation_settings_controller.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/core/config/app_config.dart';
+import 'package:yuri300/features/auth/application/auth_session_controller.dart';
+import 'package:yuri300/features/auth/presentation/login_webview_page.dart';
+import 'package:yuri300/features/forum/presentation/forum_home_controller.dart';
+import 'package:yuri300/features/forum/presentation/webview/forum_webview_driver.dart';
+import 'package:yuri300/features/forum/presentation/webview/forum_webview_route_factory.dart';
+import 'package:yuri300/features/messages/application/message_attention_providers.dart';
+import 'package:yuri300/features/messages/presentation/widgets/message_attention_icon.dart';
+import 'package:yuri300/features/more/presentation/data_storage_sheet.dart';
+import 'package:yuri300/features/more/presentation/more_debug_tools.dart';
+import 'package:yuri300/features/more/presentation/more_profile_identity_section.dart';
+import 'package:yuri300/features/more/presentation/navigation_management_page.dart';
+import 'package:yuri300/features/profile/presentation/current_account_summary_controller.dart';
+import 'package:yuri300/features/profile/presentation/current_account_avatar_controller.dart';
+import 'package:yuri300/features/profile/presentation/user_profile_controller.dart';
+import 'package:yuri300/features/auth/application/verified_session_owner.dart';
+import 'package:yuri300/features/profile/presentation/profile_action_navigation.dart';
+import 'package:yuri300/features/profile/presentation/widgets/profile_content.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/services/localized_error_summary.dart';
+import 'package:yuri300/shared/widgets/glass_surface.dart';
 
 class MorePage extends ConsumerStatefulWidget {
   const MorePage({super.key});
@@ -539,7 +539,7 @@ class _MoreSectionTitle extends StatelessWidget {
           Text(
             title,
             style: Theme.of(context).textTheme.titleSmall?.copyWith(
-              color: Theme.of(context).y300NativeContent.itemTitle,
+              color: Theme.of(context).yuri300NativeContent.itemTitle,
               fontWeight: FontWeight.w700,
               letterSpacing: 0.4,
             ),

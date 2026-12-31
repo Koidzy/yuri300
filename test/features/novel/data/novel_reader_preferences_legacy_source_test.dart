@@ -3,10 +3,10 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart' as p;
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/novel/data/preferences/novel_reader_preferences_legacy_source.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_preferences.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_spacing.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/novel/data/preferences/novel_reader_preferences_legacy_source.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_preferences.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_spacing.dart';
 
 void main() {
   sqfliteFfiInit();
@@ -18,7 +18,7 @@ void main() {
   late SqliteNovelReaderPreferencesLegacySource source;
 
   setUp(() async {
-    temp = await Directory.systemTemp.createTemp('y300-novel-reader-legacy-');
+    temp = await Directory.systemTemp.createTemp('yuri300-novel-reader-legacy-');
     dbPath = p.join(temp.path, 'reader.db');
     db = await AppDatabase.open(databaseName: dbPath);
     source = SqliteNovelReaderPreferencesLegacySource(

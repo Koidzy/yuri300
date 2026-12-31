@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_quill/flutter_quill.dart';
-import 'package:y300/features/composer_shared/domain/models/sticker_models.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_embeds.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_sticker_image.dart';
+import 'package:yuri300/features/composer_shared/domain/models/sticker_models.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_embeds.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_sticker_image.dart';
 
 class ComposerQuillStickerEmbedBuilder extends EmbedBuilder {
   const ComposerQuillStickerEmbedBuilder({

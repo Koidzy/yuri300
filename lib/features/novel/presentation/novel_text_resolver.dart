@@ -1,13 +1,13 @@
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/presentation/services/library_error_summary.dart';
-import 'package:y300/features/library_shared/presentation/services/library_title_fallback_policy.dart';
-import 'package:y300/features/novel/data/models/novel_models.dart';
-import 'package:y300/features/novel/domain/models/novel_chapter_sync_models.dart';
-import 'package:y300/features/novel/domain/models/novel_interaction_models.dart';
-import 'package:y300/features/novel/presentation/controllers/novel_chapter_hydration_controller.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_chapter_turn.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_bootstrap_service.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/presentation/services/library_error_summary.dart';
+import 'package:yuri300/features/library_shared/presentation/services/library_title_fallback_policy.dart';
+import 'package:yuri300/features/novel/data/models/novel_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_chapter_sync_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_interaction_models.dart';
+import 'package:yuri300/features/novel/presentation/controllers/novel_chapter_hydration_controller.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_chapter_turn.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_bootstrap_service.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 abstract final class NovelTextResolver {
   static String workTitle(

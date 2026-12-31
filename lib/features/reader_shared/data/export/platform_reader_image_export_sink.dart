@@ -1,6 +1,6 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
-import 'package:y300/features/reader_shared/domain/export/reader_image_export.dart';
+import 'package:yuri300/features/reader_shared/domain/export/reader_image_export.dart';
 
 class MethodChannelReaderImageExportSink implements ReaderImageExportSink {
   MethodChannelReaderImageExportSink({
@@ -9,7 +9,7 @@ class MethodChannelReaderImageExportSink implements ReaderImageExportSink {
   }) : _channel = channel;
 
   static const MethodChannel _defaultChannel = MethodChannel(
-    'com.adws.y300/reader_image_export',
+    'com.adws.yuri300/reader_image_export',
   );
 
   final ReaderImageExportPlatform platform;

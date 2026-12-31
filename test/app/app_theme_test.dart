@@ -4,19 +4,19 @@ import 'package:flutter/material.dart';
 import 'package:flutter_quill/flutter_quill.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/settings/app_appearance_controller.dart';
-import 'package:y300/app/settings/app_appearance_settings.dart';
-import 'package:y300/app/settings/app_appearance_settings_repository.dart';
-import 'package:y300/app/localization/app_locale_resolution.dart';
-import 'package:y300/app/theme/app_theme.dart';
-import 'package:y300/app/theme/app_theme_family.dart';
-import 'package:y300/app/theme/app_theme_palette.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/app/theme/app_theme_tokens.dart';
-import 'package:y300/app/y300_app.dart';
-import 'package:y300/features/forum/presentation/widgets/forum_display_theme.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_detail_theme.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/app/settings/app_appearance_controller.dart';
+import 'package:yuri300/app/settings/app_appearance_settings.dart';
+import 'package:yuri300/app/settings/app_appearance_settings_repository.dart';
+import 'package:yuri300/app/localization/app_locale_resolution.dart';
+import 'package:yuri300/app/theme/app_theme.dart';
+import 'package:yuri300/app/theme/app_theme_family.dart';
+import 'package:yuri300/app/theme/app_theme_palette.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/app/theme/app_theme_tokens.dart';
+import 'package:yuri300/app/yuri300_app.dart';
+import 'package:yuri300/features/forum/presentation/widgets/forum_display_theme.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_detail_theme.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 void main() {
   test(
@@ -41,7 +41,7 @@ void main() {
       );
       _expectColorSchemeMatchesPalette(theme.colorScheme, palette);
       _expectComponentThemesMatchScheme(theme);
-      expect(theme.extension<Y300ThemeExtension>(), isNotNull);
+      expect(theme.extension<Yuri300ThemeExtension>(), isNotNull);
     },
   );
 
@@ -74,12 +74,12 @@ void main() {
     _expectColorSchemeMatchesPalette(theme.colorScheme, palette);
     _expectComponentThemesMatchScheme(theme);
     expect(theme.colorScheme.surfaceContainer, isNot(Colors.white));
-    expect(theme.extension<Y300ThemeExtension>(), isNotNull);
+    expect(theme.extension<Yuri300ThemeExtension>(), isNotNull);
   });
 
   test('warm paper native semantic colors preserve the legacy light UI', () {
     final native = AppTheme.light()
-        .extension<Y300ThemeExtension>()!
+        .extension<Yuri300ThemeExtension>()!
         .nativeContent;
 
     expect(native.supportingText, const Color(0xFF6F5B46));
@@ -196,9 +196,9 @@ void main() {
     },
   );
 
-  test('Y300ThemeExtension copyWith and lerp preserve semantic colors', () {
-    final light = Y300ThemeExtension.light(AppThemePalette.light());
-    final dark = Y300ThemeExtension.dark(AppThemePalette.dark());
+  test('Yuri300ThemeExtension copyWith and lerp preserve semantic colors', () {
+    final light = Yuri300ThemeExtension.light(AppThemePalette.light());
+    final dark = Yuri300ThemeExtension.dark(AppThemePalette.dark());
     const replacement = Color(0xFF123456);
 
     final copied = light.copyWith(readerProgressTrackBackground: replacement);
@@ -216,10 +216,10 @@ void main() {
   });
 
   test(
-    'Y300ThemeExtension exposes shelf semantic colors for light and dark themes',
+    'Yuri300ThemeExtension exposes shelf semantic colors for light and dark themes',
     () {
-      final light = Y300ThemeExtension.light(AppThemePalette.light());
-      final dark = Y300ThemeExtension.dark(AppThemePalette.dark());
+      final light = Yuri300ThemeExtension.light(AppThemePalette.light());
+      final dark = Yuri300ThemeExtension.dark(AppThemePalette.dark());
 
       expect(light.shelfCategoryBarBackground, isNot(Colors.transparent));
       expect(light.shelfCategorySelectedBackground, isNot(Colors.transparent));
@@ -229,7 +229,7 @@ void main() {
     },
   );
 
-  testWidgets('Y300App wires AppTheme into MaterialApp with saved theme mode', (
+  testWidgets('Yuri300App wires AppTheme into MaterialApp with saved theme mode', (
     tester,
   ) async {
     await tester.pumpWidget(
@@ -244,7 +244,7 @@ void main() {
             ),
           ),
         ],
-        child: const Y300App(
+        child: const Yuri300App(
           home: SizedBox.shrink(),
         ),
       ),
@@ -277,10 +277,10 @@ void main() {
       const Color(0xFFE4EAF2),
     );
     expect(materialApp.darkTheme!.colorScheme.brightness, Brightness.dark);
-    expect(materialApp.darkTheme!.extension<Y300ThemeExtension>(), isNotNull);
+    expect(materialApp.darkTheme!.extension<Yuri300ThemeExtension>(), isNotNull);
   });
 
-  testWidgets('Y300App applies an explicit traditional language preference', (
+  testWidgets('Yuri300App applies an explicit traditional language preference', (
     tester,
   ) async {
     await tester.pumpWidget(
@@ -295,7 +295,7 @@ void main() {
             ),
           ),
         ],
-        child: const Y300App(
+        child: const Yuri300App(
           home: SizedBox.shrink(),
         ),
       ),
@@ -306,7 +306,7 @@ void main() {
     expect(materialApp.locale, appTraditionalLocale);
   });
 
-  testWidgets('Y300App builds both brightness variants from saved family', (
+  testWidgets('Yuri300App builds both brightness variants from saved family', (
     tester,
   ) async {
     await tester.pumpWidget(
@@ -322,7 +322,7 @@ void main() {
             ),
           ),
         ],
-        child: const Y300App(
+        child: const Yuri300App(
           home: SizedBox.shrink(),
         ),
       ),
@@ -340,12 +340,12 @@ void main() {
       const Color(0xFF3A2430),
     );
     expect(
-      materialApp.theme!.extension<Y300ThemeExtension>()!.nativeContent.card,
+      materialApp.theme!.extension<Yuri300ThemeExtension>()!.nativeContent.card,
       const Color(0xFFFFF8FA),
     );
   });
 
-  testWidgets('Y300App falls back to system brightness while settings load', (
+  testWidgets('Yuri300App falls back to system brightness while settings load', (
     tester,
   ) async {
     await tester.pumpWidget(
@@ -355,7 +355,7 @@ void main() {
             () => _LoadingAppAppearanceController(),
           ),
         ],
-        child: const Y300App(
+        child: const Yuri300App(
           home: SizedBox.shrink(),
         ),
       ),
@@ -366,7 +366,7 @@ void main() {
     expect(materialApp.themeMode, ThemeMode.system);
   });
 
-  testWidgets('Y300App falls back to system brightness when settings fail to load', (
+  testWidgets('Yuri300App falls back to system brightness when settings fail to load', (
     tester,
   ) async {
     await tester.pumpWidget(
@@ -376,7 +376,7 @@ void main() {
             () => _FailingAppAppearanceController(),
           ),
         ],
-        child: const Y300App(
+        child: const Yuri300App(
           home: SizedBox.shrink(),
         ),
       ),

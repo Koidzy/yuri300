@@ -6,8 +6,8 @@ import 'package:crypto/crypto.dart';
 import 'package:path/path.dart' as p;
 import 'package:path_provider/path_provider.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/library_shared/domain/models/library_cover_asset.dart';
-import 'package:y300/features/library_shared/data/services/library_cover_thumbnail_store.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_cover_asset.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_thumbnail_store.dart';
 
 abstract interface class LibraryCoverStore {
   Future<io.File> ensureAvailable(LibraryCoverAssetRef asset);

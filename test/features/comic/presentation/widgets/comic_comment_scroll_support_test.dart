@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/comic/presentation/widgets/comic_comment_scroll_support.dart';
+import 'package:yuri300/features/comic/presentation/widgets/comic_comment_scroll_support.dart';
 
 void main() {
   testWidgets(

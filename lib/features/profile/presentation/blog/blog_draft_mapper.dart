@@ -1,6 +1,6 @@
 import 'package:html/parser.dart' as html;
-import 'package:y300/features/profile/domain/models/blog_draft_snapshot.dart';
-import 'package:y300/features/profile/presentation/blog/blog_editor_state.dart';
+import 'package:yuri300/features/profile/domain/models/blog_draft_snapshot.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_editor_state.dart';
 
 BlogEditorDraft restoreBlogDraft(BlogDraftSnapshot value) => BlogEditorDraft(
   subject: value.subject,

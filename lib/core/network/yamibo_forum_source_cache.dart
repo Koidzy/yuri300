@@ -1,18 +1,18 @@
 import 'package:yamibo_forum_client/yamibo_forum_client.dart';
-import 'package:y300/core/network/yamibo_forum_home_cache_owner.dart';
-import 'package:y300/core/network/yamibo_forum_source.dart';
+import 'package:yuri300/core/network/yamibo_forum_home_cache_owner.dart';
+import 'package:yuri300/core/network/yamibo_forum_source.dart';
 
 /// Decorates existing cache ports without changing on-disk payload codecs.
-final class Y300ScopedForumDocumentStore implements ForumDocumentStore {
-  const Y300ScopedForumDocumentStore(
+final class Yuri300ScopedForumDocumentStore implements ForumDocumentStore {
+  const Yuri300ScopedForumDocumentStore(
     this.delegate,
     this.scope, {
     this.homeCacheOwners,
   });
 
   final ForumDocumentStore delegate;
-  final Y300ForumSourceScope scope;
-  final Y300ForumHomeCacheOwnerStore? homeCacheOwners;
+  final Yuri300ForumSourceScope scope;
+  final Yuri300ForumHomeCacheOwnerStore? homeCacheOwners;
 
   bool get _canAccess => scope.isCurrent && scope.hasVerifiedIdentity;
 
@@ -75,16 +75,16 @@ final class Y300ScopedForumDocumentStore implements ForumDocumentStore {
   );
 }
 
-final class Y300ScopedForumSnapshotStore implements ForumSnapshotStore {
-  const Y300ScopedForumSnapshotStore(
+final class Yuri300ScopedForumSnapshotStore implements ForumSnapshotStore {
+  const Yuri300ScopedForumSnapshotStore(
     this.delegate,
     this.scope, {
     this.homeCacheOwners,
   });
 
   final ForumSnapshotStore delegate;
-  final Y300ForumSourceScope scope;
-  final Y300ForumHomeCacheOwnerStore? homeCacheOwners;
+  final Yuri300ForumSourceScope scope;
+  final Yuri300ForumHomeCacheOwnerStore? homeCacheOwners;
 
   bool get _canAccess => scope.isCurrent && scope.hasVerifiedIdentity;
 
@@ -172,23 +172,23 @@ final class Y300ScopedForumSnapshotStore implements ForumSnapshotStore {
 
 // Legacy logged-in entries have no proven UID and must never migrate into a
 // verified account. Anonymous parsing entries remain a read-only fallback.
-bool _legacyAnonymous(String key, Y300ForumSourceScope scope) =>
-    scope.profile.id == Y300ForumSourceProfile.parsing.id &&
-    scope.profile.revision == Y300ForumSourceProfile.parsing.revision &&
+bool _legacyAnonymous(String key, Yuri300ForumSourceScope scope) =>
+    scope.profile.id == Yuri300ForumSourceProfile.parsing.id &&
+    scope.profile.revision == Yuri300ForumSourceProfile.parsing.revision &&
     (scope.accountId == 'anonymous' || !scope.hasVerifiedIdentity) &&
     key.contains('|anonymous|');
 
-bool _matchesAudience(String key, Y300ForumSourceScope scope) =>
+bool _matchesAudience(String key, Yuri300ForumSourceScope scope) =>
     !key.contains('|logged_in|') || scope.accountId != 'anonymous';
 
-bool _canRead(String key, Y300ForumSourceScope scope) =>
+bool _canRead(String key, Yuri300ForumSourceScope scope) =>
     scope.isCurrent &&
     (scope.hasVerifiedIdentity && _matchesAudience(key, scope) ||
         key.contains('|anonymous|'));
 
 String _scopedKey(
   String key,
-  Y300ForumSourceScope scope, {
+  Yuri300ForumSourceScope scope, {
   String? cacheAccountId,
 }) =>
     cacheAccountId == null &&
@@ -200,12 +200,12 @@ String _scopedKey(
 bool _isAuthenticatedHome(String ownerType, String ownerId, String key) =>
     ownerType == 'forum' && ownerId == 'home' && key.contains('|logged_in|');
 
-Future<Y300ForumHomeCacheOwner?> _restoreHomeOwner(
+Future<Yuri300ForumHomeCacheOwner?> _restoreHomeOwner(
   String ownerType,
   String ownerId,
   String key,
-  Y300ForumSourceScope scope,
-  Y300ForumHomeCacheOwnerStore? owners,
+  Yuri300ForumSourceScope scope,
+  Yuri300ForumHomeCacheOwnerStore? owners,
 ) async {
   if (!scope.isCurrent ||
       scope.hasVerifiedIdentity ||

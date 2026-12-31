@@ -1,4 +1,4 @@
-import 'package:y300/features/composer_shared/domain/models/composer_failure_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_failure_models.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 /// 发帖、回复与帖子编辑共享的附件领域模型。

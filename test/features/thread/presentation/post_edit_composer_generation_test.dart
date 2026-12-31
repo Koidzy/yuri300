@@ -3,16 +3,16 @@ import 'dart:async';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/composer_shared/data/providers/composer_providers.dart';
-import 'package:y300/features/composer_shared/data/services/composer_image_picker.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_preferences.dart';
-import 'package:y300/features/composer_shared/domain/repositories/composer_preferences_repository.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_image_upload_coordinator.dart';
-import 'package:y300/features/thread/data/providers/post_edit_providers.dart';
-import 'package:y300/features/thread/domain/models/post_edit_composer_models.dart';
-import 'package:y300/features/thread/presentation/post_edit_composer_controller.dart';
-import 'package:y300/features/thread/presentation/post_edit_composer_state.dart';
+import 'package:yuri300/features/composer_shared/data/providers/composer_providers.dart';
+import 'package:yuri300/features/composer_shared/data/services/composer_image_picker.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_preferences.dart';
+import 'package:yuri300/features/composer_shared/domain/repositories/composer_preferences_repository.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_image_upload_coordinator.dart';
+import 'package:yuri300/features/thread/data/providers/post_edit_providers.dart';
+import 'package:yuri300/features/thread/domain/models/post_edit_composer_models.dart';
+import 'package:yuri300/features/thread/presentation/post_edit_composer_controller.dart';
+import 'package:yuri300/features/thread/presentation/post_edit_composer_state.dart';
 
 import '../test_support/post_edit_test_support.dart';
 

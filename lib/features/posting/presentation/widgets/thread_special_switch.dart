@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/posting/domain/models/posting_models.dart';
-import 'package:y300/features/posting/presentation/widgets/composer_anchored_dropdown.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/posting/domain/models/posting_models.dart';
+import 'package:yuri300/features/posting/presentation/widgets/composer_anchored_dropdown.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 /// 普通帖 / 投票 切换器。
 ///

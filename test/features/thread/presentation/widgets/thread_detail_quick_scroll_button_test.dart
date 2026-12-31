@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import '../../../../test_support/localized_test_app.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/thread/presentation/services/thread_detail_quick_scroll_coordinator.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_detail_quick_scroll_button.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_detail_quick_scroll_coordinator.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_detail_quick_scroll_button.dart';
 
 void main() {
   testWidgets(

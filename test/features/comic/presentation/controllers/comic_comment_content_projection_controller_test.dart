@@ -2,18 +2,18 @@ import 'dart:async';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/comic/domain/models/comic_comment_models.dart';
-import 'package:y300/features/comic/domain/services/comic_comment_loader.dart';
-import 'package:y300/features/comic/presentation/comic_comment_content_projector.dart';
-import 'package:y300/features/comic/presentation/comic_comment_content_projection.dart';
-import 'package:y300/features/comic/presentation/controllers/comic_comment_content_projection_controller.dart';
-import 'package:y300/features/comic/presentation/controllers/comic_comment_session_controller.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/html_text_node_conversion_service.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/identity_text_converter.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/plain_text_batch_conversion_service.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_diagnostics.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_converter.dart';
+import 'package:yuri300/features/comic/domain/models/comic_comment_models.dart';
+import 'package:yuri300/features/comic/domain/services/comic_comment_loader.dart';
+import 'package:yuri300/features/comic/presentation/comic_comment_content_projector.dart';
+import 'package:yuri300/features/comic/presentation/comic_comment_content_projection.dart';
+import 'package:yuri300/features/comic/presentation/controllers/comic_comment_content_projection_controller.dart';
+import 'package:yuri300/features/comic/presentation/controllers/comic_comment_session_controller.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/html_text_node_conversion_service.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/identity_text_converter.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/plain_text_batch_conversion_service.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_diagnostics.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_converter.dart';
 import '../../data/comic_comment_fixtures.dart';
 
 void main() {

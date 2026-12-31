@@ -1,7 +1,7 @@
-import 'package:y300/core/preferences/preference_keys.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
-import 'package:y300/features/thread/domain/models/thread_quick_scroll_dock_side.dart';
-import 'package:y300/features/thread/domain/repositories/thread_quick_scroll_preferences_repository.dart';
+import 'package:yuri300/core/preferences/preference_keys.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
+import 'package:yuri300/features/thread/domain/models/thread_quick_scroll_dock_side.dart';
+import 'package:yuri300/features/thread/domain/repositories/thread_quick_scroll_preferences_repository.dart';
 
 final class SharedPreferencesThreadQuickScrollRepository
     implements ThreadQuickScrollPreferencesRepository {

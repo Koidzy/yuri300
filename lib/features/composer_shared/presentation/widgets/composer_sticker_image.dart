@@ -3,9 +3,9 @@ import 'dart:io' as io;
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/cache/domain/models/forum_image_cache_requests.dart';
-import 'package:y300/features/composer_shared/data/providers/composer_providers.dart';
-import 'package:y300/features/composer_shared/domain/models/sticker_models.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_cache_requests.dart';
+import 'package:yuri300/features/composer_shared/data/providers/composer_providers.dart';
+import 'package:yuri300/features/composer_shared/domain/models/sticker_models.dart';
 
 /// Composer-only sticker image.
 ///

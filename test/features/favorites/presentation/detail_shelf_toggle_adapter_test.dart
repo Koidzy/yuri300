@@ -1,18 +1,18 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/comic/domain/repositories/comic_repository.dart';
-import 'package:y300/features/comic/presentation/adapters/comic_detail_adapter.dart';
-import 'package:y300/features/favorites/domain/use_cases/unfavorite_use_cases.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_operation_failure.dart';
-import 'package:y300/features/library_shared/domain/models/library_state_models.dart';
-import 'package:y300/features/library_shared/domain/repositories/library_state_repository.dart';
-import 'package:y300/features/novel/data/models/novel_models.dart';
-import 'package:y300/features/novel/data/repositories/novel_repository.dart';
-import 'package:y300/features/novel/presentation/adapters/novel_detail_adapter.dart';
-import 'package:y300/features/thread/domain/models/thread_favorite_models.dart';
-import 'package:y300/features/thread/domain/services/thread_favorite_action_service.dart';
-import 'package:y300/features/thread/domain/thread_content_classifier.dart';
+import 'package:yuri300/features/comic/domain/repositories/comic_repository.dart';
+import 'package:yuri300/features/comic/presentation/adapters/comic_detail_adapter.dart';
+import 'package:yuri300/features/favorites/domain/use_cases/unfavorite_use_cases.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_operation_failure.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_state_models.dart';
+import 'package:yuri300/features/library_shared/domain/repositories/library_state_repository.dart';
+import 'package:yuri300/features/novel/data/models/novel_models.dart';
+import 'package:yuri300/features/novel/data/repositories/novel_repository.dart';
+import 'package:yuri300/features/novel/presentation/adapters/novel_detail_adapter.dart';
+import 'package:yuri300/features/thread/domain/models/thread_favorite_models.dart';
+import 'package:yuri300/features/thread/domain/services/thread_favorite_action_service.dart';
+import 'package:yuri300/features/thread/domain/thread_content_classifier.dart';
 
 // 详情页爱心（收藏开关）契约测试：
 // 漫画/小说详情适配器实现 DetailShelfToggleAdapter，把爱心点击接到

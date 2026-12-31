@@ -1,4 +1,4 @@
-import 'package:y300/features/library_shared/domain/models/library_cover_asset.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_cover_asset.dart';
 
 abstract final class LibraryCoverAssetFactory {
   static LibraryCoverAssetRef? preferred({

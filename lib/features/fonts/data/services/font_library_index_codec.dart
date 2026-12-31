@@ -1,8 +1,8 @@
 import 'dart:convert';
 
-import 'package:y300/features/fonts/domain/models/font_library_failure.dart';
-import 'package:y300/features/fonts/domain/models/imported_font.dart';
-import 'package:y300/features/fonts/domain/services/font_file_validator.dart';
+import 'package:yuri300/features/fonts/domain/models/font_library_failure.dart';
+import 'package:yuri300/features/fonts/domain/models/imported_font.dart';
+import 'package:yuri300/features/fonts/domain/services/font_file_validator.dart';
 
 /// The index contains metadata only. Private paths are derived from font IDs.
 final class FontLibraryIndexCodec {

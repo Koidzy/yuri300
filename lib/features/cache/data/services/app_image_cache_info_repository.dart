@@ -1,7 +1,7 @@
 import 'package:flutter_cache_manager/flutter_cache_manager.dart';
 import 'package:path/path.dart' as p;
-import 'package:y300/features/cache/data/repositories/image_cache_repository.dart';
-import 'package:y300/features/cache/data/services/image_cache_file_access.dart';
+import 'package:yuri300/features/cache/data/repositories/image_cache_repository.dart';
+import 'package:yuri300/features/cache/data/services/image_cache_file_access.dart';
 
 /// App-indexed files are evicted by the shared byte budget and retention rules.
 /// Fallback downloads and resized copies that have no App record still use the

@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/theme/app_theme.dart';
-import 'package:y300/features/library_shared/data/providers/library_cover_providers.dart';
-import 'package:y300/features/library_shared/data/services/library_cover_decode_scheduler.dart';
-import 'package:y300/features/library_shared/domain/models/library_cover_asset.dart';
-import 'package:y300/features/library_shared/presentation/images/library_cover_image_provider.dart';
-import 'package:y300/shared/widgets/library_cover_placeholder.dart';
-import 'package:y300/shared/widgets/shelf/shelf_cover_card.dart';
-import 'package:y300/shared/widgets/shelf/shelf_theme_palette.dart';
+import 'package:yuri300/app/theme/app_theme.dart';
+import 'package:yuri300/features/library_shared/data/providers/library_cover_providers.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_decode_scheduler.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_cover_asset.dart';
+import 'package:yuri300/features/library_shared/presentation/images/library_cover_image_provider.dart';
+import 'package:yuri300/shared/widgets/library_cover_placeholder.dart';
+import 'package:yuri300/shared/widgets/shelf/shelf_cover_card.dart';
+import 'package:yuri300/shared/widgets/shelf/shelf_theme_palette.dart';
 
 import '../../../test_support/localized_test_app.dart';
 import '../../../test_support/unavailable_library_cover_store.dart';

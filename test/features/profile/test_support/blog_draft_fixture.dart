@@ -1,5 +1,5 @@
-import 'package:y300/features/profile/domain/models/blog_draft_snapshot.dart';
-import 'package:y300/features/profile/domain/repositories/blog_draft_repository.dart';
+import 'package:yuri300/features/profile/domain/models/blog_draft_snapshot.dart';
+import 'package:yuri300/features/profile/domain/repositories/blog_draft_repository.dart';
 
 class MemoryBlogDraftRepository implements BlogDraftRepository {
   Future<void>? beforeSave;

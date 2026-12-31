@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/thread/domain/models/thread_ui_feedback.dart';
-import 'package:y300/features/thread/presentation/thread_post_interaction_models.dart';
-import 'package:y300/features/thread/presentation/thread_text_resolver.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_detail_widgets.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/widgets/transient_feedback.dart';
+import 'package:yuri300/features/thread/domain/models/thread_ui_feedback.dart';
+import 'package:yuri300/features/thread/presentation/thread_post_interaction_models.dart';
+import 'package:yuri300/features/thread/presentation/thread_text_resolver.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_detail_widgets.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/widgets/transient_feedback.dart';
 
 /// Reuses the same form, display projection, sheet and feedback at every entry.
 /// The caller owns successful-write invalidation and its screen's refresh.

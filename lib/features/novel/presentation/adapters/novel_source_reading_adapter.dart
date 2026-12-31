@@ -1,16 +1,16 @@
 import 'dart:async';
 
-import 'package:y300/features/novel/application/novel_reading_mutation_barrier.dart';
-import 'package:y300/features/novel/application/novel_reading_session_coordinator.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_preferences.dart';
-import 'package:y300/features/novel/domain/models/novel_reading_body_geometry.dart';
-import 'package:y300/features/novel/domain/models/novel_reading_progress.dart';
-import 'package:y300/features/novel/domain/models/novel_reading_session.dart';
-import 'package:y300/features/novel/domain/models/novel_source_reading_context.dart';
-import 'package:y300/features/novel/domain/repositories/novel_reading_state_repository.dart';
-import 'package:y300/features/novel/domain/services/novel_reader_progress_policy.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_progress_committer.dart';
-import 'package:y300/features/thread/domain/contracts/thread_body_reading_observer.dart';
+import 'package:yuri300/features/novel/application/novel_reading_mutation_barrier.dart';
+import 'package:yuri300/features/novel/application/novel_reading_session_coordinator.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_preferences.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reading_body_geometry.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reading_progress.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reading_session.dart';
+import 'package:yuri300/features/novel/domain/models/novel_source_reading_context.dart';
+import 'package:yuri300/features/novel/domain/repositories/novel_reading_state_repository.dart';
+import 'package:yuri300/features/novel/domain/services/novel_reader_progress_policy.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_progress_committer.dart';
+import 'package:yuri300/features/thread/domain/contracts/thread_body_reading_observer.dart';
 
 /// Adapts explicitly bound native post bodies to the same chapter positions
 /// used by the reader. It retains values and authority, never layout objects.

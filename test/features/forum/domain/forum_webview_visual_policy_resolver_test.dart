@@ -4,8 +4,8 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:html/dom.dart' as html_dom;
 import 'package:html/parser.dart' as html_parser;
-import 'package:y300/features/forum/domain/models/forum_webview_models.dart';
-import 'package:y300/features/forum/domain/services/forum_webview_visual_policy_resolver.dart';
+import 'package:yuri300/features/forum/domain/models/forum_webview_models.dart';
+import 'package:yuri300/features/forum/domain/services/forum_webview_visual_policy_resolver.dart';
 
 void main() {
   const resolver = DefaultForumWebViewVisualPolicyResolver();

@@ -1,4 +1,4 @@
-import 'package:y300/features/tags/domain/forum_tag_models.dart';
+import 'package:yuri300/features/tags/domain/forum_tag_models.dart';
 
 class ForumTagLookup {
   ForumTagLookup(List<ForumBoardTagSet> boards)

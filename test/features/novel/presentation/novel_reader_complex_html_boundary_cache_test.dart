@@ -1,9 +1,9 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_marks.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_anchor_format.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_source_anchor_projection.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_complex_html_boundary_cache.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_complex_html_boundary_indexer.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_marks.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_anchor_format.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_source_anchor_projection.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_complex_html_boundary_cache.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_complex_html_boundary_indexer.dart';
 
 void main() {
   test(

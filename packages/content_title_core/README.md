@@ -1,6 +1,6 @@
 # content_title_core
 
-Y300 使用的本地纯 Dart 内容标题核心，漫画和小说策略分别位于 `src/comic` 与
+Yuri300 使用的本地纯 Dart 内容标题核心，漫画和小说策略分别位于 `src/comic` 与
 `src/novel`。运行时依赖 `petitparser` 和 `characters`；应用和工具统一通过
 `package:content_title_core/content_title_core.dart` 消费。包暂不发布。
 

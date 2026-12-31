@@ -1,6 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/library_shared/data/services/library_task_notification_service_impl.dart';
-import 'package:y300/features/library_shared/domain/services/library_task_notification_service.dart';
+import 'package:yuri300/features/library_shared/data/services/library_task_notification_service_impl.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_task_notification_service.dart';
 
 /// Shared system-notification service for long-running library tasks.
 ///

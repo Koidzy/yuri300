@@ -1,7 +1,7 @@
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/features/history/data/local/history_local_db.dart';
-import 'package:y300/features/history/data/local/history_row_mapper.dart';
-import 'package:y300/features/history/domain/models/history_models.dart';
+import 'package:yuri300/features/history/data/local/history_local_db.dart';
+import 'package:yuri300/features/history/data/local/history_row_mapper.dart';
+import 'package:yuri300/features/history/domain/models/history_models.dart';
 
 class HistoryEntryDao {
   const HistoryEntryDao({HistoryRowMapper mapper = const HistoryRowMapper()})

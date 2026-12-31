@@ -2,9 +2,9 @@ import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/thread/domain/services/forum_post_image_source_collector.dart';
-import 'package:y300/features/updates/data/services/updates_cover_cache_store.dart';
-import 'package:y300/features/updates/data/services/updates_thread_cover_service.dart';
+import 'package:yuri300/features/thread/domain/services/forum_post_image_source_collector.dart';
+import 'package:yuri300/features/updates/data/services/updates_cover_cache_store.dart';
+import 'package:yuri300/features/updates/data/services/updates_thread_cover_service.dart';
 
 const String _cover1 =
     'https://bbs.yamibo.com/data/attachment/forum/202612/13/cover01.jpg';

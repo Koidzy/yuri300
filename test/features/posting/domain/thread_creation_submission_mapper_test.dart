@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/posting/domain/models/posting_models.dart';
-import 'package:y300/features/posting/domain/services/thread_creation_submission_mapper.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/posting/domain/models/posting_models.dart';
+import 'package:yuri300/features/posting/domain/services/thread_creation_submission_mapper.dart';
 
 void main() {
   const mapper = DefaultThreadCreationSubmissionMapper();
@@ -20,7 +20,7 @@ void main() {
     token: _TestPreparationToken(),
   );
 
-  test('maps Y300 draft fields without exposing protocol state', () {
+  test('maps Yuri300 draft fields without exposing protocol state', () {
     final result = mapper.map(
       preparation: preparation,
       input: const ThreadCreationDraftInput(

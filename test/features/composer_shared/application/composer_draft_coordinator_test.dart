@@ -2,10 +2,10 @@ import 'dart:async';
 
 import 'package:fake_async/fake_async.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/composer_shared/application/composer_draft_coordinator.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_draft_models.dart';
-import 'package:y300/features/composer_shared/domain/repositories/composer_draft_repository.dart';
+import 'package:yuri300/features/composer_shared/application/composer_draft_coordinator.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_draft_models.dart';
+import 'package:yuri300/features/composer_shared/domain/repositories/composer_draft_repository.dart';
 
 const _identity = ComposerDraftIdentity.thread(fid: '33', tid: '100');
 

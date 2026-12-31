@@ -1,4 +1,4 @@
-import 'package:y300/features/novel/data/models/novel_models.dart';
+import 'package:yuri300/features/novel/data/models/novel_models.dart';
 
 enum NovelReaderPreferenceImpact {
   none,

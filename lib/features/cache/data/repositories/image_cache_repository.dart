@@ -1,7 +1,7 @@
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/protected_cover_cache_maintenance.dart';
-import 'package:y300/core/persistence/app_database.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/protected_cover_cache_maintenance.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
 
 abstract class ImageCacheRepository implements ProtectedCoverCacheStore {
   Future<CachedImageRecord?> getByKey(String cacheKey);

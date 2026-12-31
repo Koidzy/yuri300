@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/forum/domain/models/forum_webview_launch_models.dart';
-import 'package:y300/features/forum/domain/models/forum_webview_models.dart';
-import 'package:y300/features/forum/domain/services/forum_webview_navigator.dart';
-import 'package:y300/features/forum/domain/services/forum_webview_visual_policy_resolver.dart';
-import 'package:y300/features/forum/presentation/webview/forum_webview_route_factory.dart';
+import 'package:yuri300/features/forum/domain/models/forum_webview_launch_models.dart';
+import 'package:yuri300/features/forum/domain/models/forum_webview_models.dart';
+import 'package:yuri300/features/forum/domain/services/forum_webview_navigator.dart';
+import 'package:yuri300/features/forum/domain/services/forum_webview_visual_policy_resolver.dart';
+import 'package:yuri300/features/forum/presentation/webview/forum_webview_route_factory.dart';
 
 void main() {
   test('launch config preserves the edit URI and root-back behavior', () {

@@ -1,7 +1,7 @@
 import 'dart:io' show Platform;
 
 import 'package:flutter/painting.dart' show ImageCache;
-import 'package:y300/core/media/device_memory_profile.dart';
+import 'package:yuri300/core/media/device_memory_profile.dart';
 
 /// 配置运行时解码图片缓存（`PaintingBinding.instance.imageCache`）的字节预算。
 ///

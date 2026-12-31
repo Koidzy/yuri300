@@ -1,6 +1,6 @@
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/novel/domain/models/novel_interaction_models.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/novel/domain/models/novel_interaction_models.dart';
 
 abstract interface class NovelInteractionPreferencesLegacySource {
   Future<NovelChapterOpenMode?> loadChapterOpenMode();

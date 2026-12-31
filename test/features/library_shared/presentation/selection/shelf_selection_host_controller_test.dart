@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/library_shared/domain/contracts/shelf_selection_action_adapter.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/presentation/selection/shelf_selection_host_controller.dart';
+import 'package:yuri300/features/library_shared/domain/contracts/shelf_selection_action_adapter.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/presentation/selection/shelf_selection_host_controller.dart';
 
 void main() {
   group('ShelfSelectionHostController', () {

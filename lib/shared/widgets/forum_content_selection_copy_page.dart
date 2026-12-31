@@ -3,10 +3,10 @@ import 'dart:async';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/core/clipboard/clipboard_text_writer.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/widgets/forum_native_surface.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/core/clipboard/clipboard_text_writer.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/widgets/forum_native_surface.dart';
 
 /// The caller owns navigation/failure feedback and checks `isCurrent` before
 /// applying asynchronous results to this selection's source page.
@@ -212,7 +212,7 @@ class _ForumContentSelectionCopyPageState
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final native = theme.y300NativeContent;
+    final native = theme.yuri300NativeContent;
     final customMenu =
         widget.onOpenForumLink != null || widget.clipboardTextWriter != null;
     final content = ListView(

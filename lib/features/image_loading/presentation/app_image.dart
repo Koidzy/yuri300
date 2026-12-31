@@ -4,12 +4,12 @@ import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_cache_manager/flutter_cache_manager.dart';
-import 'package:y300/core/media/image_display_provider.dart';
-import 'package:y300/core/media/image_downscale_policy.dart';
-import 'package:y300/features/image_loading/data/app_image_providers.dart';
-import 'package:y300/features/image_loading/domain/app_image_source.dart';
-import 'package:y300/shared/widgets/forum_default_avatar.dart';
-import 'package:y300/shared/widgets/image_first_frame_transition.dart';
+import 'package:yuri300/core/media/image_display_provider.dart';
+import 'package:yuri300/core/media/image_downscale_policy.dart';
+import 'package:yuri300/features/image_loading/data/app_image_providers.dart';
+import 'package:yuri300/features/image_loading/domain/app_image_source.dart';
+import 'package:yuri300/shared/widgets/forum_default_avatar.dart';
+import 'package:yuri300/shared/widgets/image_first_frame_transition.dart';
 
 /// 统一图片显示控件——缓存层对外的唯一入口。
 ///

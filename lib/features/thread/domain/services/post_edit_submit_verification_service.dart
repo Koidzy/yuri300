@@ -1,6 +1,6 @@
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/thread/domain/models/post_edit_submit_models.dart';
-import 'package:y300/features/thread/domain/services/post_edit_message_canonicalizer.dart';
+import 'package:yuri300/features/thread/domain/models/post_edit_submit_models.dart';
+import 'package:yuri300/features/thread/domain/services/post_edit_message_canonicalizer.dart';
 
 final class PostEditSubmitVerification {
   const PostEditSubmitVerification({required this.kind, this.detail});

@@ -2,13 +2,13 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/app/theme/app_theme.dart';
-import 'package:y300/features/forum/presentation/forum_display_content_projection.dart';
-import 'package:y300/features/forum/presentation/forum_display_state.dart';
-import 'package:y300/features/forum/presentation/widgets/forum_display_widgets.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/widgets/forum_thread_badges.dart';
+import 'package:yuri300/app/theme/app_theme.dart';
+import 'package:yuri300/features/forum/presentation/forum_display_content_projection.dart';
+import 'package:yuri300/features/forum/presentation/forum_display_state.dart';
+import 'package:yuri300/features/forum/presentation/widgets/forum_display_widgets.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/widgets/forum_thread_badges.dart';
 
 import '../../../test_support/localized_test_app.dart';
 

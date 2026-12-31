@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/comic/domain/models/comic_models.dart';
-import 'package:y300/features/comic/domain/services/comic_episode_link_merger.dart';
-import 'package:y300/features/comic/domain/services/comic_search_candidate_ranker.dart';
-import 'package:y300/features/comic/domain/services/comic_subject_parser.dart';
+import 'package:yuri300/features/comic/domain/models/comic_models.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_link_merger.dart';
+import 'package:yuri300/features/comic/domain/services/comic_search_candidate_ranker.dart';
+import 'package:yuri300/features/comic/domain/services/comic_subject_parser.dart';
 
 void main() {
   group('DefaultComicEpisodeLinkMerger', () {

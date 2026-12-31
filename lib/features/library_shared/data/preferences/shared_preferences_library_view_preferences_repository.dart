@@ -1,11 +1,11 @@
-import 'package:y300/core/preferences/preference_key.dart';
-import 'package:y300/core/preferences/preference_keys.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
-import 'package:y300/features/library_shared/data/preferences/library_view_preferences_legacy_source.dart';
-import 'package:y300/features/library_shared/data/preferences/library_view_preferences_snapshot_codec.dart';
-import 'package:y300/features/library_shared/domain/contracts/library_view_preferences_repository.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_view_preferences.dart';
+import 'package:yuri300/core/preferences/preference_key.dart';
+import 'package:yuri300/core/preferences/preference_keys.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
+import 'package:yuri300/features/library_shared/data/preferences/library_view_preferences_legacy_source.dart';
+import 'package:yuri300/features/library_shared/data/preferences/library_view_preferences_snapshot_codec.dart';
+import 'package:yuri300/features/library_shared/domain/contracts/library_view_preferences_repository.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_view_preferences.dart';
 
 final class SharedPreferencesLibraryViewPreferencesRepository
     implements LibraryViewPreferencesRepository {

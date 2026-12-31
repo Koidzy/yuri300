@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:y300/core/clipboard/self_copy_fingerprint_registry.dart';
+import 'package:yuri300/core/clipboard/self_copy_fingerprint_registry.dart';
 
 import 'forum_clipboard_link_policy.dart';
 

@@ -1,8 +1,8 @@
 import 'dart:convert';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/forum/domain/models/forum_webview_runtime_models.dart';
-import 'package:y300/features/forum/domain/models/forum_webview_visual_policy_models.dart';
+import 'package:yuri300/features/forum/domain/models/forum_webview_runtime_models.dart';
+import 'package:yuri300/features/forum/domain/models/forum_webview_visual_policy_models.dart';
 
 final forumWebViewEarlyScriptBuilderProvider =
     Provider<ForumWebViewEarlyScriptBuilder>((ref) {
@@ -20,7 +20,7 @@ class DefaultForumWebViewEarlyScriptBuilder
     implements ForumWebViewEarlyScriptBuilder {
   const DefaultForumWebViewEarlyScriptBuilder();
 
-  static const String _styleElementId = 'y300-forum-webview-early-style';
+  static const String _styleElementId = 'yuri300-forum-webview-early-style';
 
   @override
   List<ForumWebViewInitialUserScript> build({

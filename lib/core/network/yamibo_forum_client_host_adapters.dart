@@ -5,25 +5,25 @@ import 'package:dio/dio.dart';
 import 'package:path/path.dart' as p;
 import 'package:path_provider/path_provider.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client.dart' as forum;
-import 'package:y300/core/network/api_result.dart';
-import 'package:y300/core/network/cookie_store.dart';
-import 'package:y300/core/network/yamibo/yamibo_http_gateway.dart';
-import 'package:y300/core/network/yamibo/yamibo_http_response.dart';
-import 'package:y300/core/network/yamibo/yamibo_request_context.dart';
-import 'package:y300/core/network/yamibo/yamibo_resource_stream.dart';
-import 'package:y300/core/network/yamibo/yamibo_session_snapshot.dart';
-import 'package:y300/core/network/yamibo/yamibo_session_store.dart';
-import 'package:y300/features/cache/domain/models/document_cache_models.dart';
-import 'package:y300/features/cache/domain/models/parsed_snapshot_cache_models.dart';
-import 'package:y300/features/cache/domain/models/storage_usage_models.dart';
+import 'package:yuri300/core/network/api_result.dart';
+import 'package:yuri300/core/network/cookie_store.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_http_gateway.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_http_response.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_request_context.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_resource_stream.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_session_snapshot.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_session_store.dart';
+import 'package:yuri300/features/cache/domain/models/document_cache_models.dart';
+import 'package:yuri300/features/cache/domain/models/parsed_snapshot_cache_models.dart';
+import 'package:yuri300/features/cache/domain/models/storage_usage_models.dart';
 
-/// Routes package reads through Y300's single Cookie/session/WAF transport.
-final class Y300ForumClientNetworkAdapter
+/// Routes package reads through Yuri300's single Cookie/session/WAF transport.
+final class Yuri300ForumClientNetworkAdapter
     implements
         forum.ForumClientNetwork,
         forum.ForumResourceClient,
         forum.ForumMultipartClient {
-  const Y300ForumClientNetworkAdapter({
+  const Yuri300ForumClientNetworkAdapter({
     required YamiboHttpGateway gateway,
     required Uri apiOrigin,
     required Uri siteOrigin,
@@ -403,8 +403,8 @@ final class Y300ForumClientNetworkAdapter
   }
 }
 
-final class Y300ForumCookieStoreAdapter implements forum.ForumCookieStore {
-  const Y300ForumCookieStoreAdapter(this._delegate);
+final class Yuri300ForumCookieStoreAdapter implements forum.ForumCookieStore {
+  const Yuri300ForumCookieStoreAdapter(this._delegate);
 
   final CookieStore _delegate;
 
@@ -423,8 +423,8 @@ final class Y300ForumCookieStoreAdapter implements forum.ForumCookieStore {
   Future<void> clear() => _delegate.clear();
 }
 
-final class Y300ForumSessionAdapter implements forum.ForumSessionStore {
-  const Y300ForumSessionAdapter(
+final class Yuri300ForumSessionAdapter implements forum.ForumSessionStore {
+  const Yuri300ForumSessionAdapter(
     this._delegate, {
     bool Function()? isCurrent,
     void Function()? didMutate,
@@ -488,8 +488,8 @@ forum.ForumSessionSnapshot _toPackageSession(YamiboSessionSnapshot value) =>
       formhashUpdatedAt: value.formhashUpdatedAt,
     );
 
-final class Y300ForumDocumentStoreAdapter implements forum.ForumDocumentStore {
-  const Y300ForumDocumentStoreAdapter(
+final class Yuri300ForumDocumentStoreAdapter implements forum.ForumDocumentStore {
+  const Yuri300ForumDocumentStoreAdapter(
     this._delegate, {
     bool Function()? isCurrent,
   }) : _isCurrent = isCurrent;
@@ -528,8 +528,8 @@ final class Y300ForumDocumentStoreAdapter implements forum.ForumDocumentStore {
   ) => _delegate.touch(descriptor.cacheKey, accessedAt);
 }
 
-final class Y300ForumSnapshotStoreAdapter implements forum.ForumSnapshotStore {
-  const Y300ForumSnapshotStoreAdapter(
+final class Yuri300ForumSnapshotStoreAdapter implements forum.ForumSnapshotStore {
+  const Yuri300ForumSnapshotStoreAdapter(
     this._delegate, {
     bool Function()? isCurrent,
   }) : _isCurrent = isCurrent;
@@ -543,7 +543,7 @@ final class Y300ForumSnapshotStoreAdapter implements forum.ForumSnapshotStore {
   ) async {
     final value = await _delegate.get<T>(
       _toAppSnapshotDescriptor(descriptor),
-      _Y300SnapshotCodec<T>(codec),
+      _Yuri300SnapshotCodec<T>(codec),
     );
     if (value == null) return null;
     return forum.ForumCachedSnapshot<T>(
@@ -567,7 +567,7 @@ final class Y300ForumSnapshotStoreAdapter implements forum.ForumSnapshotStore {
     required forum.ForumSnapshotPolicy policy,
   }) async {
     final appDescriptor = _toAppSnapshotDescriptor(descriptor);
-    final appCodec = _Y300SnapshotCodec<T>(codec);
+    final appCodec = _Yuri300SnapshotCodec<T>(codec);
     final appPolicy = SnapshotCachePolicy(
       freshFor: policy.freshFor,
       keepStaleFor: policy.keepStaleFor,
@@ -596,10 +596,10 @@ final class Y300ForumSnapshotStoreAdapter implements forum.ForumSnapshotStore {
   ) => _delegate.touch(descriptor.cacheKey, accessedAt);
 }
 
-/// Persists the package-owned sticker catalog codec in Y300's existing path.
-final class Y300ForumStickerCatalogStore
+/// Persists the package-owned sticker catalog codec in Yuri300's existing path.
+final class Yuri300ForumStickerCatalogStore
     implements forum.ForumStickerCatalogStore {
-  const Y300ForumStickerCatalogStore({Future<String> Function()? cacheFilePath})
+  const Yuri300ForumStickerCatalogStore({Future<String> Function()? cacheFilePath})
     : _cacheFilePath = cacheFilePath ?? _defaultCacheFilePath;
 
   final Future<String> Function() _cacheFilePath;
@@ -629,9 +629,9 @@ final class Y300ForumStickerCatalogStore
   }
 }
 
-final class _Y300SnapshotCodec<T>
+final class _Yuri300SnapshotCodec<T>
     implements SnapshotCodec<T>, SnapshotCodecVersionCompatibility {
-  const _Y300SnapshotCodec(this.delegate);
+  const _Yuri300SnapshotCodec(this.delegate);
   final forum.ForumSnapshotCodec<T> delegate;
 
   @override

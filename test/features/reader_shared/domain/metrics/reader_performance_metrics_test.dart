@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/reader_shared/domain/image_session/reader_image_session.dart';
-import 'package:y300/features/reader_shared/domain/metrics/reader_performance_metrics.dart';
+import 'package:yuri300/features/reader_shared/domain/image_session/reader_image_session.dart';
+import 'package:yuri300/features/reader_shared/domain/metrics/reader_performance_metrics.dart';
 
 void main() {
   test('keeps bounded preload, decode and seek aggregates', () {

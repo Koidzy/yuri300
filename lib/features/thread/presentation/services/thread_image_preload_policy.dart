@@ -1,5 +1,5 @@
 import 'package:flutter/rendering.dart' show ScrollCacheExtent;
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
 
 /// Thread-only resource defaults; the renderer does not inspect device/cache
 /// providers and other HTML consumers do not inherit this opt-in policy.

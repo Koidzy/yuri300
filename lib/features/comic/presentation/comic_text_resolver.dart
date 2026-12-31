@@ -1,11 +1,11 @@
-import 'package:y300/features/comic/domain/services/comic_episode_images_fetch_result.dart';
-import 'package:y300/features/comic/domain/services/comic_episode_images_unavailable.dart';
-import 'package:y300/features/comic/presentation/comic_presentation_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/presentation/services/library_error_summary.dart';
-import 'package:y300/features/library_shared/presentation/services/library_title_fallback_policy.dart';
-import 'package:y300/features/reader_shared/domain/reader_preferences/reader_preferences.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_images_fetch_result.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_images_unavailable.dart';
+import 'package:yuri300/features/comic/presentation/comic_presentation_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/presentation/services/library_error_summary.dart';
+import 'package:yuri300/features/library_shared/presentation/services/library_title_fallback_policy.dart';
+import 'package:yuri300/features/reader_shared/domain/reader_preferences/reader_preferences.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 abstract final class ComicTextResolver {
   static String workTitle(

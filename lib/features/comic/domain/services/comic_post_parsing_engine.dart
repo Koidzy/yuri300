@@ -2,10 +2,10 @@ import 'dart:collection';
 
 import 'package:content_title_core/content_title_core.dart';
 
-import 'package:y300/features/comic/domain/models/comic_parsing_debug_models.dart';
-import 'package:y300/features/comic/domain/models/comic_post_parsing_models.dart';
+import 'package:yuri300/features/comic/domain/models/comic_parsing_debug_models.dart';
+import 'package:yuri300/features/comic/domain/models/comic_post_parsing_models.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/thread/domain/services/forum_post_dom_extractor.dart';
+import 'package:yuri300/features/thread/domain/services/forum_post_dom_extractor.dart';
 
 /// Phase-1 parser engine:
 /// - Normalize anchors from post html

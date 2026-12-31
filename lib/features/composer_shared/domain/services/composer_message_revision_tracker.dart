@@ -1,4 +1,4 @@
-import 'package:y300/features/composer_shared/domain/models/composer_insertion_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_insertion_models.dart';
 
 /// Tracks contiguous raw-message edits while an asynchronous insertion is in
 /// flight and remaps the original editor selection through those edits.

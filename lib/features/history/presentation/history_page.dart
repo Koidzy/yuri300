@@ -2,19 +2,19 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/history/data/providers/history_providers.dart';
-import 'package:y300/features/history/domain/models/history_models.dart';
-import 'package:y300/features/history/domain/services/history_clock.dart';
-import 'package:y300/features/history/domain/services/history_date_grouping_policy.dart';
-import 'package:y300/features/history/presentation/controllers/history_controller.dart';
-import 'package:y300/features/history/presentation/history_text_resolver.dart';
-import 'package:y300/features/history/presentation/models/history_view_state.dart';
-import 'package:y300/features/history/presentation/widgets/history_day_section.dart';
-import 'package:y300/features/history/presentation/widgets/history_entry_tile.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/widgets/delayed_loading_status.dart';
-import 'package:y300/shared/widgets/inline_search_app_bar.dart';
-import 'package:y300/shared/widgets/navigation/navigation_dock_insets.dart';
+import 'package:yuri300/features/history/data/providers/history_providers.dart';
+import 'package:yuri300/features/history/domain/models/history_models.dart';
+import 'package:yuri300/features/history/domain/services/history_clock.dart';
+import 'package:yuri300/features/history/domain/services/history_date_grouping_policy.dart';
+import 'package:yuri300/features/history/presentation/controllers/history_controller.dart';
+import 'package:yuri300/features/history/presentation/history_text_resolver.dart';
+import 'package:yuri300/features/history/presentation/models/history_view_state.dart';
+import 'package:yuri300/features/history/presentation/widgets/history_day_section.dart';
+import 'package:yuri300/features/history/presentation/widgets/history_entry_tile.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/widgets/delayed_loading_status.dart';
+import 'package:yuri300/shared/widgets/inline_search_app_bar.dart';
+import 'package:yuri300/shared/widgets/navigation/navigation_dock_insets.dart';
 
 typedef HistoryEntryOpenCallback = Future<HistoryOpenResult> Function(
   BuildContext context,

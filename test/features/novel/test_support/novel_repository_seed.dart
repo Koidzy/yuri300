@@ -1,9 +1,9 @@
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/features/novel/data/repositories/sqflite_novel_chapter_sync_repository.dart';
-import 'package:y300/features/novel/data/repositories/sqflite_novel_source_metadata_repository.dart';
-import 'package:y300/features/novel/domain/models/novel_chapter_sync_models.dart';
-import 'package:y300/features/novel/domain/models/novel_source_models.dart';
-import 'package:y300/features/novel/domain/models/novel_thread_models.dart';
+import 'package:yuri300/features/novel/data/repositories/sqflite_novel_chapter_sync_repository.dart';
+import 'package:yuri300/features/novel/data/repositories/sqflite_novel_source_metadata_repository.dart';
+import 'package:yuri300/features/novel/domain/models/novel_chapter_sync_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_source_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_thread_models.dart';
 
 /// Seeds explicit persisted data through the current storage contracts.
 /// It never discovers chapters, parses forum HTML, or requests a gateway.

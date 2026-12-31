@@ -1,5 +1,5 @@
-import 'package:y300/features/cache/domain/models/forum_image_dimensions.dart';
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_dimensions.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
 
 class ForumImageLayoutHintResolver {
   const ForumImageLayoutHintResolver({this.fallbackBlockAspectRatio = 0.7});

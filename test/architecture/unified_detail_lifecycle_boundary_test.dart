@@ -49,7 +49,7 @@ import '../controllers/unified_detail_controller.dart';
 
   test('only detail controller may import the operation coordinator', () {
     const dependency =
-        "import 'package:y300/features/library_shared/presentation/services/unified_detail_operation_coordinator.dart';";
+        "import 'package:yuri300/features/library_shared/presentation/services/unified_detail_operation_coordinator.dart';";
     expect(_violations(_controller, dependency), isEmpty);
     expect(
       _violations('lib/features/comic/presentation/page.dart', dependency),

@@ -3,8 +3,8 @@ import 'dart:async';
 import 'package:fake_async/fake_async.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/messages/application/message_attention_probe_coordinator.dart';
-import 'package:y300/features/messages/application/message_attention_state.dart';
+import 'package:yuri300/features/messages/application/message_attention_probe_coordinator.dart';
+import 'package:yuri300/features/messages/application/message_attention_state.dart';
 
 const MessageAttentionOwner _owner = (
   sessionOwner: (uid: '42', revision: 1),

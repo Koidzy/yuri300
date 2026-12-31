@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_document.dart';
-import 'package:y300/features/novel/domain/models/novel_rich_block_text.dart';
-import 'package:y300/features/novel/domain/services/novel_reader_document_parser.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_document.dart';
+import 'package:yuri300/features/novel/domain/models/novel_rich_block_text.dart';
+import 'package:yuri300/features/novel/domain/services/novel_reader_document_parser.dart';
 
 void main() {
   const parser = DiscuzNovelReaderDocumentParser();

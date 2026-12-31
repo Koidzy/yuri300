@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/composer_shared/domain/repositories/composer_draft_repository.dart';
-import 'package:y300/features/composer_shared/data/services/composer_draft_attachment_maintenance_service.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_draft_models.dart';
+import 'package:yuri300/features/composer_shared/domain/repositories/composer_draft_repository.dart';
+import 'package:yuri300/features/composer_shared/data/services/composer_draft_attachment_maintenance_service.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_draft_models.dart';
 
 void main() {
   test(

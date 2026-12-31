@@ -2,17 +2,17 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_bbcode/flutter_bbcode.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_preview_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_preview_models.dart';
 import 'package:forum_markup_core/forum_markup_core.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_attachment_preview_resolvers.dart';
-import 'package:y300/features/composer_shared/domain/models/sticker_models.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_attach_bbcode_tokenizer.dart';
-import 'package:y300/features/composer_shared/domain/services/sticker_bbcode_tokenizer.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_attachment_preview.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_sticker_image.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_attachment_preview_resolvers.dart';
+import 'package:yuri300/features/composer_shared/domain/models/sticker_models.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_attach_bbcode_tokenizer.dart';
+import 'package:yuri300/features/composer_shared/domain/services/sticker_bbcode_tokenizer.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_attachment_preview.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_sticker_image.dart';
 import 'package:forum_content_renderer/forum_content_renderer.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 typedef ForumAttachPreviewImageBuilder = ComposerLocalImageBuilder;
 typedef ForumAttachPreviewFileExists = ComposerLocalFileExists;

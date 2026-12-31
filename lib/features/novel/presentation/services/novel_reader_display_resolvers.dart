@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/fonts/fonts.dart' show ResolvedFont;
-import 'package:y300/features/novel/data/models/novel_models.dart';
+import 'package:yuri300/features/fonts/fonts.dart' show ResolvedFont;
+import 'package:yuri300/features/novel/data/models/novel_models.dart';
 
 class NovelReaderPalette {
   const NovelReaderPalette({

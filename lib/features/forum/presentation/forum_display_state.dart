@@ -1,5 +1,5 @@
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/cache/domain/models/forum_image_dimensions.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_dimensions.dart';
 
 enum ForumDisplayFailureCode { loadFailed }
 

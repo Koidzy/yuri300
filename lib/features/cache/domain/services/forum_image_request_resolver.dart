@@ -1,8 +1,8 @@
-import 'package:y300/features/cache/domain/models/forum_image_cache_requests.dart';
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
-import 'package:y300/features/cache/domain/models/image_cache_keys.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/image_retention_classifier.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_cache_requests.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_keys.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/image_retention_classifier.dart';
 
 abstract interface class ForumImageRequestResolver {
   ImageCacheRequest? resolveCacheRequest(ForumImageLoadSpec spec);

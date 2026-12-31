@@ -3,11 +3,11 @@ import 'dart:async';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/core/data_source/api_result_data_read_adapter.dart';
-import 'package:y300/core/network/api_result.dart';
-import 'package:y300/features/forum/data/providers/forum_display_repository_providers.dart';
-import 'package:y300/features/updates/domain/updates_feed_models.dart';
-import 'package:y300/features/updates/presentation/updates_feed_controller.dart';
+import 'package:yuri300/core/data_source/api_result_data_read_adapter.dart';
+import 'package:yuri300/core/network/api_result.dart';
+import 'package:yuri300/features/forum/data/providers/forum_display_repository_providers.dart';
+import 'package:yuri300/features/updates/domain/updates_feed_models.dart';
+import 'package:yuri300/features/updates/presentation/updates_feed_controller.dart';
 
 ForumThreadSummary _thread(
   String tid, {

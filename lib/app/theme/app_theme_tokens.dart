@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-/// Y300 全局主题的稳定色值入口。
+/// Yuri300 全局主题的稳定色值入口。
 final class AppThemeTokens {
   const AppThemeTokens._();
 

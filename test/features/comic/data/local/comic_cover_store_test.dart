@@ -1,10 +1,10 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-import 'package:y300/features/comic/data/local/comic_cover_store.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/comic/data/repositories/local_comic_repository.dart';
+import 'package:yuri300/features/comic/data/local/comic_cover_store.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/comic/data/repositories/local_comic_repository.dart';
 import '../../../../test_support/unavailable_library_cover_store.dart';
-import 'package:y300/features/comic/domain/models/comic_models.dart';
+import 'package:yuri300/features/comic/domain/models/comic_models.dart';
 
 void main() {
   sqfliteFfiInit();

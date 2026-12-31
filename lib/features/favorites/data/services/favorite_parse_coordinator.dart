@@ -1,8 +1,8 @@
 import 'dart:async';
 
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/favorites/data/repositories/favorite_parse_job_repository.dart';
-import 'package:y300/features/favorites/domain/services/favorite_parse_service.dart';
+import 'package:yuri300/features/favorites/data/repositories/favorite_parse_job_repository.dart';
+import 'package:yuri300/features/favorites/domain/services/favorite_parse_service.dart';
 
 class DefaultFavoriteParseCoordinator implements FavoriteParseService {
   DefaultFavoriteParseCoordinator({

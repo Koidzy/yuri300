@@ -1,21 +1,21 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter/services.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/html_text_node_conversion_service.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_converter_factory.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/html_text_node_conversion_service.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_converter_factory.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/thread/data/providers/thread_repository_providers.dart';
-import 'package:y300/features/thread/domain/html_rendering/forum_html_fragment_extractor.dart';
-import 'package:y300/features/thread/domain/html_rendering/forum_html_render_input.dart';
-import 'package:y300/features/thread/domain/html_rendering/forum_html_sample_document.dart';
-import 'package:y300/features/thread/domain/models/thread_image_open_models.dart';
-import 'package:y300/features/thread/domain/thread_content_classifier.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/features/thread/presentation/thread_detail_state.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_detail_widgets.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/services/localized_error_summary.dart';
+import 'package:yuri300/features/thread/data/providers/thread_repository_providers.dart';
+import 'package:yuri300/features/thread/domain/html_rendering/forum_html_fragment_extractor.dart';
+import 'package:yuri300/features/thread/domain/html_rendering/forum_html_render_input.dart';
+import 'package:yuri300/features/thread/domain/html_rendering/forum_html_sample_document.dart';
+import 'package:yuri300/features/thread/domain/models/thread_image_open_models.dart';
+import 'package:yuri300/features/thread/domain/thread_content_classifier.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/thread/presentation/thread_detail_state.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_detail_widgets.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/services/localized_error_summary.dart';
 
 class ForumHtmlRendererPrototypePage extends ConsumerStatefulWidget {
   const ForumHtmlRendererPrototypePage({

@@ -2,16 +2,16 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
-import 'package:y300/features/reader_shared/data/export/default_reader_image_export_service.dart';
-import 'package:y300/features/reader_shared/domain/export/reader_image_export.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/features/reader_shared/data/export/default_reader_image_export_service.dart';
+import 'package:yuri300/features/reader_shared/domain/export/reader_image_export.dart';
 
 void main() {
   late Directory directory;
 
   setUp(() async {
-    directory = await Directory.systemTemp.createTemp('y300-reader-export-');
+    directory = await Directory.systemTemp.createTemp('yuri300-reader-export-');
   });
 
   tearDown(() async {
@@ -131,7 +131,7 @@ class _RecordingExportSink implements ReaderImageExportSink {
     return const ReaderImageExportDestination(
       platform: ReaderImageExportPlatform.android,
       locator: 'content://media/1',
-      displayLocation: 'Pictures/Y300',
+      displayLocation: 'Pictures/Yuri300',
     );
   }
 }

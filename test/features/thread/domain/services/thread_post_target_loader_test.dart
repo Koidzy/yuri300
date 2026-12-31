@@ -2,11 +2,11 @@ import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/core/network/api_result.dart';
-import 'package:y300/features/thread/domain/models/thread_post_target.dart';
-import 'package:y300/features/thread/domain/repositories/thread_post_locator.dart';
-import 'package:y300/features/thread/domain/services/thread_post_route_resolver.dart';
-import 'package:y300/features/thread/domain/services/thread_post_target_loader.dart';
+import 'package:yuri300/core/network/api_result.dart';
+import 'package:yuri300/features/thread/domain/models/thread_post_target.dart';
+import 'package:yuri300/features/thread/domain/repositories/thread_post_locator.dart';
+import 'package:yuri300/features/thread/domain/services/thread_post_route_resolver.dart';
+import 'package:yuri300/features/thread/domain/services/thread_post_target_loader.dart';
 
 void main() {
   final target = ThreadPostTarget(tid: '100', pid: '200', pageHint: 9);

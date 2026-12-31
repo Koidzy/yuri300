@@ -2,8 +2,8 @@ import 'dart:io';
 import 'dart:typed_data';
 
 import 'package:file_picker/file_picker.dart';
-import 'package:y300/features/backup/domain/models/local_backup_models.dart';
-import 'package:y300/features/backup/domain/services/local_backup_file_gateway.dart';
+import 'package:yuri300/features/backup/domain/models/local_backup_models.dart';
+import 'package:yuri300/features/backup/domain/services/local_backup_file_gateway.dart';
 
 typedef SaveBackupFileCall = Future<Uri?> Function({
   required String fileName,
@@ -147,7 +147,7 @@ final class FilePickerLocalBackupFileGateway implements LocalBackupFileGateway {
   }
 
   // Use FileType.any for both saving and picking because Android SAF providers
-  // frequently reject or rewrite unknown custom extensions (.y300backup).
+  // frequently reject or rewrite unknown custom extensions (.yuri300backup).
   static Future<Uri?> _defaultSaveFile({
     required String fileName,
     required Uint8List bytes,

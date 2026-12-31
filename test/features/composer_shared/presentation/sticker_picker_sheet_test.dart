@@ -6,16 +6,16 @@ import '../../../test_support/localized_test_app.dart';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
-import 'package:y300/features/cache/domain/models/image_cache_keys.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
-import 'package:y300/features/composer_shared/data/providers/composer_providers.dart';
-import 'package:y300/features/composer_shared/data/repositories/sticker_picker_preferences_repository.dart';
-import 'package:y300/features/composer_shared/domain/models/sticker_models.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_sticker_image_cache_loader.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/sticker_picker_sheet.dart';
-import 'package:y300/shared/widgets/delayed_loading_status.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_keys.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/features/composer_shared/data/providers/composer_providers.dart';
+import 'package:yuri300/features/composer_shared/data/repositories/sticker_picker_preferences_repository.dart';
+import 'package:yuri300/features/composer_shared/domain/models/sticker_models.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_sticker_image_cache_loader.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/sticker_picker_sheet.dart';
+import 'package:yuri300/shared/widgets/delayed_loading_status.dart';
 
 void main() {
   testWidgets('StickerPickerSheet shows delayed loading state', (tester) async {

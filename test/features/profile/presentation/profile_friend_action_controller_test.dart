@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/profile/presentation/profile_friend_action_controller.dart';
-import 'package:y300/features/auth/application/verified_session_owner.dart';
+import 'package:yuri300/features/profile/presentation/profile_friend_action_controller.dart';
+import 'package:yuri300/features/auth/application/verified_session_owner.dart';
 
 import '../test_support/profile_friend_operation_fixture.dart';
 

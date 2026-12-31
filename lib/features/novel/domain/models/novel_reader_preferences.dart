@@ -1,4 +1,4 @@
-import 'package:y300/features/novel/domain/models/novel_reader_spacing.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_spacing.dart';
 
 enum NovelReaderThemePreset { followApp, light, sepia, dark }
 

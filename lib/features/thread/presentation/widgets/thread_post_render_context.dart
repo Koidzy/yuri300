@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/thread/presentation/html_rendering/thread_post_html_first_body.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_detail_theme.dart';
+import 'package:yuri300/features/thread/presentation/html_rendering/thread_post_html_first_body.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_detail_theme.dart';
 
 /// Controls which interactions a reusable post card is allowed to expose.
 ///

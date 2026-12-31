@@ -1,9 +1,9 @@
 import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/composer_shared/application/composer_upload_session.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_image_upload_coordinator.dart';
+import 'package:yuri300/features/composer_shared/application/composer_upload_session.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_image_upload_coordinator.dart';
 
 void main() {
   for (final error in [false, true]) {

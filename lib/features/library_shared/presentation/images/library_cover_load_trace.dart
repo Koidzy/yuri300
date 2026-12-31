@@ -2,13 +2,13 @@ import 'dart:developer' as developer;
 
 import 'package:flutter/foundation.dart';
 
-/// Opt in with --dart-define=Y300_COVER_TRACE=true; never emits in release.
+/// Opt in with --dart-define=Yuri300_COVER_TRACE=true; never emits in release.
 class LibraryCoverLoadTrace {
   LibraryCoverLoadTrace(this.fingerprint, this.width, this.height)
     : _watch = enabled ? (Stopwatch()..start()) : null;
 
   static const enabled =
-      !kReleaseMode && bool.fromEnvironment('Y300_COVER_TRACE');
+      !kReleaseMode && bool.fromEnvironment('Yuri300_COVER_TRACE');
   final String fingerprint;
   final int? width;
   final int? height;

@@ -1,6 +1,6 @@
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/thread/domain/models/thread_post_rating_details.dart';
-import 'package:y300/features/thread/domain/models/thread_ui_feedback.dart';
+import 'package:yuri300/features/thread/domain/models/thread_post_rating_details.dart';
+import 'package:yuri300/features/thread/domain/models/thread_ui_feedback.dart';
 
 enum ThreadPostRatingsLoadStatus { idle, loading, loaded, failure }
 

@@ -1,6 +1,6 @@
 import 'dart:convert';
 
-import 'package:y300/app/navigation/main_navigation_settings.dart';
+import 'package:yuri300/app/navigation/main_navigation_settings.dart';
 
 abstract final class MainNavigationSettingsSnapshotCodec {
   static const int schemaVersion = 1;

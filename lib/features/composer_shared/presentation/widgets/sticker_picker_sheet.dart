@@ -2,12 +2,12 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/composer_shared/data/providers/composer_providers.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_sticker_group_panel.dart';
-import 'package:y300/features/composer_shared/presentation/services/composer_error_summary.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/widgets/delayed_loading_status.dart';
-import 'package:y300/shared/widgets/network_content_reveal.dart';
+import 'package:yuri300/features/composer_shared/data/providers/composer_providers.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_sticker_group_panel.dart';
+import 'package:yuri300/features/composer_shared/presentation/services/composer_error_summary.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/widgets/delayed_loading_status.dart';
+import 'package:yuri300/shared/widgets/network_content_reveal.dart';
 
 /// 表情选择底部面板。
 ///

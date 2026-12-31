@@ -1,5 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/fonts/fonts.dart';
+import 'package:yuri300/features/fonts/fonts.dart';
 
 import '../domain/models/forum_html_reader_preferences.dart';
 import 'forum_html_reader_preferences_controller.dart';

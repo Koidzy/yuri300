@@ -2,24 +2,24 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/core/network/yamibo_forum_transport_providers.dart';
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
-import 'package:y300/features/cache/domain/models/forum_image_dimensions.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/presentation/widgets/cached_library_image.dart';
+import 'package:yuri300/core/network/yamibo_forum_transport_providers.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_dimensions.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/presentation/widgets/cached_library_image.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/forum/domain/services/forum_chrome_image_adapter.dart';
-import 'package:y300/features/forum/presentation/forum_display_content_projection.dart';
-import 'package:y300/features/forum/presentation/forum_display_state.dart';
-import 'package:y300/features/forum/presentation/forum_text_resolver.dart';
-import 'package:y300/features/forum/presentation/widgets/forum_display_theme.dart';
-import 'package:y300/shared/widgets/forum_cached_avatar.dart';
-import 'package:y300/shared/widgets/forum_media_loading_style.dart';
-import 'package:y300/shared/widgets/forum_native_surface.dart';
-import 'package:y300/shared/widgets/forum_pull_to_refresh.dart';
-import 'package:y300/shared/widgets/forum_thread_badges.dart';
-import 'package:y300/shared/widgets/native_pagination_bar.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/forum/domain/services/forum_chrome_image_adapter.dart';
+import 'package:yuri300/features/forum/presentation/forum_display_content_projection.dart';
+import 'package:yuri300/features/forum/presentation/forum_display_state.dart';
+import 'package:yuri300/features/forum/presentation/forum_text_resolver.dart';
+import 'package:yuri300/features/forum/presentation/widgets/forum_display_theme.dart';
+import 'package:yuri300/shared/widgets/forum_cached_avatar.dart';
+import 'package:yuri300/shared/widgets/forum_media_loading_style.dart';
+import 'package:yuri300/shared/widgets/forum_native_surface.dart';
+import 'package:yuri300/shared/widgets/forum_pull_to_refresh.dart';
+import 'package:yuri300/shared/widgets/forum_thread_badges.dart';
+import 'package:yuri300/shared/widgets/native_pagination_bar.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 class ForumDisplayContent extends StatefulWidget {
   const ForumDisplayContent({

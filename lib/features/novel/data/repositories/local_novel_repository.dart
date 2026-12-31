@@ -2,20 +2,20 @@ import 'dart:convert';
 import 'dart:math';
 
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/library_shared/domain/repositories/library_state_repository.dart';
-import 'package:y300/features/library_shared/data/repositories/local_library_state_repository.dart';
-import 'package:y300/features/library_shared/domain/models/library_filter_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_operation_failure.dart';
-import 'package:y300/features/library_shared/domain/models/library_sort_models.dart';
-import 'package:y300/features/library_shared/domain/services/library_shelf_query_utils.dart';
-import 'package:y300/features/library_shared/domain/services/library_cover_asset_factory.dart';
-import 'package:y300/features/novel/data/models/novel_models.dart';
-import 'package:y300/features/novel/data/repositories/novel_repository.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_marks.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_anchor_format.dart';
-import 'package:y300/features/novel/domain/repositories/novel_reading_state_repository.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/library_shared/domain/repositories/library_state_repository.dart';
+import 'package:yuri300/features/library_shared/data/repositories/local_library_state_repository.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_filter_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_operation_failure.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_sort_models.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_shelf_query_utils.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_cover_asset_factory.dart';
+import 'package:yuri300/features/novel/data/models/novel_models.dart';
+import 'package:yuri300/features/novel/data/repositories/novel_repository.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_marks.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_anchor_format.dart';
+import 'package:yuri300/features/novel/domain/repositories/novel_reading_state_repository.dart';
 import 'sqflite_novel_reading_state_repository.dart';
 
 class LocalNovelRepository

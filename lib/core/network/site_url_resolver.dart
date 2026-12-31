@@ -1,4 +1,4 @@
-import 'package:y300/core/config/app_config.dart';
+import 'package:yuri300/core/config/app_config.dart';
 
 /// Resolves Discuz-provided URLs against the Yamibo site origin.
 ///

@@ -1,6 +1,6 @@
-import 'package:y300/features/cache/domain/models/document_cache_models.dart';
+import 'package:yuri300/features/cache/domain/models/document_cache_models.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/forum/data/models/forum_home_chrome_models.dart';
+import 'package:yuri300/features/forum/data/models/forum_home_chrome_models.dart';
 
 enum ForumSectionType { regular, favorite, uncategorized }
 

@@ -1,6 +1,6 @@
-import 'package:y300/features/favorites/data/services/favorite_sync_service.dart';
-import 'package:y300/features/favorites/data/repositories/local_favorite_repository.dart';
-import 'package:y300/features/favorites/domain/services/favorite_shelf_bootstrapper.dart';
+import 'package:yuri300/features/favorites/data/services/favorite_sync_service.dart';
+import 'package:yuri300/features/favorites/data/repositories/local_favorite_repository.dart';
+import 'package:yuri300/features/favorites/domain/services/favorite_shelf_bootstrapper.dart';
 
 class DefaultFavoriteShelfBootstrapper implements FavoriteShelfBootstrapper {
   DefaultFavoriteShelfBootstrapper({

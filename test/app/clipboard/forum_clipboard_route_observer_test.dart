@@ -2,7 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/clipboard/forum_clipboard_route_observer.dart';
+import 'package:yuri300/app/clipboard/forum_clipboard_route_observer.dart';
 
 void main() {
   late ForumClipboardRouteObserver observer;

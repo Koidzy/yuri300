@@ -1,15 +1,15 @@
 import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/core/network/yamibo_forum_client_provider.dart';
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
-import 'package:y300/features/cache/domain/models/forum_image_dimensions.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_provider.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_dimensions.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/forum/data/providers/forum_display_repository_providers.dart';
-import 'package:y300/features/forum/domain/services/forum_chrome_image_adapter.dart';
-import 'package:y300/features/forum/presentation/forum_display_state.dart';
-import 'package:y300/features/tags/data/providers/tag_providers.dart';
-import 'package:y300/features/tags/domain/forum_tag_lookup.dart';
+import 'package:yuri300/features/forum/data/providers/forum_display_repository_providers.dart';
+import 'package:yuri300/features/forum/domain/services/forum_chrome_image_adapter.dart';
+import 'package:yuri300/features/forum/presentation/forum_display_state.dart';
+import 'package:yuri300/features/tags/data/providers/tag_providers.dart';
+import 'package:yuri300/features/tags/domain/forum_tag_lookup.dart';
 
 class ForumDisplayArgs {
   const ForumDisplayArgs({
@@ -163,7 +163,7 @@ class ForumDisplayController extends AsyncNotifier<ForumDisplayPageState> {
 
   Future<ForumDisplayPageState> _loadQuery(
     ForumDisplayQuery query, {
-    required Y300ForumSourceScope scope,
+    required Yuri300ForumSourceScope scope,
     required ForumDisplayRepository repository,
     CacheLoadPolicy cachePolicy = CacheLoadPolicy.cacheFirst,
   }) async {
@@ -332,10 +332,10 @@ class ForumDisplayController extends AsyncNotifier<ForumDisplayPageState> {
     }
   }
 
-  bool _isCurrent(Y300ForumSourceScope scope, int generation) =>
+  bool _isCurrent(Yuri300ForumSourceScope scope, int generation) =>
       ref.mounted && scope.isCurrent && generation == _requestGeneration;
 
-  void _ensureCurrent(Y300ForumSourceScope scope) {
+  void _ensureCurrent(Yuri300ForumSourceScope scope) {
     if (!ref.mounted || !scope.isCurrent) {
       throw StateError('forum_source_scope_expired');
     }

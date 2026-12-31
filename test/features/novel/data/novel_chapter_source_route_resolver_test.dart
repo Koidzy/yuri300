@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/core/network/api_result.dart';
-import 'package:y300/features/novel/data/services/thread_post_locator_novel_chapter_source_route_resolver.dart';
-import 'package:y300/features/novel/domain/models/novel_interaction_models.dart';
-import 'package:y300/features/thread/data/services/thread_post_locator.dart';
+import 'package:yuri300/core/network/api_result.dart';
+import 'package:yuri300/features/novel/data/services/thread_post_locator_novel_chapter_source_route_resolver.dart';
+import 'package:yuri300/features/novel/domain/models/novel_interaction_models.dart';
+import 'package:yuri300/features/thread/data/services/thread_post_locator.dart';
 
 void main() {
   test('uses findpost and returns the ordinary thread page', () async {

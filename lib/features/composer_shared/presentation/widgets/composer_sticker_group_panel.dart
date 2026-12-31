@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/composer_shared/domain/models/sticker_models.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_sticker_image.dart';
-import 'package:y300/features/composer_shared/presentation/services/composer_text_resolver.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/composer_shared/domain/models/sticker_models.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_sticker_image.dart';
+import 'package:yuri300/features/composer_shared/presentation/services/composer_text_resolver.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 class ComposerStickerGroupPanel extends StatefulWidget {
   const ComposerStickerGroupPanel({

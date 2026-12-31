@@ -1,6 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/storage/data/storage_providers.dart';
-import 'package:y300/features/storage/domain/storage_root_migration.dart';
+import 'package:yuri300/features/storage/data/storage_providers.dart';
+import 'package:yuri300/features/storage/domain/storage_root_migration.dart';
 
 final storageRootMigrationControllerProvider =
     AsyncNotifierProvider<

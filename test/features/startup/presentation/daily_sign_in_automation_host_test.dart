@@ -4,9 +4,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod/legacy.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/y300_app.dart';
-import 'package:y300/features/auth/application/verified_session_owner.dart';
-import 'package:y300/features/startup/presentation/daily_sign_in_automation_host.dart';
+import 'package:yuri300/app/yuri300_app.dart';
+import 'package:yuri300/features/auth/application/verified_session_owner.dart';
+import 'package:yuri300/features/startup/presentation/daily_sign_in_automation_host.dart';
 
 const _firstOwner = (uid: '654321', revision: 1);
 const _secondOwner = (uid: '777777', revision: 2);
@@ -14,7 +14,7 @@ final _testOwnerProvider = StateProvider<VerifiedSessionOwner?>((ref) => null);
 
 void main() {
   test('the default app home keeps the automation host mounted', () {
-    expect(const Y300App().home, isA<DailySignInAutomationHost>());
+    expect(const Yuri300App().home, isA<DailySignInAutomationHost>());
   });
 
   testWidgets(

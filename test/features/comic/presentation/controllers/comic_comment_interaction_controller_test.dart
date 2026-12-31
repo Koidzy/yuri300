@@ -1,10 +1,10 @@
-import 'package:y300/features/comic/domain/services/comic_comment_loader.dart';
-import 'package:y300/features/comic/presentation/controllers/comic_comment_session_controller.dart';
+import 'package:yuri300/features/comic/domain/services/comic_comment_loader.dart';
+import 'package:yuri300/features/comic/presentation/controllers/comic_comment_session_controller.dart';
 import 'dart:async';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/comic/presentation/controllers/comic_comment_interaction_controller.dart';
-import 'package:y300/features/thread/domain/services/thread_interaction_context_loader.dart';
+import 'package:yuri300/features/comic/presentation/controllers/comic_comment_interaction_controller.dart';
+import 'package:yuri300/features/thread/domain/services/thread_interaction_context_loader.dart';
 import '../../data/comic_interaction_fixtures.dart';
 
 void main() {

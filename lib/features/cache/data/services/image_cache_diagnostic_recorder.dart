@@ -5,8 +5,8 @@ import 'dart:io' as io;
 import 'package:crypto/crypto.dart';
 import 'package:logger/logger.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/cache/data/services/y300_forum_resource_file_service.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/data/services/yuri300_forum_resource_file_service.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
 
 /// Internal stages used to locate failures without exposing resource identity.
 enum ImageCacheDiagnosticStage {

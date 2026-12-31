@@ -1,12 +1,12 @@
 import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/auth/application/verified_session_owner.dart';
-import 'package:y300/features/favorites/data/providers/favorite_providers.dart';
-import 'package:y300/features/favorites/data/repositories/favorite_parse_job_repository.dart';
-import 'package:y300/features/favorites/data/services/favorite_parse_coordinator.dart';
-import 'package:y300/features/favorites/domain/services/favorite_parse_service.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/auth/application/verified_session_owner.dart';
+import 'package:yuri300/features/favorites/data/providers/favorite_providers.dart';
+import 'package:yuri300/features/favorites/data/repositories/favorite_parse_job_repository.dart';
+import 'package:yuri300/features/favorites/data/services/favorite_parse_coordinator.dart';
+import 'package:yuri300/features/favorites/domain/services/favorite_parse_service.dart';
 
 final favoriteParseJobRepositoryProvider = Provider<FavoriteParseJobRepository>(
   (ref) => FavoriteParseJobRepository(AppDatabase.open()),

@@ -1,15 +1,15 @@
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
 
-/// Page-owned diagnostics. Release can opt in with Y300_RENDER_METRICS; no
+/// Page-owned diagnostics. Release can opt in with Yuri300_RENDER_METRICS; no
 /// content, URL or filesystem identity crosses the numeric snapshot boundary.
 final class ThreadImageVisibilityDiagnostics
     implements ForumHtmlImageVisibilityObserver {
   ThreadImageVisibilityDiagnostics({
     bool enabled =
-        kDebugMode || const bool.fromEnvironment('Y300_RENDER_METRICS'),
+        kDebugMode || const bool.fromEnvironment('Yuri300_RENDER_METRICS'),
     void Function(String)? writeLog,
   }) : _enabled = enabled,
        _writeLog = writeLog ?? debugPrint,

@@ -1,23 +1,23 @@
-import 'package:y300/features/comic/presentation/widgets/comic_comment_scroll_support.dart';
+import 'package:yuri300/features/comic/presentation/widgets/comic_comment_scroll_support.dart';
 import 'dart:async';
-import 'package:y300/features/comic/presentation/comic_comment_presentation_store.dart';
+import 'package:yuri300/features/comic/presentation/comic_comment_presentation_store.dart';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/foundation.dart';
-import 'package:y300/features/comic/presentation/comic_comment_body_projector.dart';
-import 'package:y300/features/comic/domain/models/comic_comment_models.dart';
-import 'package:y300/features/comic/presentation/comic_comment_content_projection.dart';
-import 'package:y300/features/comic/presentation/controllers/comic_comment_content_projection_controller.dart';
-import 'package:y300/features/comic/presentation/controllers/comic_comment_session_controller.dart';
-import 'package:y300/features/comic/presentation/controllers/comic_comment_interaction_controller.dart';
-import 'package:y300/features/comic/presentation/widgets/comic_comment_action_bar.dart';
-import 'package:y300/features/comic/presentation/widgets/comic_comment_list_surface.dart';
-import 'package:y300/features/comic/presentation/widgets/comic_comment_surface.dart';
-import 'package:y300/features/reader_shared/presentation/engine/reader_tail_surface.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_detail_theme.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_post_render_context.dart';
-import 'package:y300/shared/widgets/transient_feedback.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/comic/presentation/comic_comment_body_projector.dart';
+import 'package:yuri300/features/comic/domain/models/comic_comment_models.dart';
+import 'package:yuri300/features/comic/presentation/comic_comment_content_projection.dart';
+import 'package:yuri300/features/comic/presentation/controllers/comic_comment_content_projection_controller.dart';
+import 'package:yuri300/features/comic/presentation/controllers/comic_comment_session_controller.dart';
+import 'package:yuri300/features/comic/presentation/controllers/comic_comment_interaction_controller.dart';
+import 'package:yuri300/features/comic/presentation/widgets/comic_comment_action_bar.dart';
+import 'package:yuri300/features/comic/presentation/widgets/comic_comment_list_surface.dart';
+import 'package:yuri300/features/comic/presentation/widgets/comic_comment_surface.dart';
+import 'package:yuri300/features/reader_shared/presentation/engine/reader_tail_surface.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_detail_theme.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_post_render_context.dart';
+import 'package:yuri300/shared/widgets/transient_feedback.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 /// Maps one comment session into the neutral reader tail contract.
 ///

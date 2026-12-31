@@ -1,5 +1,5 @@
-import 'package:y300/features/cache/domain/models/storage_usage_models.dart';
-import 'package:y300/features/profile/domain/repositories/blog_draft_repository.dart';
+import 'package:yuri300/features/cache/domain/models/storage_usage_models.dart';
+import 'package:yuri300/features/profile/domain/repositories/blog_draft_repository.dart';
 
 class BlogDraftStorageAccountingAdapter implements StorageAccountingAdapter {
   const BlogDraftStorageAccountingAdapter({

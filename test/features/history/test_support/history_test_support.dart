@@ -1,10 +1,10 @@
 import 'dart:async';
 
-import 'package:y300/features/history/domain/models/history_models.dart';
-import 'package:y300/features/history/domain/repositories/history_repository.dart';
-import 'package:y300/features/history/domain/services/history_use_cases.dart';
-import 'package:y300/features/history/domain/services/history_visit_draft_normalizer.dart';
-import 'package:y300/features/history/presentation/controllers/history_controller.dart';
+import 'package:yuri300/features/history/domain/models/history_models.dart';
+import 'package:yuri300/features/history/domain/repositories/history_repository.dart';
+import 'package:yuri300/features/history/domain/services/history_use_cases.dart';
+import 'package:yuri300/features/history/domain/services/history_visit_draft_normalizer.dart';
+import 'package:yuri300/features/history/presentation/controllers/history_controller.dart';
 
 class MemoryHistoryRepository implements HistoryRepository {
   MemoryHistoryRepository([Iterable<HistoryEntry> initial = const []]) {

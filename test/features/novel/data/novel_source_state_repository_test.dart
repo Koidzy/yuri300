@@ -3,10 +3,10 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart' as p;
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/novel/data/repositories/sqflite_novel_source_state_repository.dart';
-import 'package:y300/features/novel/domain/models/novel_chapter_sync_models.dart';
-import 'package:y300/features/novel/domain/models/novel_source_models.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/novel/data/repositories/sqflite_novel_source_state_repository.dart';
+import 'package:yuri300/features/novel/domain/models/novel_chapter_sync_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_source_models.dart';
 
 void main() {
   sqfliteFfiInit();
@@ -14,7 +14,7 @@ void main() {
 
   test('source metadata, hydration state, and checkpoint round trip', () async {
     final temp = await Directory.systemTemp.createTemp(
-      'y300-novel-source-state-',
+      'yuri300-novel-source-state-',
     );
     final dbPath = p.join(temp.path, 'source-state.db');
     final db = await AppDatabase.open(databaseName: dbPath);

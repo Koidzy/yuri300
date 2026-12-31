@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/comic/domain/services/comic_catalog_miss_policy.dart';
+import 'package:yuri300/features/comic/domain/services/comic_catalog_miss_policy.dart';
 
 void main() {
   group('DefaultComicCatalogMissPolicy', () {

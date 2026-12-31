@@ -2,7 +2,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
-import 'package:y300/features/thread/domain/contracts/thread_body_reading_observer.dart';
+import 'package:yuri300/features/thread/domain/contracts/thread_body_reading_observer.dart';
 
 /// Measures mounted bodies only. The route owns visibility and persistence;
 /// this object owns short-lived layout handles and the one initial restoration.

@@ -1,8 +1,8 @@
 import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/fonts/domain/models/font_library_failure.dart';
-import 'package:y300/features/fonts/domain/services/font_file_validator.dart';
+import 'package:yuri300/features/fonts/domain/models/font_library_failure.dart';
+import 'package:yuri300/features/fonts/domain/services/font_file_validator.dart';
 
 import '../test_support/font_test_fixtures.dart';
 

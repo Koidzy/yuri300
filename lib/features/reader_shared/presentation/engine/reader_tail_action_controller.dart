@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
-import 'package:y300/features/reader_shared/presentation/engine/reader_tail_surface.dart';
+import 'package:yuri300/features/reader_shared/presentation/engine/reader_tail_surface.dart';
 
 /// Tracks only mounted tail rows, using their real viewport geometry. In
 /// particular, cache-extent construction is not evidence of visibility.

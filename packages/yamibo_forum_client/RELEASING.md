@@ -23,7 +23,7 @@ dart doc
 dart pub publish --dry-run
 ```
 
-Then run the Y300 integration gate from the repository root:
+Then run the Yuri300 integration gate from the repository root:
 
 ```text
 flutter pub get
@@ -38,10 +38,10 @@ flutter test
 git diff --check
 ```
 
-Verify that forum/thread remain HTML-first, ingestion and comic reads remain Discuz v4, author-filtered novel posts remain `version=1`, and Y300 still uses its single Host transport for Cookie, formhash, WAF, resources, and commands.
+Verify that forum/thread remain HTML-first, ingestion and comic reads remain Discuz v4, author-filtered novel posts remain `version=1`, and Yuri300 still uses its single Host transport for Cookie, formhash, WAF, resources, and commands.
 
 ## Packaging inspection
 
-Inspect the dry-run file list. It must not include `pubspec.lock`, generated API docs, private fixtures, local diagnostics, Cookie data, or Y300 application sources. Confirm that the example imports only public package entry points.
+Inspect the dry-run file list. It must not include `pubspec.lock`, generated API docs, private fixtures, local diagnostics, Cookie data, or Yuri300 application sources. Confirm that the example imports only public package entry points.
 
 Only after all checks pass should a maintainer decide separately whether to commit, tag, push, or publish.

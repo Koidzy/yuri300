@@ -4,12 +4,12 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart' as p;
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-import 'package:y300/core/preferences/preference_keys.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/novel/data/preferences/novel_interaction_preferences_legacy_source.dart';
-import 'package:y300/features/novel/data/preferences/shared_preferences_novel_interaction_preferences_repository.dart';
-import 'package:y300/features/novel/domain/models/novel_interaction_models.dart';
+import 'package:yuri300/core/preferences/preference_keys.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/novel/data/preferences/novel_interaction_preferences_legacy_source.dart';
+import 'package:yuri300/features/novel/data/preferences/shared_preferences_novel_interaction_preferences_repository.dart';
+import 'package:yuri300/features/novel/domain/models/novel_interaction_models.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -22,7 +22,7 @@ void main() {
 
   setUp(() async {
     SharedPreferences.setMockInitialValues(<String, Object>{});
-    temp = await Directory.systemTemp.createTemp('y300-novel-interaction-');
+    temp = await Directory.systemTemp.createTemp('yuri300-novel-interaction-');
     dbPath = p.join(temp.path, 'interaction.db');
     db = await AppDatabase.open(databaseName: dbPath);
   });

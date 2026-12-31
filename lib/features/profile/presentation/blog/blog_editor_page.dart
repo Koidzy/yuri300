@@ -2,29 +2,29 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/composer_shared/data/providers/composer_providers.dart';
-import 'package:y300/features/profile/presentation/blog/blog_editor_media_controller.dart';
-import 'package:y300/features/profile/presentation/blog/blog_rich_text_controller.dart';
-import 'package:y300/features/profile/presentation/blog/blog_rich_text_toolbar.dart';
-import 'package:y300/features/profile/data/providers/blog_draft_providers.dart';
-import 'package:y300/features/profile/domain/models/blog_draft_snapshot.dart';
-import 'package:y300/features/profile/presentation/blog/blog_draft_coordinator.dart';
-import 'package:y300/features/profile/presentation/blog/blog_draft_mapper.dart';
-import 'package:y300/features/profile/presentation/blog/blog_draft_status.dart';
-import 'package:y300/features/profile/presentation/blog/blog_composer_layout.dart';
-import 'package:y300/features/profile/presentation/profile_blog_page.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_app_bar_action_style.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_settings_sheet.dart';
-import 'package:y300/features/profile/data/providers/profile_read_providers.dart';
-import 'package:y300/features/profile/presentation/blog/blog_editor_controller.dart';
-import 'package:y300/features/profile/presentation/blog/blog_editor_fields.dart';
-import 'package:y300/features/profile/presentation/blog/blog_editor_preview.dart';
-import 'package:y300/features/profile/presentation/blog/blog_editor_settings.dart';
-import 'package:y300/features/profile/presentation/blog/blog_editor_state.dart';
-import 'package:y300/features/profile/presentation/blog/blog_web_navigation.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/services/localized_error_summary.dart';
+import 'package:yuri300/features/composer_shared/data/providers/composer_providers.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_editor_media_controller.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_rich_text_controller.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_rich_text_toolbar.dart';
+import 'package:yuri300/features/profile/data/providers/blog_draft_providers.dart';
+import 'package:yuri300/features/profile/domain/models/blog_draft_snapshot.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_draft_coordinator.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_draft_mapper.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_draft_status.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_composer_layout.dart';
+import 'package:yuri300/features/profile/presentation/profile_blog_page.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_app_bar_action_style.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_settings_sheet.dart';
+import 'package:yuri300/features/profile/data/providers/profile_read_providers.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_editor_controller.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_editor_fields.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_editor_preview.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_editor_settings.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_editor_state.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_web_navigation.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/services/localized_error_summary.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 typedef BlogEditorResult = ({UserBlogReceipt receipt, String subject});
@@ -574,7 +574,7 @@ class _BlogEditorPageState extends ConsumerState<BlogEditorPage>
       isScrollControlled: true,
       useSafeArea: true,
       showDragHandle: false,
-      backgroundColor: Theme.of(context).y300NativeContent.card,
+      backgroundColor: Theme.of(context).yuri300NativeContent.card,
       builder: (sheetContext) => ValueListenableBuilder<BlogEditorState>(
         valueListenable: _controller,
         builder: (context, state, _) {
@@ -640,7 +640,7 @@ class _BlogEditorPageState extends ConsumerState<BlogEditorPage>
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final native = Theme.of(context).y300NativeContent;
+    final native = Theme.of(context).yuri300NativeContent;
     final creating = widget.target.action == UserBlogAction.create;
     final owner =
         'blog-editor-${widget.target.actorUserId}-${widget.target.blogId ?? 'new'}';

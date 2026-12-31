@@ -1,9 +1,9 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:sqflite/sqflite.dart' show Database;
 import 'package:sqflite_common_ffi/sqflite_ffi.dart' hide Database;
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/library_shared/data/preferences/library_view_preferences_legacy_source.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/library_shared/data/preferences/library_view_preferences_legacy_source.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
 
 void main() {
   sqfliteFfiInit();

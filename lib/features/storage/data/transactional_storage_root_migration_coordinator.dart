@@ -4,11 +4,11 @@ import 'dart:typed_data';
 
 import 'package:crypto/crypto.dart';
 import 'package:path/path.dart' as p;
-import 'package:y300/features/storage/data/storage_location_repository.dart';
-import 'package:y300/features/storage/data/storage_root_migration_checkpoint_store.dart';
-import 'package:y300/features/storage/data/storage_root_migration_file_operations.dart';
-import 'package:y300/features/storage/domain/download_storage_layout.dart';
-import 'package:y300/features/storage/domain/storage_root_migration.dart';
+import 'package:yuri300/features/storage/data/storage_location_repository.dart';
+import 'package:yuri300/features/storage/data/storage_root_migration_checkpoint_store.dart';
+import 'package:yuri300/features/storage/data/storage_root_migration_file_operations.dart';
+import 'package:yuri300/features/storage/domain/download_storage_layout.dart';
+import 'package:yuri300/features/storage/domain/storage_root_migration.dart';
 
 final class TransactionalStorageRootMigrationCoordinator
     implements StorageRootMigrationCoordinator {
@@ -586,7 +586,7 @@ final class TransactionalStorageRootMigrationCoordinator
         continue;
       }
       // A custom root may be a shared public folder such as Movies. Only the
-      // well-known Y300 entries are owned by this migration; unrelated
+      // well-known Yuri300 entries are owned by this migration; unrelated
       // top-level content must remain untouched and must not block the move.
     }
     entries.sort(
@@ -1144,7 +1144,7 @@ final class TransactionalStorageRootMigrationCoordinator
     final destination = _targetPath(targetRoot, relativePath);
     return p.join(
       p.dirname(destination),
-      '.y300-migration-${digest.substring(0, 16)}.part',
+      '.yuri300-migration-${digest.substring(0, 16)}.part',
     );
   }
 
@@ -1155,7 +1155,7 @@ final class TransactionalStorageRootMigrationCoordinator
   bool _isTransientFile(String name) {
     return name.endsWith('.part') ||
         name.contains('.tmp-') ||
-        (name.startsWith('.y300-migration-') && name.endsWith('.part'));
+        (name.startsWith('.yuri300-migration-') && name.endsWith('.part'));
   }
 }
 

@@ -1,21 +1,21 @@
 import 'dart:io' as io;
 import 'dart:typed_data';
 
-import 'package:y300/features/library_shared/data/services/library_cover_thumbnail_store.dart';
-import 'package:y300/features/library_shared/domain/models/library_cover_asset.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_thumbnail_store.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_cover_asset.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/cache/data/services/cache_maintenance_service.dart';
-import 'package:y300/features/cache/data/services/cache_budget_coordinator.dart';
-import 'package:y300/features/cache/data/services/storage_accounting_service.dart';
-import 'package:y300/features/cache/domain/models/cache_capacity_models.dart';
-import 'package:y300/features/cache/domain/models/cache_maintenance_models.dart';
-import 'package:y300/features/cache/domain/models/document_cache_models.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
-import 'package:y300/features/cache/domain/models/parsed_snapshot_cache_models.dart';
-import 'package:y300/features/cache/domain/models/storage_usage_models.dart';
-import 'package:y300/features/fonts/data/repositories/file_font_library_repository.dart';
-import 'package:y300/features/fonts/data/services/font_library_storage_accounting_adapter.dart';
+import 'package:yuri300/features/cache/data/services/cache_maintenance_service.dart';
+import 'package:yuri300/features/cache/data/services/cache_budget_coordinator.dart';
+import 'package:yuri300/features/cache/data/services/storage_accounting_service.dart';
+import 'package:yuri300/features/cache/domain/models/cache_capacity_models.dart';
+import 'package:yuri300/features/cache/domain/models/cache_maintenance_models.dart';
+import 'package:yuri300/features/cache/domain/models/document_cache_models.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/features/cache/domain/models/parsed_snapshot_cache_models.dart';
+import 'package:yuri300/features/cache/domain/models/storage_usage_models.dart';
+import 'package:yuri300/features/fonts/data/repositories/file_font_library_repository.dart';
+import 'package:yuri300/features/fonts/data/services/font_library_storage_accounting_adapter.dart';
 
 import '../../fonts/test_support/font_test_fixtures.dart';
 

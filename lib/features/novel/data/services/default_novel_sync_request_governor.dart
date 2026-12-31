@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:y300/features/novel/domain/services/novel_sync_request_governor.dart';
+import 'package:yuri300/features/novel/domain/services/novel_sync_request_governor.dart';
 
 // 350ms: halved from 700ms to cut the serial author-floor crawl wait that
 // made opening a long novel take minutes. Still paced (300X proved the server

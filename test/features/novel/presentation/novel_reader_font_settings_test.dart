@@ -4,13 +4,13 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:y300/features/fonts/fonts.dart';
-import 'package:y300/features/fonts/domain/repositories/font_library_repository.dart';
-import 'package:y300/features/fonts/domain/services/font_import_picker.dart';
-import 'package:y300/features/fonts/domain/services/font_runtime_loader.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_preferences.dart';
-import 'package:y300/features/novel/presentation/widgets/novel_reader_display_settings_sheet.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/fonts/fonts.dart';
+import 'package:yuri300/features/fonts/domain/repositories/font_library_repository.dart';
+import 'package:yuri300/features/fonts/domain/services/font_import_picker.dart';
+import 'package:yuri300/features/fonts/domain/services/font_runtime_loader.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_preferences.dart';
+import 'package:yuri300/features/novel/presentation/widgets/novel_reader_display_settings_sheet.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 import '../../../test_support/localized_test_app.dart';
 

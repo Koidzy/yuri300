@@ -1,9 +1,9 @@
 import 'dart:async';
 
 import 'package:flutter/foundation.dart';
-import 'package:y300/features/library_shared/data/services/flutter_local_notification_client.dart';
-import 'package:y300/features/library_shared/domain/services/library_task_notification_client.dart';
-import 'package:y300/features/library_shared/domain/services/library_task_notification_service.dart';
+import 'package:yuri300/features/library_shared/data/services/flutter_local_notification_client.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_task_notification_client.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_task_notification_service.dart';
 
 /// Default [LibraryTaskNotificationService].
 ///

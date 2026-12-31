@@ -2,7 +2,7 @@ import 'dart:convert';
 
 import 'package:crypto/crypto.dart';
 import 'package:flutter/foundation.dart';
-import 'package:y300/features/thread/domain/models/post_edit_diagnostic_models.dart';
+import 'package:yuri300/features/thread/domain/models/post_edit_diagnostic_models.dart';
 
 final class DefaultPostEditContractDiagnosticRecorder
     implements PostEditContractDiagnosticRecorder {

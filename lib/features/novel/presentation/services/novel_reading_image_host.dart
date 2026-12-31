@@ -1,5 +1,5 @@
 import 'package:flutter/widgets.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
 
 /// Tracks only already mounted image widgets; it never requests hidden images.
 final class NovelReadingImageTracker {

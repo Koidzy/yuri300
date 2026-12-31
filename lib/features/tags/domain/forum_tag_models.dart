@@ -1,4 +1,4 @@
-import 'package:y300/core/utils/parse_utils.dart';
+import 'package:yuri300/core/utils/parse_utils.dart';
 
 class ForumTagDefinition {
   const ForumTagDefinition({

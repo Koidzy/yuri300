@@ -1,8 +1,8 @@
 import 'package:fake_async/fake_async.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/library_shared/data/services/library_task_notification_service_impl.dart';
-import 'package:y300/features/library_shared/domain/services/library_task_notification_client.dart';
-import 'package:y300/features/library_shared/domain/services/library_task_notification_service.dart';
+import 'package:yuri300/features/library_shared/data/services/library_task_notification_service_impl.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_task_notification_client.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_task_notification_service.dart';
 
 void main() {
   group('FlutterLocalLibraryTaskNotificationService', () {

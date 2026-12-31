@@ -3,20 +3,20 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/core/network/yamibo_forum_transport_providers.dart';
-import 'package:y300/features/auth/application/auth_session_controller.dart';
-import 'package:y300/features/auth/presentation/login_page.dart';
-import 'package:y300/features/profile/presentation/blog/blog_content_link_navigation.dart';
-import 'package:y300/features/profile/presentation/profile_action_navigation.dart';
-import 'package:y300/features/auth/application/verified_session_owner.dart';
-import 'package:y300/features/profile/presentation/user_profile_controller.dart';
-import 'package:y300/features/profile/presentation/widgets/profile_content.dart';
-import 'package:y300/features/profile/presentation/widgets/profile_identity_card.dart';
-import 'package:y300/features/profile/presentation/widgets/profile_page_body.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/services/localized_error_summary.dart';
-import 'package:y300/shared/widgets/network_content_reveal.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/core/network/yamibo_forum_transport_providers.dart';
+import 'package:yuri300/features/auth/application/auth_session_controller.dart';
+import 'package:yuri300/features/auth/presentation/login_page.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_content_link_navigation.dart';
+import 'package:yuri300/features/profile/presentation/profile_action_navigation.dart';
+import 'package:yuri300/features/auth/application/verified_session_owner.dart';
+import 'package:yuri300/features/profile/presentation/user_profile_controller.dart';
+import 'package:yuri300/features/profile/presentation/widgets/profile_content.dart';
+import 'package:yuri300/features/profile/presentation/widgets/profile_identity_card.dart';
+import 'package:yuri300/features/profile/presentation/widgets/profile_page_body.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/services/localized_error_summary.dart';
+import 'package:yuri300/shared/widgets/network_content_reveal.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 export 'user_profile_controller.dart';
@@ -167,7 +167,7 @@ class _ProfilePageState extends ConsumerState<_ProfilePage> {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final colors = Theme.of(context).y300NativeContent;
+    final colors = Theme.of(context).yuri300NativeContent;
     final owner = ref.watch(verifiedSessionOwnerProvider);
     ref.listen(
       widget.isMyProfile
@@ -370,7 +370,7 @@ class _ProfileStatus extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final colors = Theme.of(context).y300NativeContent;
+    final colors = Theme.of(context).yuri300NativeContent;
     return Padding(
       padding: const EdgeInsets.symmetric(vertical: 32),
       child: Column(

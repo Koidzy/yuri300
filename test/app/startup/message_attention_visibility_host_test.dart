@@ -4,9 +4,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/app/startup/message_attention_visibility_host.dart';
-import 'package:y300/features/messages/application/message_attention_controller.dart';
-import 'package:y300/features/messages/application/message_attention_providers.dart';
+import 'package:yuri300/app/startup/message_attention_visibility_host.dart';
+import 'package:yuri300/features/messages/application/message_attention_controller.dart';
+import 'package:yuri300/features/messages/application/message_attention_providers.dart';
 
 import '../../test_support/localized_test_app.dart';
 

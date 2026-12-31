@@ -2,8 +2,8 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/messages/application/message_attention_controller.dart';
-import 'package:y300/features/messages/application/message_attention_providers.dart';
+import 'package:yuri300/features/messages/application/message_attention_controller.dart';
+import 'package:yuri300/features/messages/application/message_attention_providers.dart';
 
 final messageAttentionRouteObserverProvider =
     Provider<MessageAttentionRouteObserver>((ref) {

@@ -1,6 +1,6 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/messages/application/message_attention_probe_runtime_provider.dart';
+import 'package:yuri300/features/messages/application/message_attention_probe_runtime_provider.dart';
 
 /// Owns foreground eligibility for optional calibration across all App routes.
 class MessageAttentionProbeHost extends ConsumerStatefulWidget {

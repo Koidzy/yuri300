@@ -2,8 +2,8 @@ import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/library_shared/presentation/widgets/cover_focal_point_picker.dart';
-import 'package:y300/l10n/app_localizations_zh.dart';
+import 'package:yuri300/features/library_shared/presentation/widgets/cover_focal_point_picker.dart';
+import 'package:yuri300/l10n/app_localizations_zh.dart';
 
 import '../../../../test_support/localized_test_app.dart';
 

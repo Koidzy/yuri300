@@ -1,53 +1,53 @@
 import 'dart:async';
 
-import 'package:y300/app/content_rendering/native_forum_html_render_theme_factory.dart';
+import 'package:yuri300/app/content_rendering/native_forum_html_render_theme_factory.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/core/network/yamibo_forum_transport_providers.dart';
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/auth/presentation/login_page.dart';
-import 'package:y300/features/profile/presentation/blog/blog_comment_page.dart';
-import 'package:y300/features/profile/presentation/blog/blog_content_actions.dart';
-import 'package:y300/features/profile/presentation/blog/blog_detail_failure_feedback.dart';
-import 'package:y300/features/profile/presentation/blog/blog_detail_header.dart';
-import 'package:y300/features/profile/presentation/blog/blog_detail_metadata.dart';
-import 'package:y300/features/profile/presentation/blog/blog_history_visit_observer.dart';
-import 'package:y300/features/profile/presentation/blog/blog_surface.dart';
-import 'package:y300/features/profile/presentation/blog/blog_scope_pager.dart';
-import 'package:y300/features/profile/presentation/blog/blog_text_tabs.dart';
-import 'package:y300/features/profile/presentation/blog/blog_image_reader_page.dart';
-import 'package:y300/features/profile/presentation/blog/blog_action_page.dart';
-import 'package:y300/features/profile/presentation/blog/blog_editor_routes.dart';
-import 'package:y300/features/profile/presentation/blog/blog_web_navigation.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/core/network/yamibo_forum_transport_providers.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/auth/presentation/login_page.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_comment_page.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_content_actions.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_detail_failure_feedback.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_detail_header.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_detail_metadata.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_history_visit_observer.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_surface.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_scope_pager.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_text_tabs.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_image_reader_page.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_action_page.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_editor_routes.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_web_navigation.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/profile/presentation/blog/blog_feed_controller.dart';
-import 'package:y300/features/profile/presentation/blog/blog_detail_controller.dart';
-import 'package:y300/features/profile/presentation/blog/blog_read_providers.dart';
-import 'package:y300/features/profile/presentation/blog/blog_read_view.dart';
-import 'package:y300/features/profile/presentation/blog/blog_content_link_navigation.dart';
-import 'package:y300/features/profile/presentation/blog/blog_content_projection.dart';
-import 'package:y300/features/profile/presentation/blog/blog_content_projection_provider.dart';
-import 'package:y300/features/profile/data/providers/profile_read_providers.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_feed_controller.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_detail_controller.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_read_providers.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_read_view.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_content_link_navigation.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_content_projection.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_content_projection_provider.dart';
+import 'package:yuri300/features/profile/data/providers/profile_read_providers.dart';
 
-import 'package:y300/features/profile/presentation/profile_text_resolver.dart';
-import 'package:y300/features/profile/presentation/profile_user_link.dart';
-import 'package:y300/shared/widgets/network_content_reveal.dart';
-import 'package:y300/shared/widgets/scroll_to_top.dart';
-import 'package:y300/features/profile/presentation/widgets/feed_pagination_scroll_controller.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/widgets/delayed_loading_status.dart';
-import 'package:y300/shared/widgets/forum_cached_avatar.dart';
-import 'package:y300/shared/widgets/forum_content_spacing.dart';
-import 'package:y300/shared/widgets/native_pagination_bar.dart';
-import 'package:y300/shared/widgets/navigation/navigation_dock_insets.dart';
-import 'package:y300/shared/widgets/transient_feedback.dart';
+import 'package:yuri300/features/profile/presentation/profile_text_resolver.dart';
+import 'package:yuri300/features/profile/presentation/profile_user_link.dart';
+import 'package:yuri300/shared/widgets/network_content_reveal.dart';
+import 'package:yuri300/shared/widgets/scroll_to_top.dart';
+import 'package:yuri300/features/profile/presentation/widgets/feed_pagination_scroll_controller.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/widgets/delayed_loading_status.dart';
+import 'package:yuri300/shared/widgets/forum_cached_avatar.dart';
+import 'package:yuri300/shared/widgets/forum_content_spacing.dart';
+import 'package:yuri300/shared/widgets/native_pagination_bar.dart';
+import 'package:yuri300/shared/widgets/navigation/navigation_dock_insets.dart';
+import 'package:yuri300/shared/widgets/transient_feedback.dart';
 
-export 'package:y300/features/profile/presentation/blog/blog_feed_controller.dart';
-export 'package:y300/features/profile/presentation/blog/blog_detail_controller.dart';
-export 'package:y300/features/profile/presentation/blog/blog_read_providers.dart';
+export 'package:yuri300/features/profile/presentation/blog/blog_feed_controller.dart';
+export 'package:yuri300/features/profile/presentation/blog/blog_detail_controller.dart';
+export 'package:yuri300/features/profile/presentation/blog/blog_read_providers.dart';
 
 class ProfileBlogPage extends ConsumerStatefulWidget {
   const ProfileBlogPage({
@@ -107,7 +107,7 @@ class _ProfileBlogPageState extends ConsumerState<ProfileBlogPage> {
       initialPersonalCategoryId: widget.initialPersonalCategoryId,
     );
     final controller = ref.watch(profileBlogListProvider(args));
-    final palette = Theme.of(context).y300NativeContent;
+    final palette = Theme.of(context).yuri300NativeContent;
     final l10n = AppLocalizations.of(context);
     final referer = ref.watch(forumImageRefererProvider);
     return BlogReadView<UserBlogDirectoryPageState>(
@@ -205,7 +205,7 @@ class _ProfileBlogFeedPage extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
-    final palette = Theme.of(context).y300NativeContent;
+    final palette = Theme.of(context).yuri300NativeContent;
     return Column(
       children: [
         if (state.query.scope == UserBlogFeedScope.public)
@@ -360,7 +360,7 @@ class _ProfileBlogDetailPageState extends ConsumerState<ProfileBlogDetailPage> {
       lastCommentPage: widget.lastCommentPage,
     );
     final controller = ref.watch(profileBlogDetailProvider((query, this)));
-    final palette = Theme.of(context).y300NativeContent;
+    final palette = Theme.of(context).yuri300NativeContent;
     final referer = ref.watch(forumImageRefererProvider);
     final l10n = AppLocalizations.of(context);
     return BlogDetailFailureFeedback(
@@ -560,7 +560,7 @@ class _ProfileBlogListContent extends StatefulWidget {
   final UserBlogDirectoryPageState state;
   final bool isActive;
   final String? accountId;
-  final Y300NativeContentColors palette;
+  final Yuri300NativeContentColors palette;
   final String imageReferer;
   final ValueChanged<UserBlogSummary> onOpenBlog;
   final void Function(UserBlogSummary item, UserBlogAction action) onAction;
@@ -816,7 +816,7 @@ class _ProfileBlogListCard extends ConsumerWidget {
 
   final UserBlogSummary item;
   final UserBlogDirectoryReadCapabilities? capabilities;
-  final Y300NativeContentColors palette;
+  final Yuri300NativeContentColors palette;
   final String imageReferer;
   final VoidCallback onTap;
   final ValueChanged<UserBlogAction> onAction;
@@ -1010,7 +1010,7 @@ class _ProfileBlogEmptyState extends StatelessWidget {
   const _ProfileBlogEmptyState({required this.message, required this.palette});
 
   final String message;
-  final Y300NativeContentColors palette;
+  final Yuri300NativeContentColors palette;
 
   @override
   Widget build(BuildContext context) {
@@ -1051,7 +1051,7 @@ class _ProfileBlogDetailContent extends StatelessWidget {
 
   final UserBlogDetailData data;
   final UserBlogDetailReadCapabilities? capabilities;
-  final Y300NativeContentColors palette;
+  final Yuri300NativeContentColors palette;
   final String imageReferer;
   final void Function(UserBlogCommentAction, UserBlogComment?) onComment;
   final ValueChanged<UserBlogAction> onArticleAction;
@@ -1225,7 +1225,7 @@ class _BlogDetailCard extends ConsumerWidget {
 
   final UserBlogDetailData data;
   final UserBlogDetailReadCapabilities? capabilities;
-  final Y300NativeContentColors palette;
+  final Yuri300NativeContentColors palette;
   final String imageReferer;
   final Uri? linkBaseUri;
   final ValueChanged<String> onOpenLink;
@@ -1397,7 +1397,7 @@ class _CommentCard extends ConsumerWidget {
   final UserBlogDetailData article;
   final UserBlogComment comment;
   final UserBlogDetailReadCapabilities? capabilities;
-  final Y300NativeContentColors palette;
+  final Yuri300NativeContentColors palette;
   final String imageReferer;
   final ValueChanged<UserBlogCommentAction> onAction;
   final Uri? linkBaseUri;
@@ -1516,7 +1516,7 @@ class _BlogAuthorMetadata extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final native = theme.y300NativeContent;
+    final native = theme.yuri300NativeContent;
     final showAuthor = name?.trim().isNotEmpty == true;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -1600,7 +1600,7 @@ class _ProfileBlogError extends StatelessWidget {
   });
 
   final Object? error;
-  final Y300NativeContentColors palette;
+  final Yuri300NativeContentColors palette;
   final VoidCallback onRetry;
   final VoidCallback onOpenWeb;
   final VoidCallback onLogin;

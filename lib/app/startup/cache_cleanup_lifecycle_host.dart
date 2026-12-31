@@ -2,8 +2,8 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/app/storage/storage_accounting_providers.dart';
-import 'package:y300/features/cache/domain/models/cache_maintenance_models.dart';
+import 'package:yuri300/app/storage/storage_accounting_providers.dart';
+import 'package:yuri300/features/cache/domain/models/cache_maintenance_models.dart';
 
 /// Clears the managed cache whenever the app leaves the foreground.
 ///

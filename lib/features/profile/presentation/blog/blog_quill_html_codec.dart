@@ -4,8 +4,8 @@ import 'package:flutter_quill/flutter_quill.dart';
 import 'package:flutter_quill/quill_delta.dart';
 import 'package:html/dom.dart' as dom;
 import 'package:html/parser.dart' as html;
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_size_mapping.dart';
-import 'package:y300/features/profile/presentation/blog/blog_body_text_codec.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_size_mapping.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_body_text_codec.dart';
 
 const blogQuillImageEmbedType = 'blogImage';
 const blogQuillHtmlEmbedType = 'blogHtml';

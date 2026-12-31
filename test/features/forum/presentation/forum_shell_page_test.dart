@@ -4,15 +4,15 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart'
     hide ForumHomeRepository, ForumHomeFavoriteForum;
-import 'package:y300/core/config/app_config.dart';
-import 'package:y300/core/network/api_result.dart';
-import 'package:y300/features/cache/domain/models/document_cache_models.dart';
-import 'package:y300/features/forum/data/repositories/forum_home_repository.dart';
-import 'package:y300/features/forum/data/services/forum_home_request_profile_resolver.dart';
-import 'package:y300/features/forum/presentation/forum_home_page.dart';
-import 'package:y300/features/forum/presentation/forum_shell_page.dart';
-import 'package:y300/features/forum/presentation/webview/forum_webview_driver.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/core/config/app_config.dart';
+import 'package:yuri300/core/network/api_result.dart';
+import 'package:yuri300/features/cache/domain/models/document_cache_models.dart';
+import 'package:yuri300/features/forum/data/repositories/forum_home_repository.dart';
+import 'package:yuri300/features/forum/data/services/forum_home_request_profile_resolver.dart';
+import 'package:yuri300/features/forum/presentation/forum_home_page.dart';
+import 'package:yuri300/features/forum/presentation/forum_shell_page.dart';
+import 'package:yuri300/features/forum/presentation/webview/forum_webview_driver.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 import '../../../support/forum_auth_test_support.dart';
 import '../../../support/forum_home_test_support.dart';

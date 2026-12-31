@@ -10,14 +10,14 @@ import '../../../../test_support/localized_test_app.dart';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/cache/data/services/image_cache_resource_handoff.dart';
-import 'package:y300/core/media/cover_aware_resize_image.dart';
-import 'package:y300/core/media/encoded_image_dimension_probe.dart';
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
-import 'package:y300/features/cache/presentation/widgets/cached_library_image.dart';
-import 'package:y300/features/cache/presentation/widgets/library_cached_image.dart';
+import 'package:yuri300/features/cache/data/services/image_cache_resource_handoff.dart';
+import 'package:yuri300/core/media/cover_aware_resize_image.dart';
+import 'package:yuri300/core/media/encoded_image_dimension_probe.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/features/cache/presentation/widgets/cached_library_image.dart';
+import 'package:yuri300/features/cache/presentation/widgets/library_cached_image.dart';
 
 void main() {
   for (final state in ['ready', 'missing', 'corrupt', 'retired']) {

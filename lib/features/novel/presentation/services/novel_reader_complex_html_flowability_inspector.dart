@@ -1,8 +1,8 @@
 import 'package:flutter/foundation.dart';
 import 'package:html/dom.dart' as html_dom;
 import 'package:html/parser.dart' as html_parser;
-import 'package:y300/features/novel/presentation/services/novel_reader_protected_inline_node_adapter.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_protected_inline_node_adapter.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
 
 enum NovelReaderComplexHtmlFlowabilityFailure {
   noRenderableText,
@@ -74,7 +74,7 @@ final class DefaultNovelReaderComplexHtmlFlowabilityInspector
     final text = fragment.text ?? '';
     var hasStableProtectedInlineNodes = false;
     for (final element in fragment.querySelectorAll(
-      'img,[data-y300-protected-inline]',
+      'img,[data-yuri300-protected-inline]',
     )) {
       final assessment = protectedInlineNodeAdapter.assess(element);
       if (!assessment.isCandidate || !assessment.isStable) {

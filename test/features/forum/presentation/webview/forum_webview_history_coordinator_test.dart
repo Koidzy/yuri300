@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/forum/domain/models/forum_webview_models.dart';
-import 'package:y300/features/forum/presentation/webview/forum_webview_history_coordinator.dart';
+import 'package:yuri300/features/forum/domain/models/forum_webview_models.dart';
+import 'package:yuri300/features/forum/presentation/webview/forum_webview_history_coordinator.dart';
 
 void main() {
   const validDocument = ForumThreadDocumentSnapshot(

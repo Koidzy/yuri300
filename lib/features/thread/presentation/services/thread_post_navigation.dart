@@ -3,20 +3,20 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/app/navigation/forum_link_opener.dart';
-import 'package:y300/core/clipboard/clipboard_providers.dart';
-import 'package:y300/features/auth/application/auth_session_controller.dart';
-import 'package:y300/features/thread/domain/services/thread_post_navigation_session.dart';
-import 'package:y300/features/thread/domain/models/thread_image_open_models.dart';
-import 'package:y300/features/thread/domain/models/thread_image_reader_exit_result.dart';
-import 'package:y300/features/thread/domain/services/thread_post_body_plain_text_extractor.dart';
-import 'package:y300/features/thread/domain/services/thread_floor_link_builder.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/features/thread/presentation/thread_image_reader_page.dart';
-import 'package:y300/features/profile/presentation/user_profile_page.dart';
-import 'package:y300/features/thread/presentation/thread_text_resolver.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/widgets/transient_feedback.dart';
+import 'package:yuri300/app/navigation/forum_link_opener.dart';
+import 'package:yuri300/core/clipboard/clipboard_providers.dart';
+import 'package:yuri300/features/auth/application/auth_session_controller.dart';
+import 'package:yuri300/features/thread/domain/services/thread_post_navigation_session.dart';
+import 'package:yuri300/features/thread/domain/models/thread_image_open_models.dart';
+import 'package:yuri300/features/thread/domain/models/thread_image_reader_exit_result.dart';
+import 'package:yuri300/features/thread/domain/services/thread_post_body_plain_text_extractor.dart';
+import 'package:yuri300/features/thread/domain/services/thread_floor_link_builder.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/thread/presentation/thread_image_reader_page.dart';
+import 'package:yuri300/features/profile/presentation/user_profile_page.dart';
+import 'package:yuri300/features/thread/presentation/thread_text_resolver.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/widgets/transient_feedback.dart';
 
 class ThreadPostNavigation {
   const ThreadPostNavigation({

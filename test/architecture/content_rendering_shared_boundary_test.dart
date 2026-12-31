@@ -96,7 +96,7 @@ void main() {
     const source = '${_packageLib}src/html_rendering/new_renderer.dart';
     expect(
       _violationTargets(source, '''
-import 'package:y300/features/content_rendering_shared/domain/models/forum_html_reader_preferences.dart';
+import 'package:yuri300/features/content_rendering_shared/domain/models/forum_html_reader_preferences.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:forum_content_renderer/forum_content_renderer.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client.dart';
@@ -163,9 +163,9 @@ import '../../../test/test_support/localized_test_app.dart';
           '${_sharedRoot}presentation/html_rendering/new_renderer.dart';
       expect(
         _violationTargets(source, '''
-import 'package:y300/features/thread/presentation/services/new_session.dart';
+import 'package:yuri300/features/thread/presentation/services/new_session.dart';
 export '../../../thread/presentation/thread_detail_page.dart';
-import 'package:y300/app/content_rendering/new_host.dart';
+import 'package:yuri300/app/content_rendering/new_host.dart';
 import 'forum_html_render_preparer.dart';
 '''),
         {
@@ -185,8 +185,8 @@ import 'forum_html_render_preparer.dart';
       expect(
         _violationTargets(source, '''
 import '../../content_rendering_shared/presentation/html_rendering/new_renderer.dart';
-export 'package:y300/features/content_rendering_shared/domain/models/new_model.dart';
-import 'package:y300/features/thread/presentation/html_rendering/forum_html_content_view.dart';
+export 'package:yuri300/features/content_rendering_shared/domain/models/new_model.dart';
+import 'package:yuri300/features/thread/presentation/html_rendering/forum_html_content_view.dart';
 '''),
         {
           '${_sharedRoot}presentation/html_rendering/new_renderer.dart',
@@ -203,7 +203,7 @@ import 'package:y300/features/thread/presentation/html_rendering/forum_html_cont
     expect(
       _violationTargets(controller, '''
 import '../data/repositories/new_repository.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
 '''),
       {
         '${_sharedRoot}data/repositories/new_repository.dart',
@@ -229,7 +229,7 @@ import 'package:forum_content_renderer/forum_content_renderer.dart';
       _violationTargets(_preparationPolicyFiles.first, '''
 import 'dart:ui';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart';
 '''),
       {
         'dart:ui',
@@ -245,25 +245,25 @@ import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
     expect(
       _violationTargets(source, '''
 /* example /* nested comment */
-import 'package:y300/features/thread/presentation/thread_detail_page.dart';
+import 'package:yuri300/features/thread/presentation/thread_detail_page.dart';
 */
 import 'package:flutter/material.dart';
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/typography/rich_text_typography.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/typography/rich_text_typography.dart';
 import '../contracts/forum_html_render_preparer.dart';
 import '../contracts/new_adapter.dart'
   if (dart.library.io == 'true')
-    'package:y300/features/thread/data/new_adapter.dart';
+    'package:yuri300/features/thread/data/new_adapter.dart';
 const example = """
-export 'package:y300/app/new_host.dart';
+export 'package:yuri300/app/new_host.dart';
 """;
 '''),
       {'lib/features/thread/data/new_adapter.dart'},
     );
     expect(
       _violationTargets('lib/features/profile/presentation/new_page.dart', '''
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/app/content_rendering/native_forum_html_render_theme_factory.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/app/content_rendering/native_forum_html_render_theme_factory.dart';
 '''),
       isEmpty,
     );
@@ -273,11 +273,11 @@ import 'package:y300/app/content_rendering/native_forum_html_render_theme_factor
     for (final source in _cacheNeutralPreparationFiles) {
       expect(
         _violationTargets(source, '''
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
-import 'package:y300/core/network/site_url_resolver.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/core/network/site_url_resolver.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
 export 'package:forum_content_renderer/src/contracts/forum_html_prepared_image_resource.dart'
-  if (dart.library.io) 'package:y300/features/content_rendering_shared/application/host/new_cache_adapter.dart';
+  if (dart.library.io) 'package:yuri300/features/content_rendering_shared/application/host/new_cache_adapter.dart';
 '''),
         {
           'lib/features/cache/domain/models/forum_image_load_spec.dart',
@@ -295,13 +295,13 @@ export 'package:forum_content_renderer/src/contracts/forum_html_prepared_image_r
       for (final source in _cacheNeutralDisplayFiles) {
         expect(
           _violationTargets(source, '''
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:riverpod/riverpod.dart';
 import 'package:provider/provider.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-export 'package:y300/features/content_rendering_shared/application/forum_html_image_host_provider.dart';
-import 'package:y300/features/content_rendering_shared/data/new_repository.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+export 'package:yuri300/features/content_rendering_shared/application/forum_html_image_host_provider.dart';
+import 'package:yuri300/features/content_rendering_shared/data/new_repository.dart';
 '''),
           {
             'lib/features/cache/domain/models/forum_image_load_spec.dart',

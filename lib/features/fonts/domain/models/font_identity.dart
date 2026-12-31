@@ -22,6 +22,6 @@ abstract final class FontIdentity {
     if (!isImported(id)) {
       throw ArgumentError.value(id, 'id', 'Expected a font content hash');
     }
-    return 'Y300ImportedFont_$id';
+    return 'Yuri300ImportedFont_$id';
   }
 }

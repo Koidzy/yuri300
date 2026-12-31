@@ -1,9 +1,9 @@
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/thread/presentation/thread_post_text_slots.dart';
-import 'package:y300/features/thread/presentation/thread_detail_content_projector.dart';
+import 'package:yuri300/features/thread/presentation/thread_post_text_slots.dart';
+import 'package:yuri300/features/thread/presentation/thread_detail_content_projector.dart';
 import 'package:flutter/foundation.dart';
-import 'package:y300/features/comic/domain/models/comic_comment_models.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/features/comic/domain/models/comic_comment_models.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
 
 @immutable
 final class ComicCommentContentProjection {

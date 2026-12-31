@@ -1,7 +1,7 @@
 import 'package:content_title_core/content_title_core.dart';
-import 'package:y300/features/comic/domain/models/comic_models.dart';
-import 'package:y300/features/comic/domain/services/comic_search_candidate_ranker.dart';
-import 'package:y300/features/comic/domain/services/comic_subject_parser.dart';
+import 'package:yuri300/features/comic/domain/models/comic_models.dart';
+import 'package:yuri300/features/comic/domain/services/comic_search_candidate_ranker.dart';
+import 'package:yuri300/features/comic/domain/services/comic_subject_parser.dart';
 
 abstract class ComicEpisodeLinkMerger {
   List<ComicEpisodeLink> merge(

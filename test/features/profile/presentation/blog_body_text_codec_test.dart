@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/profile/presentation/blog/blog_body_text_codec.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_body_text_codec.dart';
 
 void main() {
   for (final text in [

@@ -3,14 +3,14 @@ import 'dart:typed_data';
 
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/backup/domain/models/local_backup_models.dart';
-import 'package:y300/features/backup/domain/policies/local_backup_policy.dart';
-import 'package:y300/features/backup/domain/services/local_backup_archive_codec.dart';
-import 'package:y300/features/backup/domain/services/local_backup_file_gateway.dart';
-import 'package:y300/features/backup/domain/services/local_backup_operations.dart';
-import 'package:y300/features/backup/domain/services/local_backup_restore_guard.dart';
-import 'package:y300/features/history/data/local/history_local_db.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/backup/domain/models/local_backup_models.dart';
+import 'package:yuri300/features/backup/domain/policies/local_backup_policy.dart';
+import 'package:yuri300/features/backup/domain/services/local_backup_archive_codec.dart';
+import 'package:yuri300/features/backup/domain/services/local_backup_file_gateway.dart';
+import 'package:yuri300/features/backup/domain/services/local_backup_operations.dart';
+import 'package:yuri300/features/backup/domain/services/local_backup_restore_guard.dart';
+import 'package:yuri300/features/history/data/local/history_local_db.dart';
 
 typedef DatabaseOpener = Future<Database> Function();
 typedef SharedPreferencesLoader = Future<SharedPreferences> Function();
@@ -79,7 +79,7 @@ final class LocalBackupService implements LocalBackupOperations {
     return (bytes: bytes, manifest: verified.manifest);
   });
 
-  /// Exports a portable `.y300backup` file via the configured file gateway.
+  /// Exports a portable `.yuri300backup` file via the configured file gateway.
   /// Returns `null` when the user cancels the save dialog.
   @override
   Future<LocalBackupExportResult?> exportToFile() async {
@@ -190,7 +190,7 @@ final class LocalBackupService implements LocalBackupOperations {
     final stamp =
         '${localTime.year}${two(localTime.month)}${two(localTime.day)}_'
         '${two(localTime.hour)}${two(localTime.minute)}${two(localTime.second)}';
-    return 'y300_backup_$stamp.${LocalBackupFormat.fileExtension}';
+    return 'yuri300_backup_$stamp.${LocalBackupFormat.fileExtension}';
   }
 
   Future<LocalBackupPayload> _captureCurrentPayload() async {

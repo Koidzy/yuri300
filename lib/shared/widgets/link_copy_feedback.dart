@@ -1,5 +1,5 @@
 import 'package:flutter/widgets.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 import 'transient_feedback.dart';
 

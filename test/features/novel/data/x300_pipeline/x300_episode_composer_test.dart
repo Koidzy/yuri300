@@ -1,10 +1,10 @@
-// 验证 X300NovelEpisodeComposer 适配链：y300 ThreadPost 进 → 300X 解析链
+// 验证 X300NovelEpisodeComposer 适配链：yuri300 ThreadPost 进 → 300X 解析链
 // （X300PostAdapter → X300NovelChapterResolver → ChapterContentSelector）→
 // NovelEpisodeDraft 出。断言对齐 300X 判据：OP 按作者名、可读帖门槛、
 // 实质引用保留、权限壳拒绝、块序列切章。
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/data/x300_pipeline/x300_novel_episode_composer.dart';
+import 'package:yuri300/features/novel/data/x300_pipeline/x300_novel_episode_composer.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 ThreadPost _post({

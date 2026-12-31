@@ -3,17 +3,17 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import '../../../test_support/localized_test_app.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/data/models/novel_models.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_pagination_key.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_prepared_chapter.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_pagination_plan.dart';
-import 'package:y300/features/novel/presentation/services/novel_html_reader_preferences_adapter.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_hybrid_pagination_planner.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_html_preparation_service.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_pagination_measure_adapter.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_pagination_render_environment.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/typography/rich_text_typography.dart';
+import 'package:yuri300/features/novel/data/models/novel_models.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_pagination_key.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_prepared_chapter.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_pagination_plan.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_html_reader_preferences_adapter.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_hybrid_pagination_planner.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_html_preparation_service.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_pagination_measure_adapter.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_pagination_render_environment.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/typography/rich_text_typography.dart';
 
 void main() {
   testWidgets('real pagination ends at the collapse before its CSS footer', (

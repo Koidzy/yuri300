@@ -1,7 +1,7 @@
-import 'package:y300/features/history/domain/models/history_models.dart';
-import 'package:y300/features/history/domain/repositories/history_repository.dart';
-import 'package:y300/features/history/domain/services/history_diagnostic_recorder.dart';
-import 'package:y300/features/history/domain/services/history_visit_draft_normalizer.dart';
+import 'package:yuri300/features/history/domain/models/history_models.dart';
+import 'package:yuri300/features/history/domain/repositories/history_repository.dart';
+import 'package:yuri300/features/history/domain/services/history_diagnostic_recorder.dart';
+import 'package:yuri300/features/history/domain/services/history_visit_draft_normalizer.dart';
 
 class QueryHistoryUseCase {
   const QueryHistoryUseCase({

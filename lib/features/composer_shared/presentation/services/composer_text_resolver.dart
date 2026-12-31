@@ -1,10 +1,10 @@
-import 'package:y300/features/composer_shared/domain/models/composer_failure_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_kind.dart';
-import 'package:y300/features/composer_shared/domain/models/sticker_models.dart';
-import 'package:y300/features/composer_shared/presentation/services/composer_error_summary.dart';
-import 'package:y300/features/composer_shared/presentation/bbcode/composer_bbcode_command.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_transient_feedback.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_failure_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_kind.dart';
+import 'package:yuri300/features/composer_shared/domain/models/sticker_models.dart';
+import 'package:yuri300/features/composer_shared/presentation/services/composer_error_summary.dart';
+import 'package:yuri300/features/composer_shared/presentation/bbcode/composer_bbcode_command.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_transient_feedback.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 abstract final class ComposerTextResolver {
   static String bbCodeMenuCommand(

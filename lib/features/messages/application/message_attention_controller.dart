@@ -2,7 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/messages/application/message_attention_state.dart';
+import 'package:yuri300/features/messages/application/message_attention_state.dart';
 
 export 'message_attention_state.dart';
 

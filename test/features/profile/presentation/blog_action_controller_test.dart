@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/profile/presentation/blog/blog_action_controller.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_action_controller.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 import '../test_support/blog_operation_fixture.dart';
 

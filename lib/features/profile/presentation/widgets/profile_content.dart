@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/profile/presentation/widgets/profile_contact_actions.dart';
-import 'package:y300/features/profile/presentation/widgets/profile_identity_card.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/profile/presentation/widgets/profile_contact_actions.dart';
+import 'package:yuri300/features/profile/presentation/widgets/profile_identity_card.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 /// Profile composition stays independent of repositories and route ownership.
@@ -34,7 +34,7 @@ class ProfileContent extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final colors = Theme.of(context).y300NativeContent;
+    final colors = Theme.of(context).yuri300NativeContent;
     bool supports(ForumUserProfileCapability capability) =>
         capabilities?.supports(capability) == true;
     final actions = supports(ForumUserProfileCapability.orderedActions)
@@ -237,7 +237,7 @@ class ProfileActionTiles extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final colors = Theme.of(context).y300NativeContent;
+    final colors = Theme.of(context).yuri300NativeContent;
     return LayoutBuilder(
       builder: (context, constraints) {
         final scale = MediaQuery.textScalerOf(context).scale(14) / 14;
@@ -331,7 +331,7 @@ class _ActionIcon extends StatelessWidget {
   final ForumUserProfileActionKind action;
   @override
   Widget build(BuildContext context) {
-    final colors = Theme.of(context).y300NativeContent;
+    final colors = Theme.of(context).yuri300NativeContent;
     return Container(
       width: 36,
       height: 36,
@@ -349,7 +349,7 @@ class _Metrics extends StatelessWidget {
   final List<ForumUserProfileMetric> metrics;
   @override
   Widget build(BuildContext context) {
-    final colors = Theme.of(context).y300NativeContent;
+    final colors = Theme.of(context).yuri300NativeContent;
     return ProfileSurface(
       key: const Key('user-profile-additional-metrics'),
       child: LayoutBuilder(
@@ -401,7 +401,7 @@ class _Details extends StatelessWidget {
   final ValueChanged<String> onOpenLink;
   @override
   Widget build(BuildContext context) {
-    final colors = Theme.of(context).y300NativeContent;
+    final colors = Theme.of(context).yuri300NativeContent;
     return ProfileSurface(
       child: Column(
         children: [
@@ -464,7 +464,7 @@ class _SectionHeading extends StatelessWidget {
     child: Text(
       title,
       style: Theme.of(context).textTheme.titleSmall?.copyWith(
-        color: Theme.of(context).y300NativeContent.itemTitle,
+        color: Theme.of(context).yuri300NativeContent.itemTitle,
         fontWeight: FontWeight.w700,
       ),
     ),
@@ -481,7 +481,7 @@ class ProfileSurface extends StatelessWidget {
   final EdgeInsetsGeometry padding;
   @override
   Widget build(BuildContext context) => Material(
-    color: Theme.of(context).y300NativeContent.card,
+    color: Theme.of(context).yuri300NativeContent.card,
     borderRadius: BorderRadius.circular(20),
     clipBehavior: Clip.antiAlias,
     child: Padding(padding: padding, child: child),

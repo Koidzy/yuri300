@@ -1,6 +1,6 @@
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/core/network/api_result.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/core/network/api_result.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 abstract final class LocalizedErrorSummary {
   static const int maxLength = 160;

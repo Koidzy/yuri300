@@ -1,7 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/messages/application/message_attention_consumption_lifecycle.dart';
-import 'package:y300/features/messages/application/message_attention_probe_runtime_provider.dart';
-import 'package:y300/features/messages/application/message_attention_providers.dart';
+import 'package:yuri300/features/messages/application/message_attention_consumption_lifecycle.dart';
+import 'package:yuri300/features/messages/application/message_attention_probe_runtime_provider.dart';
+import 'package:yuri300/features/messages/application/message_attention_providers.dart';
 
 final messageAttentionConsumptionLifecycleProvider =
     Provider<MessageAttentionConsumptionLifecycle>((ref) {

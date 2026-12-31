@@ -4,11 +4,11 @@ import 'dart:collection';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_inappwebview/flutter_inappwebview.dart' as inapp;
-import 'package:y300/features/forum/domain/models/forum_webview_runtime_models.dart';
-import 'package:y300/features/forum/domain/models/forum_webview_resource_diagnostic_models.dart';
-import 'package:y300/features/forum/domain/services/forum_webview_resource_classifier.dart';
-import 'package:y300/features/forum/presentation/webview/forum_webview_driver_contract.dart';
-import 'package:y300/features/forum/presentation/webview/runtime/forum_webview_platform_configurator.dart';
+import 'package:yuri300/features/forum/domain/models/forum_webview_runtime_models.dart';
+import 'package:yuri300/features/forum/domain/models/forum_webview_resource_diagnostic_models.dart';
+import 'package:yuri300/features/forum/domain/services/forum_webview_resource_classifier.dart';
+import 'package:yuri300/features/forum/presentation/webview/forum_webview_driver_contract.dart';
+import 'package:yuri300/features/forum/presentation/webview/runtime/forum_webview_platform_configurator.dart';
 
 class InAppForumWebViewDriver implements ForumWebViewDriver {
   InAppForumWebViewDriver({

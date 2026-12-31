@@ -1,4 +1,4 @@
-import 'package:y300/features/thread/domain/thread_content_classifier.dart';
+import 'package:yuri300/features/thread/domain/thread_content_classifier.dart';
 
 // 阶段 0 契约冻结（书架多选与取消收藏方案）。
 //

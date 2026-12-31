@@ -2,8 +2,8 @@ import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/data/providers/novel_providers.dart';
-import 'package:y300/features/novel/data/services/default_novel_sync_request_governor.dart';
+import 'package:yuri300/features/novel/data/providers/novel_providers.dart';
+import 'package:yuri300/features/novel/data/services/default_novel_sync_request_governor.dart';
 
 void main() {
   test('default novel request cooldown is 350ms', () {

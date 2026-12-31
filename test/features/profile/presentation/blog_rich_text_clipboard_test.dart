@@ -4,8 +4,8 @@ import 'package:flutter/services.dart';
 import 'package:flutter_quill/flutter_quill.dart';
 import 'package:flutter_quill/quill_delta.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/profile/presentation/blog/blog_quill_html_codec.dart';
-import 'package:y300/features/profile/presentation/blog/blog_rich_text_clipboard.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_quill_html_codec.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_rich_text_clipboard.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

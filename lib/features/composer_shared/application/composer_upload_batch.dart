@@ -1,5 +1,5 @@
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_insertion_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_insertion_models.dart';
 
 /// Picker order is independent of event arrival and the editor's current list.
 final class ComposerUploadBatch {

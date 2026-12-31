@@ -1,15 +1,15 @@
-import 'package:y300/features/comic/domain/repositories/comic_catalog_url_writer.dart';
-import 'package:y300/features/comic/domain/models/comic_detail_models.dart';
-import 'package:y300/features/comic/domain/services/comic_catalog_miss_policy.dart';
-import 'package:y300/features/comic/domain/services/comic_refresh_outcome_applier.dart';
-import 'package:y300/features/comic/domain/services/comic_search_refresh_queue_models.dart';
-import 'package:y300/features/comic/domain/services/comic_search_refresh_queue_service.dart';
-import 'package:y300/features/comic/domain/services/comic_episode_refresh_service.dart';
-import 'package:y300/features/comic/domain/services/comic_thread_discovery_cache.dart';
+import 'package:yuri300/features/comic/domain/repositories/comic_catalog_url_writer.dart';
+import 'package:yuri300/features/comic/domain/models/comic_detail_models.dart';
+import 'package:yuri300/features/comic/domain/services/comic_catalog_miss_policy.dart';
+import 'package:yuri300/features/comic/domain/services/comic_refresh_outcome_applier.dart';
+import 'package:yuri300/features/comic/domain/services/comic_search_refresh_queue_models.dart';
+import 'package:yuri300/features/comic/domain/services/comic_search_refresh_queue_service.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_refresh_service.dart';
+import 'package:yuri300/features/comic/domain/services/comic_thread_discovery_cache.dart';
 import 'package:content_title_core/content_title_core.dart';
-import 'package:y300/features/favorites/domain/services/favorite_sync_request_governor.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/services/library_shelf_refresh_bus.dart';
+import 'package:yuri300/features/favorites/domain/services/favorite_sync_request_governor.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_shelf_refresh_bus.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 String? _normalized(String? value) {

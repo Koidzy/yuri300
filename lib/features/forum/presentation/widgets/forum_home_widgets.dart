@@ -4,14 +4,14 @@ import 'package:animated_flip_counter/animated_flip_counter.dart';
 import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
-import 'package:y300/features/cache/domain/services/forum_image_request_resolver.dart';
-import 'package:y300/features/cache/presentation/widgets/cached_library_image.dart';
-import 'package:y300/features/forum/data/models/forum_home_chrome_models.dart';
-import 'package:y300/features/forum/data/services/forum_home_carousel_dimension_resolver.dart';
-import 'package:y300/features/forum/domain/services/forum_chrome_image_adapter.dart';
-import 'package:y300/shared/widgets/forum_media_loading_style.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_request_resolver.dart';
+import 'package:yuri300/features/cache/presentation/widgets/cached_library_image.dart';
+import 'package:yuri300/features/forum/data/models/forum_home_chrome_models.dart';
+import 'package:yuri300/features/forum/data/services/forum_home_carousel_dimension_resolver.dart';
+import 'package:yuri300/features/forum/domain/services/forum_chrome_image_adapter.dart';
+import 'package:yuri300/shared/widgets/forum_media_loading_style.dart';
 
 class ForumHomeCarousel extends ConsumerStatefulWidget {
   const ForumHomeCarousel({
@@ -713,7 +713,7 @@ class ForumHomeNativePalette {
 
   static ForumHomeNativePalette resolve(ThemeData theme) {
     final scheme = theme.colorScheme;
-    final native = theme.y300NativeContent;
+    final native = theme.yuri300NativeContent;
     if (scheme.brightness == Brightness.dark) {
       return ForumHomeNativePalette(
         background: theme.scaffoldBackgroundColor,

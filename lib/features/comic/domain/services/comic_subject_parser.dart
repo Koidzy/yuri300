@@ -1,4 +1,4 @@
-import 'package:y300/features/comic/domain/models/comic_models.dart';
+import 'package:yuri300/features/comic/domain/models/comic_models.dart';
 import 'package:content_title_core/content_title_core.dart';
 
 /// Parses forum thread subject lines into structured comic metadata.

@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_preview_models.dart';
-import 'package:y300/features/thread/presentation/post_edit_composer_state.dart';
-import 'package:y300/features/thread/presentation/widgets/post_edit_attachment_panel.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_preview_models.dart';
+import 'package:yuri300/features/thread/presentation/post_edit_composer_state.dart';
+import 'package:yuri300/features/thread/presentation/widgets/post_edit_attachment_panel.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 import '../../../../test_support/localized_test_app.dart';
 import '../../test_support/post_edit_test_support.dart';
 

@@ -4,7 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:liquid_glass_widgets/liquid_glass_widgets.dart'
     show GlassQuality;
-import 'package:y300/shared/widgets/navigation/navigation_dock_surface.dart';
+import 'package:yuri300/shared/widgets/navigation/navigation_dock_surface.dart';
 
 /// Floating Material destinations over a shared liquid glass surface.
 class NavigationDock extends StatefulWidget {

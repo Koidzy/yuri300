@@ -1,5 +1,5 @@
 import 'package:path/path.dart' as p;
-import 'package:y300/features/storage/domain/download_storage_models.dart';
+import 'package:yuri300/features/storage/domain/download_storage_models.dart';
 
 abstract final class DownloadStorageLayout {
   static DownloadStorageRoot resolve(String rootPath) {

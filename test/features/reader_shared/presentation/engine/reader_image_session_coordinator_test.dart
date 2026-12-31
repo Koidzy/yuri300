@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/reader_shared/presentation/engine/reader_image_session_coordinator.dart';
+import 'package:yuri300/features/reader_shared/presentation/engine/reader_image_session_coordinator.dart';
 
 void main() {
   test('ordinary rebuild keeps the opening token and generation', () {

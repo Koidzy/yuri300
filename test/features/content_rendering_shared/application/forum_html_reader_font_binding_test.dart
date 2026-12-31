@@ -3,12 +3,12 @@ import 'dart:typed_data';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/features/fonts/fonts.dart';
-import 'package:y300/features/fonts/domain/repositories/font_library_repository.dart';
-import 'package:y300/features/fonts/domain/services/font_file_validator.dart';
-import 'package:y300/features/fonts/domain/services/font_runtime_loader.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/fonts/fonts.dart';
+import 'package:yuri300/features/fonts/domain/repositories/font_library_repository.dart';
+import 'package:yuri300/features/fonts/domain/services/font_file_validator.dart';
+import 'package:yuri300/features/fonts/domain/services/font_runtime_loader.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
 
 import '../../fonts/test_support/font_test_fixtures.dart';
 

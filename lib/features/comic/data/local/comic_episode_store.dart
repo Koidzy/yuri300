@@ -1,11 +1,11 @@
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/features/cache/domain/models/image_cache_keys.dart';
-import 'package:y300/features/comic/data/local/comic_cover_store.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/comic/data/local/comic_local_models.dart';
-import 'package:y300/features/comic/domain/models/comic_detail_models.dart';
-import 'package:y300/features/comic/domain/models/comic_models.dart';
-import 'package:y300/features/comic/domain/services/comic_subject_parser.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_keys.dart';
+import 'package:yuri300/features/comic/data/local/comic_cover_store.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/comic/data/local/comic_local_models.dart';
+import 'package:yuri300/features/comic/domain/models/comic_detail_models.dart';
+import 'package:yuri300/features/comic/domain/models/comic_models.dart';
+import 'package:yuri300/features/comic/domain/services/comic_subject_parser.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 class ComicEpisodeStore {

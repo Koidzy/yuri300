@@ -1,6 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
-import 'package:y300/features/content_rendering_shared/application/host/cache_forum_html_image_host.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart';
+import 'package:yuri300/features/content_rendering_shared/application/host/cache_forum_html_image_host.dart';
 
 final forumHtmlImageHostProvider = Provider<CacheForumHtmlImageHost>((ref) {
   return CacheForumHtmlImageHost(

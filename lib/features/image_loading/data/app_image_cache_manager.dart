@@ -1,7 +1,7 @@
 import 'dart:io' show File;
 
 import 'package:flutter_cache_manager/flutter_cache_manager.dart';
-import 'package:y300/features/image_loading/domain/app_image_source.dart';
+import 'package:yuri300/features/image_loading/domain/app_image_source.dart';
 
 /// 缓存层的磁盘图片缓存底座（Facade）。
 ///

@@ -2,7 +2,7 @@ import 'package:continuous_image_geometry/continuous_image_geometry.dart';
 import 'package:flutter/rendering.dart' show ScrollDirection;
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/reader_shared/presentation/engine/reader_vertical_compensation_coordinator.dart';
+import 'package:yuri300/features/reader_shared/presentation/engine/reader_vertical_compensation_coordinator.dart';
 
 void main() {
   testWidgets('extent corrections coalesce and read current pixels at flush', (

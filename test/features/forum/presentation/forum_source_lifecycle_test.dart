@@ -5,11 +5,11 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client.dart';
-import 'package:y300/core/network/yamibo/yamibo_session_snapshot.dart';
-import 'package:y300/core/network/yamibo/yamibo_session_store.dart';
-import 'package:y300/core/network/yamibo_forum_client_provider.dart';
-import 'package:y300/features/forum/presentation/forum_display_controller.dart';
-import 'package:y300/features/forum/presentation/forum_display_page.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_session_snapshot.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_session_store.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_provider.dart';
+import 'package:yuri300/features/forum/presentation/forum_display_controller.dart';
+import 'package:yuri300/features/forum/presentation/forum_display_page.dart';
 
 import '../../../test_support/localized_test_app.dart';
 
@@ -156,8 +156,8 @@ void main() {
   });
 }
 
-Y300ForumSourceProfile _profile(String id, ForumDisplayRepository repository) =>
-    Y300ForumSourceProfile(
+Yuri300ForumSourceProfile _profile(String id, ForumDisplayRepository repository) =>
+    Yuri300ForumSourceProfile(
       id: id,
       revision: 1,
       createOverrides: (_) => ForumClientSourcePlan(forumDisplay: repository),

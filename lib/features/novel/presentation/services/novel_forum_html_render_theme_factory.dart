@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_display_resolvers.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_display_resolvers.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
 
 final class NovelForumHtmlRenderThemeFactory {
   const NovelForumHtmlRenderThemeFactory();

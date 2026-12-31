@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/library_shared/presentation/reader/reader_sheet_widgets.dart';
-import 'package:y300/features/reader_shared/domain/reader_preferences/reader_preferences.dart';
-import 'package:y300/features/reader_shared/presentation/reader_text_resolver.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/library_shared/presentation/reader/reader_sheet_widgets.dart';
+import 'package:yuri300/features/reader_shared/domain/reader_preferences/reader_preferences.dart';
+import 'package:yuri300/features/reader_shared/presentation/reader_text_resolver.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 /// 阅读器显示设置抽屉（阅读模式 / 页面适配 / 背景 / 页间距）。
 ///

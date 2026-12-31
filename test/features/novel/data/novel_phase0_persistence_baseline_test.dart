@@ -3,7 +3,7 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart' as p;
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-import 'package:y300/core/persistence/app_database.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
 
 import '../test_support/novel_phase0_persistence_baseline.dart';
 
@@ -13,7 +13,7 @@ void main() {
 
   test('DB 28 novel user-state baseline survives close and reopen', () async {
     final temp = await Directory.systemTemp.createTemp(
-      'y300-novel-phase0-baseline-',
+      'yuri300-novel-phase0-baseline-',
     );
     final dbPath = p.join(temp.path, 'phase0.db');
     addTearDown(() async {

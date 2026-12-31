@@ -1,17 +1,17 @@
 import 'package:flutter/material.dart';
-import 'package:y300/core/media/image_downscale_policy.dart';
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/forum_image_dimension_index.dart';
-import 'package:y300/features/cache/domain/services/forum_image_layout_hint_resolver.dart';
-import 'package:y300/features/cache/domain/services/forum_image_precache_service.dart';
-import 'package:y300/features/cache/domain/services/forum_image_request_resolver.dart';
-import 'package:y300/features/cache/presentation/widgets/cached_library_image.dart';
-import 'package:y300/features/cache/presentation/widgets/image_retry_placeholder.dart';
-import 'package:y300/features/content_rendering_shared/application/forum_html_image_fade_state.dart';
-import 'package:y300/features/content_rendering_shared/application/host/cache_forum_html_display_image.dart';
+import 'package:yuri300/core/media/image_downscale_policy.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_dimension_index.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_layout_hint_resolver.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_precache_service.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_request_resolver.dart';
+import 'package:yuri300/features/cache/presentation/widgets/cached_library_image.dart';
+import 'package:yuri300/features/cache/presentation/widgets/image_retry_placeholder.dart';
+import 'package:yuri300/features/content_rendering_shared/application/forum_html_image_fade_state.dart';
+import 'package:yuri300/features/content_rendering_shared/application/host/cache_forum_html_display_image.dart';
 import 'package:forum_content_renderer/forum_content_renderer.dart';
-import 'package:y300/shared/widgets/forum_media_loading_style.dart';
+import 'package:yuri300/shared/widgets/forum_media_loading_style.dart';
 
 import 'forum_html_image_resource_handoffs.dart';
 

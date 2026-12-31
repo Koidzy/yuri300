@@ -3,17 +3,17 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/comic/data/providers/comic_refresh_workflow_providers.dart';
-import 'package:y300/features/comic/domain/services/comic_search_refresh_queue_models.dart';
-import 'package:y300/features/forum/presentation/widgets/forum_display_theme.dart';
-import 'package:y300/features/library_shared/domain/contracts/shelf_module_adapter.dart';
-import 'package:y300/features/search/data/services/forum_search_coordinator.dart';
-import 'package:y300/features/search/presentation/search_text_resolver.dart';
-import 'package:y300/features/search/presentation/widgets/forum_search_result_card.dart';
-import 'package:y300/features/thread/presentation/thread_detail_page.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/widgets/inline_search_app_bar.dart';
-import 'package:y300/shared/widgets/network_content_reveal.dart';
+import 'package:yuri300/features/comic/data/providers/comic_refresh_workflow_providers.dart';
+import 'package:yuri300/features/comic/domain/services/comic_search_refresh_queue_models.dart';
+import 'package:yuri300/features/forum/presentation/widgets/forum_display_theme.dart';
+import 'package:yuri300/features/library_shared/domain/contracts/shelf_module_adapter.dart';
+import 'package:yuri300/features/search/data/services/forum_search_coordinator.dart';
+import 'package:yuri300/features/search/presentation/search_text_resolver.dart';
+import 'package:yuri300/features/search/presentation/widgets/forum_search_result_card.dart';
+import 'package:yuri300/features/thread/presentation/thread_detail_page.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/widgets/inline_search_app_bar.dart';
+import 'package:yuri300/shared/widgets/network_content_reveal.dart';
 
 class ForumSearchPage extends ConsumerStatefulWidget {
   const ForumSearchPage({

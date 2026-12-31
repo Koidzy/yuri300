@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/core/clipboard/self_copy_fingerprint_registry.dart';
+import 'package:yuri300/core/clipboard/self_copy_fingerprint_registry.dart';
 
 void main() {
   test(

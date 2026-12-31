@@ -1,4 +1,4 @@
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
 import '../thread_detail_prepared_body.dart';
 
 /// A new lease stays distinct even when its display identity returns A -> B -> A.

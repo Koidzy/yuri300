@@ -2,7 +2,7 @@
 // 小说章节解析核心：块序列切章（_chaptersFromSingleNovelPost）与帖序列推章
 // （_chaptersFromNovelPosts），及全部标题识别辅助方法。原样保留 300X 判据：
 // 可读帖门槛（≥600字，或≥80字带章节标题）、章节标题正则、目录排除、内容
-// 实质性评分。仅把包名 x300 改写为 y300 内相对路径；原方法签名里的 Work
+// 实质性评分。仅把包名 x300 改写为 yuri300 内相对路径；原方法签名里的 Work
 // 参数收窄为 typeName 字符串，避免拖入整个 Work 模型。
 
 import 'x300_forum_parse_utils.dart';

@@ -1,8 +1,8 @@
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/features/comic/domain/repositories/comic_search_refresh_queue_repository.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/comic/domain/services/comic_search_refresh_queue_models.dart';
-import 'package:y300/features/comic/domain/services/comic_episode_refresh_service.dart';
+import 'package:yuri300/features/comic/domain/repositories/comic_search_refresh_queue_repository.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/comic/domain/services/comic_search_refresh_queue_models.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_refresh_service.dart';
 
 class LocalComicSearchRefreshQueueRepository
     implements ComicSearchRefreshQueueRepository {

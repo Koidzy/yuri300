@@ -4,10 +4,10 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart' as p;
-import 'package:y300/features/fonts/data/repositories/file_font_library_repository.dart';
-import 'package:y300/features/fonts/data/services/font_library_index_codec.dart';
-import 'package:y300/features/fonts/domain/models/font_library_failure.dart';
-import 'package:y300/features/fonts/domain/models/imported_font.dart';
+import 'package:yuri300/features/fonts/data/repositories/file_font_library_repository.dart';
+import 'package:yuri300/features/fonts/data/services/font_library_index_codec.dart';
+import 'package:yuri300/features/fonts/domain/models/font_library_failure.dart';
+import 'package:yuri300/features/fonts/domain/models/imported_font.dart';
 
 import '../test_support/font_test_fixtures.dart';
 
@@ -17,7 +17,7 @@ void main() {
   late FileFontLibraryRepository repository;
 
   setUp(() async {
-    root = await Directory.systemTemp.createTemp('y300-font-accounting-');
+    root = await Directory.systemTemp.createTemp('yuri300-font-accounting-');
     fonts = Directory(p.join(root.path, 'fonts'));
     repository = FileFontLibraryRepository(
       directoryProvider: () async => fonts,

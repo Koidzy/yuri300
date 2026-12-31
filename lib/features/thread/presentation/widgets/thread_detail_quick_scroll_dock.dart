@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/library_shared/domain/models/reader_corner_dock_side.dart';
-import 'package:y300/features/library_shared/presentation/reader/reader_corner_dock.dart';
-import 'package:y300/features/thread/domain/models/thread_quick_scroll_dock_side.dart';
-import 'package:y300/features/thread/presentation/services/thread_detail_quick_scroll_coordinator.dart';
-import 'package:y300/features/thread/presentation/thread_quick_scroll_preferences_controller.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_detail_quick_scroll_button.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/library_shared/domain/models/reader_corner_dock_side.dart';
+import 'package:yuri300/features/library_shared/presentation/reader/reader_corner_dock.dart';
+import 'package:yuri300/features/thread/domain/models/thread_quick_scroll_dock_side.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_detail_quick_scroll_coordinator.dart';
+import 'package:yuri300/features/thread/presentation/thread_quick_scroll_preferences_controller.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_detail_quick_scroll_button.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 class ThreadDetailQuickScrollDock extends ConsumerWidget {
   const ThreadDetailQuickScrollDock({

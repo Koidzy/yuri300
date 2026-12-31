@@ -326,7 +326,7 @@ void main() {
                     paragraphs
                         ? roots.take(48).map((node) => node.clone(true))
                         : [
-                            dom.Element.tag('y300-forum-text-chunk')
+                            dom.Element.tag('yuri300-forum-text-chunk')
                               ..attributes['style'] = 'display:block;margin:0'
                               ..nodes.addAll(
                                 roots.take(95).map((node) => node.clone(true)),
@@ -624,7 +624,7 @@ void main() {
         '<table><tr><td>text</td></tr></table>',
         '<ol><li>first</li><li>second</li></ol>',
         '<div class="showcollapse_box"><div class="showcollapse_content">fold</div></div>',
-        '<y300-forum-text-chunk>reserved</y300-forum-text-chunk>',
+        '<yuri300-forum-text-chunk>reserved</yuri300-forum-text-chunk>',
         'text<br class="author-break">text',
         '<p><span style="padding:2px">decorated inline</span></p>',
         '<p>${'字' * 100}</p><p></p><p>next</p>',

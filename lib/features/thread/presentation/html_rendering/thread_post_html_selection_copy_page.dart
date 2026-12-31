@@ -1,15 +1,15 @@
-import 'package:y300/app/content_rendering/native_forum_html_render_theme_factory.dart';
+import 'package:yuri300/app/content_rendering/native_forum_html_render_theme_factory.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/app/navigation/forum_selected_link_policy.dart';
-import 'package:y300/core/clipboard/clipboard_providers.dart';
-import 'package:y300/features/thread/domain/models/thread_image_open_models.dart';
-import 'package:y300/features/thread/presentation/html_rendering/thread_post_html_first_body.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_detail_theme.dart';
-import 'package:y300/shared/widgets/forum_content_selection_copy_page.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/app/navigation/forum_selected_link_policy.dart';
+import 'package:yuri300/core/clipboard/clipboard_providers.dart';
+import 'package:yuri300/features/thread/domain/models/thread_image_open_models.dart';
+import 'package:yuri300/features/thread/presentation/html_rendering/thread_post_html_first_body.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_detail_theme.dart';
+import 'package:yuri300/shared/widgets/forum_content_selection_copy_page.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 class ThreadPostHtmlSelectionCopyPage extends ConsumerStatefulWidget {
   const ThreadPostHtmlSelectionCopyPage({

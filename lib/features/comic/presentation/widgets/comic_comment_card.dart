@@ -1,20 +1,20 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/comic/presentation/comic_comment_presentation_store.dart';
-import 'package:y300/features/comic/presentation/controllers/comic_comment_interaction_controller.dart';
-import 'package:y300/features/thread/presentation/services/thread_post_actions.dart';
-import 'package:y300/features/thread/data/repositories/thread_post_ratings_repository.dart';
-import 'package:y300/app/localization/app_server_content_conversion_provider.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/plain_text_batch_conversion_service.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_converter_factory.dart';
-import 'package:y300/features/thread/presentation/thread_post_text_slots.dart';
+import 'package:yuri300/features/comic/presentation/comic_comment_presentation_store.dart';
+import 'package:yuri300/features/comic/presentation/controllers/comic_comment_interaction_controller.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_post_actions.dart';
+import 'package:yuri300/features/thread/data/repositories/thread_post_ratings_repository.dart';
+import 'package:yuri300/app/localization/app_server_content_conversion_provider.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/plain_text_batch_conversion_service.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_converter_factory.dart';
+import 'package:yuri300/features/thread/presentation/thread_post_text_slots.dart';
 import 'package:flutter/material.dart';
-import 'package:y300/features/comic/presentation/comic_comment_content_projection.dart';
+import 'package:yuri300/features/comic/presentation/comic_comment_content_projection.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart'
     hide ThreadPostRatingsRepository;
-import 'package:y300/features/thread/presentation/widgets/thread_detail_theme.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_detail_widgets.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_post_render_context.dart';
-import 'package:y300/shared/widgets/forum_cached_avatar.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_detail_theme.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_detail_widgets.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_post_render_context.dart';
+import 'package:yuri300/shared/widgets/forum_cached_avatar.dart';
 
 /// A full source post rendered through the shared native post surface.
 class ComicCommentCard extends ConsumerStatefulWidget {

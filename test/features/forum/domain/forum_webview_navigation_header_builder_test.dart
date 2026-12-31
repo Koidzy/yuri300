@@ -1,8 +1,8 @@
 import 'dart:ui' show Locale;
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/forum/domain/models/forum_webview_network_policy_models.dart';
-import 'package:y300/features/forum/domain/services/forum_webview_navigation_header_builder.dart';
+import 'package:yuri300/features/forum/domain/models/forum_webview_network_policy_models.dart';
+import 'package:yuri300/features/forum/domain/services/forum_webview_navigation_header_builder.dart';
 
 void main() {
   test('builder uses same-host referrer and strips cookie style headers', () {

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:y300/app/theme/app_theme_palette.dart';
+import 'package:yuri300/app/theme/app_theme_palette.dart';
 
 /// Central place for Material component theme construction.
 ///

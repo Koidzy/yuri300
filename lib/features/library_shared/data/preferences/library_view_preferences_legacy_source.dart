@@ -1,6 +1,6 @@
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
 
 class LegacyLibraryDisplayPreferences {
   const LegacyLibraryDisplayPreferences({

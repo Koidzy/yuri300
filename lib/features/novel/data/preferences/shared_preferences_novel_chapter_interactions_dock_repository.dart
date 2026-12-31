@@ -1,10 +1,10 @@
 import 'dart:convert';
 
-import 'package:y300/core/preferences/preference_keys.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
-import 'package:y300/features/library_shared/domain/models/reader_corner_dock_side.dart';
-import 'package:y300/features/novel/domain/models/novel_chapter_interactions_dock_preferences.dart';
-import 'package:y300/features/novel/domain/repositories/novel_chapter_interactions_dock_preferences_repository.dart';
+import 'package:yuri300/core/preferences/preference_keys.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
+import 'package:yuri300/features/library_shared/domain/models/reader_corner_dock_side.dart';
+import 'package:yuri300/features/novel/domain/models/novel_chapter_interactions_dock_preferences.dart';
+import 'package:yuri300/features/novel/domain/repositories/novel_chapter_interactions_dock_preferences_repository.dart';
 
 final class SharedPreferencesNovelChapterInteractionsDockRepository
     implements NovelChapterInteractionsDockPreferencesRepository {

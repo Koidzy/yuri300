@@ -1,6 +1,6 @@
-import 'package:y300/features/reader_shared/domain/export/reader_image_export.dart';
-import 'package:y300/features/reader_shared/domain/reader_preferences/reader_preferences.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/reader_shared/domain/export/reader_image_export.dart';
+import 'package:yuri300/features/reader_shared/domain/reader_preferences/reader_preferences.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 abstract final class ReaderTextResolver {
   static String mode(AppLocalizations l10n, ReaderModePreference value) {

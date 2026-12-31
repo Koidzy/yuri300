@@ -1,7 +1,7 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:y300/core/network/yamibo_forum_client_provider.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_provider.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 class NovelPhase0ApiFixture {
@@ -17,7 +17,7 @@ class NovelPhase0ApiFixture {
   int get requestedPage => _asInt(metadata['requestedPage']);
 
   ThreadDetailData parseDetail() {
-    return createY300ThreadDetailApiDecoder()(variables, page: requestedPage);
+    return createYuri300ThreadDetailApiDecoder()(variables, page: requestedPage);
   }
 
   static Future<NovelPhase0ApiFixture> load(String path) async {

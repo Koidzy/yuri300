@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_title_field_decoration.dart';
-import 'package:y300/features/profile/presentation/blog/blog_body_input.dart';
-import 'package:y300/features/profile/presentation/blog/blog_editor_settings.dart';
-import 'package:y300/features/profile/presentation/blog/blog_editor_state.dart';
-import 'package:y300/features/profile/presentation/blog/blog_rich_text_controller.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_title_field_decoration.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_body_input.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_editor_settings.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_editor_state.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_rich_text_controller.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 class BlogEditorFields extends StatelessWidget {
   const BlogEditorFields({
@@ -35,7 +35,7 @@ class BlogEditorFields extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final native = theme.y300NativeContent;
+    final native = theme.yuri300NativeContent;
     final l10n = AppLocalizations.of(context);
     final readOnly =
         locked ||

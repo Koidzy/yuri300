@@ -1,4 +1,4 @@
-import 'package:y300/features/composer_shared/domain/models/composer_failure_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_failure_models.dart';
 
 /// 子类 `performSubmit` 返回的结果。
 ///

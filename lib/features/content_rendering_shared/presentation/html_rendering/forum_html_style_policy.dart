@@ -1,7 +1,7 @@
 import '../../application/forum_html_render_preferences_projection.dart';
 
 import 'package:forum_content_renderer/forum_content_renderer.dart';
-import 'package:y300/features/content_rendering_shared/domain/models/forum_html_reader_preferences.dart';
+import 'package:yuri300/features/content_rendering_shared/domain/models/forum_html_reader_preferences.dart';
 
 export 'package:forum_content_renderer/forum_content_renderer.dart'
     show ForumHtmlBlockSpacingMode;

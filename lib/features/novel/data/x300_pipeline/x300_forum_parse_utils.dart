@@ -1,6 +1,6 @@
 // 移植自 300X-1.0.11 lib/features/library/data/forum_parse_utils.dart。
 // 原样保留 300X 的文本归一化与计数/时间解析工具。仅把包名 x300 改写为
-// y300 内相对路径；html 包 y300 已有（^0.15.6）。
+// yuri300 内相对路径；html 包 yuri300 已有（^0.15.6）。
 
 import 'package:html/dom.dart' as dom;
 

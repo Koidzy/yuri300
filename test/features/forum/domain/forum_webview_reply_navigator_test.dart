@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/forum/domain/services/forum_webview_navigator.dart';
-import 'package:y300/features/forum/domain/services/forum_webview_reply_navigator.dart';
+import 'package:yuri300/features/forum/domain/services/forum_webview_navigator.dart';
+import 'package:yuri300/features/forum/domain/services/forum_webview_reply_navigator.dart';
 
 void main() {
   group('ForumWebViewReplyNavigator', () {

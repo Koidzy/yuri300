@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/auth/presentation/login_page.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/services/localized_error_summary.dart';
-import 'package:y300/shared/widgets/delayed_loading_status.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/auth/presentation/login_page.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/services/localized_error_summary.dart';
+import 'package:yuri300/shared/widgets/delayed_loading_status.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 class MessageReadStatus extends StatelessWidget {
@@ -19,7 +19,7 @@ class MessageReadStatus extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
     final error = failure;
-    final palette = Theme.of(context).y300NativeContent;
+    final palette = Theme.of(context).yuri300NativeContent;
     if (error == null) {
       return DelayedLoadingView(
         child: Center(child: CircularProgressIndicator(color: palette.accent)),
@@ -52,7 +52,7 @@ class MessageLoginPrompt extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final palette = Theme.of(context).y300NativeContent;
+    final palette = Theme.of(context).yuri300NativeContent;
     return Center(
       child: SingleChildScrollView(
         child: Padding(

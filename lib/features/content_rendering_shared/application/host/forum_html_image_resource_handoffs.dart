@@ -1,4 +1,4 @@
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
 
 /// Host-owned one-shot handoffs, not a cache of displayed images. Values expire
 /// independently and hold no Context, provider or bitmap.

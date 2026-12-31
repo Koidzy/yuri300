@@ -1,15 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/core/clipboard/clipboard_providers.dart';
-import 'package:y300/features/profile/data/providers/profile_read_providers.dart';
-import 'package:y300/features/profile/presentation/blog/blog_action_page.dart';
-import 'package:y300/features/profile/presentation/blog/blog_comment_page.dart';
-import 'package:y300/features/profile/presentation/blog/blog_read_providers.dart';
-import 'package:y300/features/profile/presentation/blog/blog_selection_copy_page.dart';
-import 'package:y300/features/thread/domain/services/thread_post_body_plain_text_extractor.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/widgets/forum_content_action_sheet.dart';
+import 'package:yuri300/core/clipboard/clipboard_providers.dart';
+import 'package:yuri300/features/profile/data/providers/profile_read_providers.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_action_page.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_comment_page.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_read_providers.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_selection_copy_page.dart';
+import 'package:yuri300/features/thread/domain/services/thread_post_body_plain_text_extractor.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/widgets/forum_content_action_sheet.dart';
 
 bool blogCanReplyToArticle(
   UserBlogDetailData article,

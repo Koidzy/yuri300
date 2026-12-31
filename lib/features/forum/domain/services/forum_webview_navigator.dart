@@ -1,6 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/core/config/app_config.dart';
-import 'package:y300/features/forum/domain/models/forum_webview_models.dart';
+import 'package:yuri300/core/config/app_config.dart';
+import 'package:yuri300/features/forum/domain/models/forum_webview_models.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 final forumWebViewNavigatorProvider = Provider<ForumWebViewNavigator>((ref) {

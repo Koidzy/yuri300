@@ -2,15 +2,15 @@ import 'dart:async';
 
 import 'package:continuous_image_geometry/continuous_image_geometry.dart';
 import 'package:flutter/widgets.dart';
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
-import 'package:y300/features/cache/domain/services/forum_image_precache_service.dart';
-import 'package:y300/features/reader_shared/domain/continuous_image/continuous_image.dart';
-import 'package:y300/features/reader_shared/domain/image_session/reader_image_session.dart';
-import 'package:y300/features/reader_shared/domain/metrics/reader_performance_metrics.dart';
-import 'package:y300/features/reader_shared/presentation/engine/reader_capability.dart';
-import 'package:y300/features/reader_shared/presentation/services/reader_image_session_store.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_precache_service.dart';
+import 'package:yuri300/features/reader_shared/domain/continuous_image/continuous_image.dart';
+import 'package:yuri300/features/reader_shared/domain/image_session/reader_image_session.dart';
+import 'package:yuri300/features/reader_shared/domain/metrics/reader_performance_metrics.dart';
+import 'package:yuri300/features/reader_shared/presentation/engine/reader_capability.dart';
+import 'package:yuri300/features/reader_shared/presentation/services/reader_image_session_store.dart';
 
-export 'package:y300/features/reader_shared/domain/image_session/reader_image_session.dart'
+export 'package:yuri300/features/reader_shared/domain/image_session/reader_image_session.dart'
     show ReaderImageSessionPreloadKind;
 
 class ReaderImageSessionPreloadPolicy {

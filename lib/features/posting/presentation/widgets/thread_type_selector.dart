@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/posting/presentation/widgets/composer_anchored_dropdown.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/posting/presentation/widgets/composer_anchored_dropdown.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 /// 主题分类选择器。
 ///

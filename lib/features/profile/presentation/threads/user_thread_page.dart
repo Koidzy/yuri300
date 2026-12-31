@@ -3,25 +3,25 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/auth/presentation/login_page.dart';
-import 'package:y300/features/profile/data/providers/thread_read_providers.dart';
-import 'package:y300/features/auth/application/verified_session_owner.dart';
-import 'package:y300/features/profile/presentation/threads/user_thread_card.dart';
-import 'package:y300/features/profile/presentation/threads/user_thread_controller.dart';
-import 'package:y300/features/profile/presentation/threads/user_thread_pager.dart';
-import 'package:y300/features/thread/data/providers/thread_repository_providers.dart';
-import 'package:y300/features/thread/domain/models/thread_post_target.dart';
-import 'package:y300/features/thread/domain/services/thread_post_navigation_session.dart';
-import 'package:y300/features/thread/presentation/services/thread_post_route_launcher.dart';
-import 'package:y300/features/thread/presentation/thread_detail_page.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/services/localized_error_summary.dart';
-import 'package:y300/shared/widgets/forum_content_spacing.dart';
-import 'package:y300/shared/widgets/delayed_loading_status.dart';
-import 'package:y300/shared/widgets/forum_pull_to_refresh.dart';
-import 'package:y300/shared/widgets/network_content_reveal.dart';
-import 'package:y300/shared/widgets/scroll_to_top.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/auth/presentation/login_page.dart';
+import 'package:yuri300/features/profile/data/providers/thread_read_providers.dart';
+import 'package:yuri300/features/auth/application/verified_session_owner.dart';
+import 'package:yuri300/features/profile/presentation/threads/user_thread_card.dart';
+import 'package:yuri300/features/profile/presentation/threads/user_thread_controller.dart';
+import 'package:yuri300/features/profile/presentation/threads/user_thread_pager.dart';
+import 'package:yuri300/features/thread/data/providers/thread_repository_providers.dart';
+import 'package:yuri300/features/thread/domain/models/thread_post_target.dart';
+import 'package:yuri300/features/thread/domain/services/thread_post_navigation_session.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_post_route_launcher.dart';
+import 'package:yuri300/features/thread/presentation/thread_detail_page.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/services/localized_error_summary.dart';
+import 'package:yuri300/shared/widgets/forum_content_spacing.dart';
+import 'package:yuri300/shared/widgets/delayed_loading_status.dart';
+import 'package:yuri300/shared/widgets/forum_pull_to_refresh.dart';
+import 'package:yuri300/shared/widgets/network_content_reveal.dart';
+import 'package:yuri300/shared/widgets/scroll_to_top.dart';
 
 typedef UserThreadOpener = void Function(
   BuildContext context,
@@ -129,7 +129,7 @@ class _UserThreadPageState extends ConsumerState<UserThreadPage> {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final palette = Theme.of(context).y300NativeContent;
+    final palette = Theme.of(context).yuri300NativeContent;
     final owner = ref.watch(verifiedSessionOwnerProvider);
     final isSelf = widget.userId == null || widget.userId == owner?.uid;
     final loginRequiredMessage = isSelf
@@ -360,7 +360,7 @@ class _UserThreadFeedState extends State<_UserThreadFeed> {
                                   ? Icons.article_outlined
                                   : Icons.reply,
                               size: 40,
-                              color: Theme.of(context).y300NativeContent.muted,
+                              color: Theme.of(context).yuri300NativeContent.muted,
                             ),
                             const SizedBox(height: 12),
                             Text(
@@ -371,7 +371,7 @@ class _UserThreadFeedState extends State<_UserThreadFeed> {
                               style: Theme.of(context).textTheme.bodyMedium
                                   ?.copyWith(
                                     color: Theme.of(context)
-                                        .y300NativeContent
+                                        .yuri300NativeContent
                                         .supportingText,
                                   ),
                             ),
@@ -464,7 +464,7 @@ class _UserThreadFailure extends StatelessWidget {
           children: [
             Icon(
               Icons.error_outline,
-              color: Theme.of(context).y300NativeContent.accent,
+              color: Theme.of(context).yuri300NativeContent.accent,
               size: 34,
             ),
             const SizedBox(height: 12),

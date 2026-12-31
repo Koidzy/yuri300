@@ -48,7 +48,7 @@ edit POST. Preserve authored content for `DataCommandOutcomeUnknown`.
 
 Custom Host transports must preserve `ForumMultipartFields` in order,
 including repeated scalar names, and rebuild the multipart body for the single
-verified HTTP 405 replay. The package Dio runtime and Y300 Host adapter already
+verified HTTP 405 replay. The package Dio runtime and Yuri300 Host adapter already
 implement this behavior.
 
 ## 0.7.x to 0.8.0
@@ -65,7 +65,7 @@ unexpected API version, or unrecognized message after submission is
 user should explicitly retry.
 
 Custom Host transports must preserve `ForumFormFields` entries in order,
-including duplicate names. The package Dio runtime and Y300 Host adapter
+including duplicate names. The package Dio runtime and Yuri300 Host adapter
 already implement this boundary.
 
 ## 0.6.x to 0.7.0

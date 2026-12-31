@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/thread/domain/models/thread_image_layout_hint.dart';
+import 'package:yuri300/features/thread/domain/models/thread_image_layout_hint.dart';
 
 void main() {
   group('ThreadPostBlockImageLayoutHint value equality', () {

@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 
-import 'package:y300/core/media/cover_crop_geometry.dart';
-import 'package:y300/core/media/cover_focal_point.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/core/media/cover_crop_geometry.dart';
+import 'package:yuri300/core/media/cover_focal_point.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 /// 封面焦点选区对话框结果。
 typedef CoverFocalPointResult = CoverFocalPoint;

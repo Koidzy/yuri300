@@ -1,31 +1,31 @@
 import 'dart:async';
 
-import 'package:y300/features/fonts/fonts.dart';
+import 'package:yuri300/features/fonts/fonts.dart';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/novel/data/models/novel_models.dart';
-import 'package:y300/features/novel/data/providers/novel_providers.dart';
-import 'package:y300/features/novel/data/repositories/novel_repository.dart';
-import 'package:y300/features/novel/application/novel_reading_session_coordinator.dart';
-import 'package:y300/features/novel/domain/models/novel_reading_session.dart';
-import 'package:y300/features/novel/domain/repositories/novel_reading_state_repository.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_progress_committer.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/services/library_shelf_refresh_bus.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_document.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_anchor_format.dart';
-import 'package:y300/features/novel/domain/models/novel_episode_open_policy.dart';
-import 'package:y300/features/novel/domain/models/novel_rich_block_text.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_marks.dart';
-import 'package:y300/features/novel/domain/services/novel_reader_progress_policy.dart';
-import 'package:y300/features/novel/domain/services/novel_reader_text_coordinates.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_transition_state.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_pagination_position.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_bootstrap_service.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_document_build_service.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_preference_impact_analyzer.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_converter_factory.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_shared_preferences_bridge.dart';
+import 'package:yuri300/features/novel/data/models/novel_models.dart';
+import 'package:yuri300/features/novel/data/providers/novel_providers.dart';
+import 'package:yuri300/features/novel/data/repositories/novel_repository.dart';
+import 'package:yuri300/features/novel/application/novel_reading_session_coordinator.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reading_session.dart';
+import 'package:yuri300/features/novel/domain/repositories/novel_reading_state_repository.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_progress_committer.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_shelf_refresh_bus.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_document.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_anchor_format.dart';
+import 'package:yuri300/features/novel/domain/models/novel_episode_open_policy.dart';
+import 'package:yuri300/features/novel/domain/models/novel_rich_block_text.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_marks.dart';
+import 'package:yuri300/features/novel/domain/services/novel_reader_progress_policy.dart';
+import 'package:yuri300/features/novel/domain/services/novel_reader_text_coordinates.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_transition_state.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_pagination_position.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_bootstrap_service.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_document_build_service.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_preference_impact_analyzer.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_converter_factory.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_shared_preferences_bridge.dart';
 
 bool _isUnavailableReaderFont(FontLibraryFailure? failure) =>
     failure == FontLibraryFailure.notFound ||

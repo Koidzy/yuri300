@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/app/navigation/friend_routes.dart';
-import 'package:y300/features/forum/domain/services/yamibo_forum_link_resolver.dart';
-import 'package:y300/features/forum/presentation/forum_display_page.dart';
-import 'package:y300/features/forum/presentation/forum_home_page.dart';
-import 'package:y300/features/profile/presentation/threads/user_thread_page.dart';
-import 'package:y300/features/profile/presentation/profile_blog_page.dart';
-import 'package:y300/features/search/presentation/forum_search_page.dart';
-import 'package:y300/features/tags/presentation/yamibo_tag_thread_page.dart';
-import 'package:y300/features/thread/presentation/thread_detail_page.dart';
+import 'package:yuri300/app/navigation/friend_routes.dart';
+import 'package:yuri300/features/forum/domain/services/yamibo_forum_link_resolver.dart';
+import 'package:yuri300/features/forum/presentation/forum_display_page.dart';
+import 'package:yuri300/features/forum/presentation/forum_home_page.dart';
+import 'package:yuri300/features/profile/presentation/threads/user_thread_page.dart';
+import 'package:yuri300/features/profile/presentation/profile_blog_page.dart';
+import 'package:yuri300/features/search/presentation/forum_search_page.dart';
+import 'package:yuri300/features/tags/presentation/yamibo_tag_thread_page.dart';
+import 'package:yuri300/features/thread/presentation/thread_detail_page.dart';
 
 typedef NativeForumLinkPageFactory =
     Widget? Function(YamiboForumLinkDestination destination, {bool isActive});

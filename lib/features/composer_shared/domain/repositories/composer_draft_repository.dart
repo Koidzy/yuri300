@@ -1,4 +1,4 @@
-import 'package:y300/features/composer_shared/domain/models/composer_draft_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_draft_models.dart';
 
 abstract class ComposerDraftRepository {
   Future<ComposerDraftSnapshot?> loadDraft(ComposerDraftIdentity identity);

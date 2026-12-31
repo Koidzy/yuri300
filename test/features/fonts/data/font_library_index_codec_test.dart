@@ -1,9 +1,9 @@
 import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/fonts/data/services/font_library_index_codec.dart';
-import 'package:y300/features/fonts/domain/models/font_library_failure.dart';
-import 'package:y300/features/fonts/domain/models/imported_font.dart';
+import 'package:yuri300/features/fonts/data/services/font_library_index_codec.dart';
+import 'package:yuri300/features/fonts/domain/models/font_library_failure.dart';
+import 'package:yuri300/features/fonts/domain/models/imported_font.dart';
 
 void main() {
   const codec = FontLibraryIndexCodec();

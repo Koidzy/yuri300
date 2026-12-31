@@ -1,5 +1,5 @@
 import 'package:flutter_inappwebview/flutter_inappwebview.dart' as inapp;
-import 'package:y300/core/network/cookie_store.dart';
+import 'package:yuri300/core/network/cookie_store.dart';
 
 /// WebView 平台 cookie jar 抽象。
 ///

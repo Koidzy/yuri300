@@ -2,20 +2,20 @@ import 'dart:ui';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/core/media/cover_focal_point.dart';
-import 'package:y300/features/thread/data/providers/thread_repository_providers.dart';
-import 'package:y300/features/cache/presentation/widgets/library_cached_image.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_cover_asset.dart';
-import 'package:y300/features/library_shared/data/providers/library_cover_providers.dart';
-import 'package:y300/features/library_shared/presentation/detail/unified_detail_palette.dart';
-import 'package:y300/features/library_shared/presentation/images/library_cover_image.dart';
-import 'package:y300/features/library_shared/presentation/images/library_cover_image_provider.dart';
-import 'package:y300/features/library_shared/presentation/images/library_cover_original_page.dart';
-import 'package:y300/features/library_shared/presentation/services/library_shelf_text_resolver.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/widgets/forum_media_loading_style.dart';
-import 'package:y300/shared/widgets/library_cover_placeholder.dart';
+import 'package:yuri300/core/media/cover_focal_point.dart';
+import 'package:yuri300/features/thread/data/providers/thread_repository_providers.dart';
+import 'package:yuri300/features/cache/presentation/widgets/library_cached_image.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_cover_asset.dart';
+import 'package:yuri300/features/library_shared/data/providers/library_cover_providers.dart';
+import 'package:yuri300/features/library_shared/presentation/detail/unified_detail_palette.dart';
+import 'package:yuri300/features/library_shared/presentation/images/library_cover_image.dart';
+import 'package:yuri300/features/library_shared/presentation/images/library_cover_image_provider.dart';
+import 'package:yuri300/features/library_shared/presentation/images/library_cover_original_page.dart';
+import 'package:yuri300/features/library_shared/presentation/services/library_shelf_text_resolver.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/widgets/forum_media_loading_style.dart';
+import 'package:yuri300/shared/widgets/library_cover_placeholder.dart';
 
 const _detailCoverSize = Size(120, 168);
 

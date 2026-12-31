@@ -1,4 +1,4 @@
-import 'package:y300/features/library_shared/domain/services/library_task_notification_service.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_task_notification_service.dart';
 
 /// Platform-neutral request handed to a [LibraryTaskNotificationClient].
 ///

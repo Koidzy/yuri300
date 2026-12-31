@@ -1,7 +1,7 @@
 import 'package:fake_async/fake_async.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_paged_wait_coordinator.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_pagination_performance_policy.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_paged_wait_coordinator.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_pagination_performance_policy.dart';
 
 const _budget = Duration(milliseconds: 50);
 const _policy = NovelReaderPaginationPerformancePolicy(

@@ -2,13 +2,13 @@ import 'dart:async';
 
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/core/network/api_result.dart';
-import 'package:y300/features/comic/domain/models/comic_comment_models.dart';
-import 'package:y300/features/comic/presentation/comic_comment_content_projection.dart';
-import 'package:y300/features/comic/presentation/comic_comment_presentation_store.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
-import 'package:y300/features/thread/data/repositories/thread_post_ratings_repository.dart';
-import 'package:y300/features/thread/presentation/thread_detail_state.dart';
+import 'package:yuri300/core/network/api_result.dart';
+import 'package:yuri300/features/comic/domain/models/comic_comment_models.dart';
+import 'package:yuri300/features/comic/presentation/comic_comment_content_projection.dart';
+import 'package:yuri300/features/comic/presentation/comic_comment_presentation_store.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/features/thread/data/repositories/thread_post_ratings_repository.dart';
+import 'package:yuri300/features/thread/presentation/thread_detail_state.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart'
     show ThreadPost;
 

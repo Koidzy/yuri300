@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/updates/domain/updates_feed_grouping.dart';
-import 'package:y300/features/updates/domain/updates_feed_models.dart';
-import 'package:y300/features/updates/domain/updates_thread_time_parser.dart';
+import 'package:yuri300/features/updates/domain/updates_feed_grouping.dart';
+import 'package:yuri300/features/updates/domain/updates_feed_models.dart';
+import 'package:yuri300/features/updates/domain/updates_thread_time_parser.dart';
 
 /// Builds one feed entry with its parsed post time (null when [dateline] is
 /// unparseable), mirroring what the controller stores after a board read.

@@ -1,5 +1,5 @@
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/core/persistence/app_database.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
 
 const novelPhase0BaselineNovelId = 'novel:55:521519';
 const novelPhase0BaselineEpisodeId = 'novel:55:521519:40692958';

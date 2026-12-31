@@ -1,6 +1,6 @@
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/forum_image_request_resolver.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_request_resolver.dart';
 import 'package:forum_content_renderer/forum_content_renderer.dart';
 
 /// Keeps the complete cache binding outside the prepared-document contract.

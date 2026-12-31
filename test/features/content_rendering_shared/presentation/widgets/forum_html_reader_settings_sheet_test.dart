@@ -3,13 +3,13 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/content_rendering_shared/application/forum_html_reader_preferences_controller.dart';
-import 'package:y300/features/content_rendering_shared/application/forum_html_reader_preferences_repository_provider.dart';
-import 'package:y300/features/content_rendering_shared/domain/models/forum_html_reader_preferences.dart';
-import 'package:y300/features/content_rendering_shared/domain/repositories/forum_html_reader_preferences_repository.dart';
-import 'package:y300/features/content_rendering_shared/presentation/widgets/forum_html_reader_settings_sheet.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/content_rendering_shared/application/forum_html_reader_preferences_controller.dart';
+import 'package:yuri300/features/content_rendering_shared/application/forum_html_reader_preferences_repository_provider.dart';
+import 'package:yuri300/features/content_rendering_shared/domain/models/forum_html_reader_preferences.dart';
+import 'package:yuri300/features/content_rendering_shared/domain/repositories/forum_html_reader_preferences_repository.dart';
+import 'package:yuri300/features/content_rendering_shared/presentation/widgets/forum_html_reader_settings_sheet.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 void main() {
   testWidgets('font draft stays immediate while body previews coalesce', (

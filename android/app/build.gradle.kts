@@ -20,11 +20,11 @@ if (hasReleaseKeystore) {
 
 
 android {
-    namespace = "com.example.y300"
+    namespace = "com.example.yuri300"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
-    // Y300 publishes one arm64 APK. Keep the canonical Gradle artifact
+    // Yuri300 publishes one arm64 APK. Keep the canonical Gradle artifact
     // self-describing without `--split-per-abi`, which would rewrite the
     // package versionCode with Flutter's ABI discriminator.
     setProperty(
@@ -41,11 +41,11 @@ android {
 
     defaultConfig {
         // Public application identity used by the Play Store / sideloaded installs
-        // for update matching. The Y300X test build intentionally switches this
-        // away from the distributed `com.adws.y300` (paired with a fresh signing
-        // key) so it can be installed side by side with an original Y300 build.
+        // for update matching. The Yuri300X test build intentionally switches this
+        // away from the distributed `com.adws.yuri300` (paired with a fresh signing
+        // key) so it can be installed side by side with an original Yuri300 build.
         // (The Kotlin `namespace` above stays internal and need not match this.)
-        // Note: the manifest merger requires at least one dot, so a bare "y300x"
+        // Note: the manifest merger requires at least one dot, so a bare "yuri300x"
         // applicationId is not valid here.
         applicationId = "com.adws.y300x"
         // You can update the following values to match your application needs.

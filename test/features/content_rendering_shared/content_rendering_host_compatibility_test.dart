@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:html/parser.dart' as html_parser;
-import 'package:y300/app/content_rendering/native_forum_html_render_theme_factory.dart';
-import 'package:y300/app/theme/app_theme.dart';
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/forum_image_request_resolver.dart';
-import 'package:y300/features/content_rendering_shared/application/host/cache_forum_html_prepared_image_resource.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_detail_theme.dart';
+import 'package:yuri300/app/content_rendering/native_forum_html_render_theme_factory.dart';
+import 'package:yuri300/app/theme/app_theme.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_request_resolver.dart';
+import 'package:yuri300/features/content_rendering_shared/application/host/cache_forum_html_prepared_image_resource.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_detail_theme.dart';
 
 void main() {
   for (final brightness in Brightness.values) {

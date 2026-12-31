@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/comic/presentation/controllers/comic_comment_interaction_controller.dart';
-import 'package:y300/features/comic/presentation/controllers/comic_comment_session_controller.dart';
-import 'package:y300/features/thread/presentation/services/thread_post_actions.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_detail_theme.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/comic/presentation/controllers/comic_comment_interaction_controller.dart';
+import 'package:yuri300/features/comic/presentation/controllers/comic_comment_session_controller.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_post_actions.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_detail_theme.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 class ComicCommentActionBar extends ConsumerWidget {
   const ComicCommentActionBar({

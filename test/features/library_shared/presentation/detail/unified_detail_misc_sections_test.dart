@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import '../../../../test_support/localized_test_app.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/library_shared/presentation/detail/unified_detail_misc_sections.dart';
+import 'package:yuri300/features/library_shared/presentation/detail/unified_detail_misc_sections.dart';
 
 void main() {
   testWidgets('long intro fades at three lines and expands from whole area', (

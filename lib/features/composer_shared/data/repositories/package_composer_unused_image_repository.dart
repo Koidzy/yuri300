@@ -1,9 +1,9 @@
 import 'package:yamibo_forum_client/yamibo_forum_client.dart';
-import 'package:y300/core/network/api_result.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_unused_image_models.dart';
-import 'package:y300/features/composer_shared/domain/repositories/composer_unused_image_repository.dart';
+import 'package:yuri300/core/network/api_result.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_unused_image_models.dart';
+import 'package:yuri300/features/composer_shared/domain/repositories/composer_unused_image_repository.dart';
 
-/// Y300 mapper over the package-owned unused attachment protocol.
+/// Yuri300 mapper over the package-owned unused attachment protocol.
 final class PackageComposerUnusedImageRepository
     implements ComposerUnusedImageRepository {
   PackageComposerUnusedImageRepository({

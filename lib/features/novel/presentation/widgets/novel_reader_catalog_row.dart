@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/library_shared/presentation/detail/unified_detail_chapter_tile.dart';
-import 'package:y300/features/library_shared/presentation/services/library_detail_text_resolver.dart';
-import 'package:y300/features/novel/data/models/novel_models.dart';
-import 'package:y300/features/novel/domain/repositories/novel_reading_state_repository.dart';
-import 'package:y300/features/novel/domain/services/novel_reader_progress_policy.dart';
-import 'package:y300/features/novel/presentation/services/novel_chapter_progress_projector.dart';
-import 'package:y300/features/novel/presentation/novel_text_resolver.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/library_shared/presentation/detail/unified_detail_chapter_tile.dart';
+import 'package:yuri300/features/library_shared/presentation/services/library_detail_text_resolver.dart';
+import 'package:yuri300/features/novel/data/models/novel_models.dart';
+import 'package:yuri300/features/novel/domain/repositories/novel_reading_state_repository.dart';
+import 'package:yuri300/features/novel/domain/services/novel_reader_progress_policy.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_chapter_progress_projector.dart';
+import 'package:yuri300/features/novel/presentation/novel_text_resolver.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 /// A catalog projection of the same chapter state shown on the work detail.
 class NovelReaderCatalogRow extends StatelessWidget {

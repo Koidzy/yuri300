@@ -1,6 +1,6 @@
 import 'package:html/parser.dart' as html_parser;
-import 'package:y300/features/novel/domain/models/novel_thread_models.dart';
-import 'package:y300/features/novel/domain/services/novel_episode_composer.dart';
+import 'package:yuri300/features/novel/domain/models/novel_thread_models.dart';
+import 'package:yuri300/features/novel/domain/services/novel_episode_composer.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 /// Test double for the novel episode composer used by the chapter-sync tests.

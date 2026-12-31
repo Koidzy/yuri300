@@ -1,12 +1,12 @@
 import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/core/config/technical_storage_keys.dart';
-import 'package:y300/core/preferences/preference_key.dart';
-import 'package:y300/core/preferences/preference_keys.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
-import 'package:y300/features/profile/data/daily_sign_in_storage.dart';
-import 'package:y300/features/profile/domain/daily_sign_in_attempt_ledger.dart';
+import 'package:yuri300/core/config/technical_storage_keys.dart';
+import 'package:yuri300/core/preferences/preference_key.dart';
+import 'package:yuri300/core/preferences/preference_keys.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
+import 'package:yuri300/features/profile/data/daily_sign_in_storage.dart';
+import 'package:yuri300/features/profile/domain/daily_sign_in_attempt_ledger.dart';
 
 void main() {
   const userId = '12345';

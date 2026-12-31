@@ -3,25 +3,25 @@ import 'dart:io' as io;
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/core/network/yamibo_forum_transport_providers.dart';
-import 'package:y300/features/comic/domain/models/comic_reader_exit_result.dart';
-import 'package:y300/features/comic/domain/services/comic_episode_sequence.dart';
-import 'package:y300/features/comic/domain/services/comic_episode_images_unavailable.dart';
-import 'package:y300/features/comic/presentation/comic_presentation_models.dart';
-import 'package:y300/features/comic/presentation/comic_reader_capability.dart';
-import 'package:y300/features/comic/presentation/comic_text_resolver.dart';
-import 'package:y300/features/comic/presentation/controllers/comic_reader_controller.dart';
-import 'package:y300/features/comic/presentation/controllers/comic_comment_session_controller.dart';
-import 'package:y300/features/comic/presentation/providers/comic_comment_providers.dart';
-import 'package:y300/features/library_shared/presentation/reader/reader.dart';
-import 'package:y300/features/library_shared/presentation/widgets/cover_focal_point_picker.dart';
-import 'package:y300/features/reader_shared/domain/continuous_image/continuous_image.dart';
-import 'package:y300/features/reader_shared/domain/reader_preferences/reader_preferences.dart';
-import 'package:y300/features/reader_shared/presentation/engine/engine.dart';
-import 'package:y300/features/reader_shared/presentation/reader_preferences/reader_preferences_provider.dart';
-import 'package:y300/features/thread/presentation/thread_detail_page.dart';
-import 'package:y300/shared/widgets/transient_feedback.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/core/network/yamibo_forum_transport_providers.dart';
+import 'package:yuri300/features/comic/domain/models/comic_reader_exit_result.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_sequence.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_images_unavailable.dart';
+import 'package:yuri300/features/comic/presentation/comic_presentation_models.dart';
+import 'package:yuri300/features/comic/presentation/comic_reader_capability.dart';
+import 'package:yuri300/features/comic/presentation/comic_text_resolver.dart';
+import 'package:yuri300/features/comic/presentation/controllers/comic_reader_controller.dart';
+import 'package:yuri300/features/comic/presentation/controllers/comic_comment_session_controller.dart';
+import 'package:yuri300/features/comic/presentation/providers/comic_comment_providers.dart';
+import 'package:yuri300/features/library_shared/presentation/reader/reader.dart';
+import 'package:yuri300/features/library_shared/presentation/widgets/cover_focal_point_picker.dart';
+import 'package:yuri300/features/reader_shared/domain/continuous_image/continuous_image.dart';
+import 'package:yuri300/features/reader_shared/domain/reader_preferences/reader_preferences.dart';
+import 'package:yuri300/features/reader_shared/presentation/engine/engine.dart';
+import 'package:yuri300/features/reader_shared/presentation/reader_preferences/reader_preferences_provider.dart';
+import 'package:yuri300/features/thread/presentation/thread_detail_page.dart';
+import 'package:yuri300/shared/widgets/transient_feedback.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 enum _ComicReaderMoreAction {
   refreshEpisode,

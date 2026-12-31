@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_failure_models.dart';
-import 'package:y300/features/composer_shared/presentation/controllers/composer_state_base.dart';
-import 'package:y300/shared/widgets/transient_feedback.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_failure_models.dart';
+import 'package:yuri300/features/composer_shared/presentation/controllers/composer_state_base.dart';
+import 'package:yuri300/shared/widgets/transient_feedback.dart';
 
 void showComposerSnackBar(
   BuildContext context,

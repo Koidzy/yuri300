@@ -1,5 +1,5 @@
-import 'package:y300/core/preferences/preference_key.dart';
-import 'package:y300/core/preferences/preference_key_names.dart';
+import 'package:yuri300/core/preferences/preference_key.dart';
+import 'package:yuri300/core/preferences/preference_key_names.dart';
 
 /// Canonical registry for fixed-size device preference keys.
 ///

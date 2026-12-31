@@ -1,9 +1,9 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/core/preferences/preference_keys.dart';
-import 'package:y300/core/preferences/preferences_providers.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
-import 'package:y300/features/reader_shared/data/reader_preferences/reader_preferences_snapshot_codec.dart';
-import 'package:y300/features/reader_shared/domain/reader_preferences/reader_preferences.dart';
+import 'package:yuri300/core/preferences/preference_keys.dart';
+import 'package:yuri300/core/preferences/preferences_providers.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
+import 'package:yuri300/features/reader_shared/data/reader_preferences/reader_preferences_snapshot_codec.dart';
+import 'package:yuri300/features/reader_shared/domain/reader_preferences/reader_preferences.dart';
 
 /// 持久化抽象，让存储实现与状态编排解耦。
 abstract class ReaderPreferencesRepository {

@@ -1,12 +1,12 @@
 import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/core/network/yamibo/yamibo_session_snapshot.dart';
-import 'package:y300/core/network/yamibo_forum_transport_providers.dart';
-import 'package:y300/features/auth/application/auth_session_controller.dart';
-import 'package:y300/features/auth/domain/models/verified_session_owner.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_session_snapshot.dart';
+import 'package:yuri300/core/network/yamibo_forum_transport_providers.dart';
+import 'package:yuri300/features/auth/application/auth_session_controller.dart';
+import 'package:yuri300/features/auth/domain/models/verified_session_owner.dart';
 
-export 'package:y300/features/auth/domain/models/verified_session_owner.dart';
+export 'package:yuri300/features/auth/domain/models/verified_session_owner.dart';
 
 /// The session store emits identity transitions, including logout and a later
 /// login to the same UID. Keeping this generation shared prevents old results

@@ -1,8 +1,8 @@
 import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/novel/data/providers/novel_providers.dart';
-import 'package:y300/features/novel/domain/models/novel_interaction_models.dart';
+import 'package:yuri300/features/novel/data/providers/novel_providers.dart';
+import 'package:yuri300/features/novel/domain/models/novel_interaction_models.dart';
 
 final novelChapterOpenModeControllerProvider =
     AsyncNotifierProvider<NovelChapterOpenModeController, NovelChapterOpenMode>(

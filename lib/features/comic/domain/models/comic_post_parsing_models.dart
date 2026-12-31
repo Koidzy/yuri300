@@ -1,4 +1,4 @@
-import 'package:y300/features/comic/domain/models/comic_parsing_debug_models.dart';
+import 'package:yuri300/features/comic/domain/models/comic_parsing_debug_models.dart';
 
 /// Normalized context for one post parsing unit.
 class ParsedPostContext {

@@ -7,12 +7,12 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/core/clipboard/clipboard_providers.dart';
-import 'package:y300/core/clipboard/clipboard_text_writer.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/features/thread/presentation/html_rendering/thread_post_html_selection_copy_page.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/widgets/forum_content_selection_copy_page.dart';
+import 'package:yuri300/core/clipboard/clipboard_providers.dart';
+import 'package:yuri300/core/clipboard/clipboard_text_writer.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/thread/presentation/html_rendering/thread_post_html_selection_copy_page.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/widgets/forum_content_selection_copy_page.dart';
 
 import '../../../../test_support/localized_test_app.dart';
 

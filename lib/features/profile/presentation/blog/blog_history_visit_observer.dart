@@ -1,13 +1,13 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/history/data/providers/history_providers.dart';
-import 'package:y300/features/history/domain/models/blog_history_target.dart';
-import 'package:y300/features/history/domain/models/history_models.dart';
-import 'package:y300/features/history/domain/services/history_visit_recorder.dart';
-import 'package:y300/features/profile/data/providers/profile_read_providers.dart';
-import 'package:y300/features/profile/presentation/blog/blog_detail_controller.dart';
-import 'package:y300/features/profile/presentation/blog/blog_history_visit_mapper.dart';
-import 'package:y300/features/profile/presentation/blog/blog_read_providers.dart';
+import 'package:yuri300/features/history/data/providers/history_providers.dart';
+import 'package:yuri300/features/history/domain/models/blog_history_target.dart';
+import 'package:yuri300/features/history/domain/models/history_models.dart';
+import 'package:yuri300/features/history/domain/services/history_visit_recorder.dart';
+import 'package:yuri300/features/profile/data/providers/profile_read_providers.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_detail_controller.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_history_visit_mapper.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_read_providers.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 /// Lives outside the account-keyed read view, so an account change or a refresh

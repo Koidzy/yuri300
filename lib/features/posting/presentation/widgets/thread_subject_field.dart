@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_title_field_decoration.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_title_field_decoration.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 /// 发帖标题输入框。
 ///

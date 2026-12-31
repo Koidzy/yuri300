@@ -3,8 +3,8 @@ import 'dart:io' as io;
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/library_shared/data/services/library_cover_store.dart';
-import 'package:y300/features/library_shared/domain/models/library_cover_asset.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_store.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_cover_asset.dart';
 
 void main() {
   late io.Directory root;
@@ -12,7 +12,7 @@ void main() {
   late LocalLibraryCoverStore store;
 
   setUp(() async {
-    root = await io.Directory.systemTemp.createTemp('y300-cover-store-');
+    root = await io.Directory.systemTemp.createTemp('yuri300-cover-store-');
     downloader = _FakeDownloader();
     store = LocalLibraryCoverStore(
       rootPath: Future<String>.value(root.path),

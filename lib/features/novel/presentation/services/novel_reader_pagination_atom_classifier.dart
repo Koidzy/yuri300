@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:html/dom.dart' as html_dom;
 import 'package:html/parser.dart' as html_parser;
-import 'package:y300/features/novel/presentation/models/novel_reader_classified_pagination_atom.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_pagination_atom.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_complex_html_flowability_inspector.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_pagination_layout_policy_resolver.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_protected_inline_node_adapter.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_classified_pagination_atom.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_pagination_atom.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_complex_html_flowability_inspector.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_pagination_layout_policy_resolver.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_protected_inline_node_adapter.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
 
 final class NovelReaderPaginationAtomClassifier {
   const NovelReaderPaginationAtomClassifier({
@@ -105,7 +105,7 @@ final class NovelReaderPaginationAtomClassifier {
       );
     }
     final protectedInlineElements = fragment.querySelectorAll(
-      'img,[data-y300-protected-inline]',
+      'img,[data-yuri300-protected-inline]',
     );
     var hasStableProtectedInline = false;
     for (final element in protectedInlineElements) {

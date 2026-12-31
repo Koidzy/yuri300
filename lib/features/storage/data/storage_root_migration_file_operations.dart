@@ -3,7 +3,7 @@ import 'dart:typed_data';
 
 import 'package:crypto/crypto.dart';
 import 'package:path/path.dart' as p;
-import 'package:y300/features/storage/domain/storage_root_migration.dart';
+import 'package:yuri300/features/storage/domain/storage_root_migration.dart';
 
 enum StorageRootMigrationEntityType { file, directory, link, other, notFound }
 

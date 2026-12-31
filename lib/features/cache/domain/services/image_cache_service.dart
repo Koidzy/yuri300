@@ -1,6 +1,6 @@
 import 'dart:ui';
 
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
 
 /// Optional refresh that retains the previously validated file until replacement.
 abstract interface class ImageCacheRevalidator {

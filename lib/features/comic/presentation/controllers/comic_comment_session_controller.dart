@@ -1,6 +1,6 @@
 import 'package:flutter/foundation.dart';
-import 'package:y300/features/comic/domain/models/comic_comment_models.dart';
-import 'package:y300/features/comic/domain/services/comic_comment_loader.dart';
+import 'package:yuri300/features/comic/domain/models/comic_comment_models.dart';
+import 'package:yuri300/features/comic/domain/services/comic_comment_loader.dart';
 
 @immutable
 class ComicCommentSessionKey {

@@ -4,11 +4,11 @@ import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/fonts/data/services/flutter_font_runtime_loader.dart';
-import 'package:y300/features/fonts/domain/models/font_identity.dart';
-import 'package:y300/features/fonts/domain/models/font_library_failure.dart';
-import 'package:y300/features/fonts/domain/models/imported_font.dart';
-import 'package:y300/features/fonts/domain/services/font_file_validator.dart';
+import 'package:yuri300/features/fonts/data/services/flutter_font_runtime_loader.dart';
+import 'package:yuri300/features/fonts/domain/models/font_identity.dart';
+import 'package:yuri300/features/fonts/domain/models/font_library_failure.dart';
+import 'package:yuri300/features/fonts/domain/models/imported_font.dart';
+import 'package:yuri300/features/fonts/domain/services/font_file_validator.dart';
 
 import '../test_support/font_test_fixtures.dart';
 

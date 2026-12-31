@@ -1,5 +1,5 @@
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/messages/application/message_attention_controller.dart';
+import 'package:yuri300/features/messages/application/message_attention_controller.dart';
 
 /// Binds package observations to the App's verified session and source scope.
 /// No payload, credentials, or request state is persisted by this host.

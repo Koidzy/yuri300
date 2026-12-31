@@ -1,8 +1,8 @@
-import 'package:y300/features/library_shared/domain/contracts/detail_module_adapter.dart';
-import 'package:y300/features/library_shared/domain/models/library_filter_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_sort_models.dart';
-import 'package:y300/features/library_shared/presentation/services/unified_detail_operation_coordinator.dart';
+import 'package:yuri300/features/library_shared/domain/contracts/detail_module_adapter.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_filter_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_sort_models.dart';
+import 'package:yuri300/features/library_shared/presentation/services/unified_detail_operation_coordinator.dart';
 
 /// 统一详情页状态。
 class UnifiedDetailState {

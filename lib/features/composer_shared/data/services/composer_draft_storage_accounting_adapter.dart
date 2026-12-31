@@ -1,6 +1,6 @@
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/features/cache/domain/models/storage_usage_models.dart';
-import 'package:y300/features/composer_shared/data/local/composer_draft_local_db.dart';
+import 'package:yuri300/features/cache/domain/models/storage_usage_models.dart';
+import 'package:yuri300/features/composer_shared/data/local/composer_draft_local_db.dart';
 
 class ComposerDraftStorageAccountingAdapter
     implements StorageAccountingAdapter {

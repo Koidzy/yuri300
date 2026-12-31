@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart' show ScrollCacheExtent;
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/reader_shared/presentation/engine/reader_tail_action_controller.dart';
-import 'package:y300/features/reader_shared/presentation/engine/reader_tail_surface.dart';
+import 'package:yuri300/features/reader_shared/presentation/engine/reader_tail_action_controller.dart';
+import 'package:yuri300/features/reader_shared/presentation/engine/reader_tail_surface.dart';
 
 void main() {
   testWidgets(

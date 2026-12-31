@@ -1,15 +1,15 @@
 import 'package:flutter/foundation.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/core/config/app_config.dart';
-import 'package:y300/features/comic/domain/models/comic_models.dart';
-import 'package:y300/features/comic/domain/services/comic_episode_discovery_service.dart';
-import 'package:y300/features/comic/domain/services/comic_episode_link_merger.dart';
-import 'package:y300/features/comic/domain/services/comic_episode_refresh_service.dart';
-import 'package:y300/features/comic/domain/services/comic_refresh_keyword_resolver.dart';
-import 'package:y300/features/comic/domain/services/comic_search_candidate_ranker.dart';
-import 'package:y300/features/comic/domain/services/comic_thread_discovery_cache.dart';
-import 'package:y300/features/favorites/domain/services/favorite_sync_request_governor.dart';
-import 'package:y300/features/search/data/services/forum_search_coordinator.dart';
+import 'package:yuri300/core/config/app_config.dart';
+import 'package:yuri300/features/comic/domain/models/comic_models.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_discovery_service.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_link_merger.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_refresh_service.dart';
+import 'package:yuri300/features/comic/domain/services/comic_refresh_keyword_resolver.dart';
+import 'package:yuri300/features/comic/domain/services/comic_search_candidate_ranker.dart';
+import 'package:yuri300/features/comic/domain/services/comic_thread_discovery_cache.dart';
+import 'package:yuri300/features/favorites/domain/services/favorite_sync_request_governor.dart';
+import 'package:yuri300/features/search/data/services/forum_search_coordinator.dart';
 
 class NetworkComicEpisodeRefreshService implements ComicEpisodeRefreshService {
   NetworkComicEpisodeRefreshService({

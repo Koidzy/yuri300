@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/shared/widgets/forum_native_surface.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/shared/widgets/forum_native_surface.dart';
 
 /// Shared reading surface for summaries, articles, comments and draft previews.
 class BlogSurface extends StatelessWidget {
@@ -19,7 +19,7 @@ class BlogSurface extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final native = Theme.of(context).y300NativeContent;
+    final native = Theme.of(context).yuri300NativeContent;
     final radius = BorderRadius.circular(12);
     final content = Padding(padding: padding, child: child);
     return DecoratedBox(

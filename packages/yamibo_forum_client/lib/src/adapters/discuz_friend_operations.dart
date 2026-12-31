@@ -151,7 +151,7 @@ final class DiscuzFriendOperations implements ForumFriendOperations {
         target,
         form,
         _now(),
-        'y300friend_${actor}_${target}_${++_ticketSequence}',
+        'yuri300friend_${actor}_${target}_${++_ticketSequence}',
       );
       return DataReadSuccess(
         data: ForumFriendPreparation(

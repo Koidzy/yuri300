@@ -1,4 +1,4 @@
-import 'package:y300/features/library_shared/domain/models/library_view_preferences.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_view_preferences.dart';
 
 abstract interface class LibraryViewPreferencesRepository {
   Future<LibraryShelfViewPreferences> load({

@@ -1,12 +1,12 @@
 import 'package:sqflite/sqflite.dart' show Database;
-import 'package:y300/features/favorites/data/repositories/local/favorite_sync_store.dart';
-import 'package:y300/features/favorites/data/repositories/local/favorite_category_store.dart';
-import 'package:y300/features/favorites/data/repositories/local/favorite_shelf_read_model.dart';
-import 'package:y300/features/favorites/domain/models/favorite_cache_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_filter_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_sort_models.dart';
-import 'package:y300/features/thread/domain/thread_content_classifier.dart';
+import 'package:yuri300/features/favorites/data/repositories/local/favorite_sync_store.dart';
+import 'package:yuri300/features/favorites/data/repositories/local/favorite_category_store.dart';
+import 'package:yuri300/features/favorites/data/repositories/local/favorite_shelf_read_model.dart';
+import 'package:yuri300/features/favorites/domain/models/favorite_cache_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_filter_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_sort_models.dart';
+import 'package:yuri300/features/thread/domain/thread_content_classifier.dart';
 
 abstract class LocalFavoriteRepository {
   Future<FavoriteSyncSnapshot?> getSyncSnapshot();

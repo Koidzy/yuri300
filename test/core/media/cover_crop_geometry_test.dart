@@ -1,8 +1,8 @@
 import 'dart:ui';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/core/media/cover_crop_geometry.dart';
-import 'package:y300/core/media/cover_focal_point.dart';
+import 'package:yuri300/core/media/cover_crop_geometry.dart';
+import 'package:yuri300/core/media/cover_focal_point.dart';
 
 void main() {
   const aspect = 2 / 3; // 封面：宽/高。

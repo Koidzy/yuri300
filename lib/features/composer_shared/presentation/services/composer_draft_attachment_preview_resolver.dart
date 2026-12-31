@@ -1,10 +1,10 @@
 import 'dart:io';
 
-import 'package:y300/core/config/app_config.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_preview_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_draft_attachment_verification_models.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_attachment_preview_resolvers.dart';
+import 'package:yuri300/core/config/app_config.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_preview_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_draft_attachment_verification_models.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_attachment_preview_resolvers.dart';
 
 /// Applies the remote unused-image catalog as a gate in front of local draft
 /// previews. New uploads from the current session remain locally renderable;

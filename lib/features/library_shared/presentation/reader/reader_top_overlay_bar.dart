@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/library_shared/presentation/reader/reader_models.dart';
-import 'package:y300/features/library_shared/presentation/reader/reader_chrome_palette.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/library_shared/presentation/reader/reader_models.dart';
+import 'package:yuri300/features/library_shared/presentation/reader/reader_chrome_palette.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 class ReaderTopOverlayBar extends StatelessWidget {
   const ReaderTopOverlayBar({super.key, required this.config});

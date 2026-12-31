@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/history/domain/models/history_models.dart';
+import 'package:yuri300/features/history/domain/models/history_models.dart';
 
 import '../test_support/history_test_support.dart';
 

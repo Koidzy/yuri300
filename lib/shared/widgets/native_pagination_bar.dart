@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/shared/widgets/native_page_dropdown_button.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/shared/widgets/native_page_dropdown_button.dart';
 
 /// Shared page navigation for native lists and detail surfaces.
 class NativePaginationBar extends StatelessWidget {
@@ -117,7 +117,7 @@ class NativePaginationBar extends StatelessWidget {
 // same enabled, disabled and background colors for the active theme.
 ButtonStyle _pageButtonStyle(ThemeData theme) {
   final scheme = theme.colorScheme;
-  final native = theme.y300NativeContent;
+  final native = theme.yuri300NativeContent;
   final isDark = theme.brightness == Brightness.dark;
   final background =
       (isDark

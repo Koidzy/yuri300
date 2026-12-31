@@ -1,10 +1,10 @@
 import 'package:flutter_quill/flutter_quill.dart';
 import 'package:flutter_quill/quill_delta.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_attach_token_promoter.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_attach_token_promoter.dart';
 import 'package:forum_markup_core/forum_markup_core.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_bbcode_codec.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_embeds.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_bbcode_codec.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_embeds.dart';
 
 void main() {
   const promoter = ComposerQuillAttachTokenPromoter();

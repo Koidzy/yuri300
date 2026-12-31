@@ -1,7 +1,7 @@
 import 'dart:io' as io;
 
-import 'package:y300/features/library_shared/data/services/library_cover_store.dart';
-import 'package:y300/features/library_shared/domain/models/library_cover_asset.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_store.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_cover_asset.dart';
 
 class UnavailableLibraryCoverStore implements LibraryCoverStore {
   const UnavailableLibraryCoverStore();

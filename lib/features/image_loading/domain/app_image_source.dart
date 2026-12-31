@@ -1,4 +1,4 @@
-import 'package:y300/core/network/site_url_resolver.dart';
+import 'package:yuri300/core/network/site_url_resolver.dart';
 
 /// 显示控件 [AppImage] 的唯一输入：描述“这是哪张图、怎么取”。
 ///

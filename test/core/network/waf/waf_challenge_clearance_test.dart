@@ -1,7 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/core/network/waf/waf.dart';
+import 'package:yuri300/core/network/waf/waf.dart';
 
 void main() {
   final uri = Uri.parse('https://bbs.yamibo.com/index.php?mobile=2');

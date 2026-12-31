@@ -1,14 +1,14 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/app/storage/storage_accounting_providers.dart';
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
-import 'package:y300/features/cache/domain/models/cache_maintenance_models.dart';
-import 'package:y300/features/cache/domain/models/cache_diagnostic_models.dart';
-import 'package:y300/features/cache/domain/models/storage_usage_models.dart';
-import 'package:y300/features/more/data/data_storage_settings_repository.dart';
-import 'package:y300/core/preferences/preferences_providers.dart';
-import 'package:y300/features/storage/data/storage_providers.dart';
-import 'package:y300/features/storage/domain/download_storage_service.dart';
+import 'package:yuri300/app/storage/storage_accounting_providers.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart';
+import 'package:yuri300/features/cache/domain/models/cache_maintenance_models.dart';
+import 'package:yuri300/features/cache/domain/models/cache_diagnostic_models.dart';
+import 'package:yuri300/features/cache/domain/models/storage_usage_models.dart';
+import 'package:yuri300/features/more/data/data_storage_settings_repository.dart';
+import 'package:yuri300/core/preferences/preferences_providers.dart';
+import 'package:yuri300/features/storage/data/storage_providers.dart';
+import 'package:yuri300/features/storage/domain/download_storage_service.dart';
 
 enum DataStorageNoticeCode {
   cachePartiallyCleared,

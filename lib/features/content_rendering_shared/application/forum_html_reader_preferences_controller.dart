@@ -1,12 +1,12 @@
 import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/fonts/fonts.dart';
-import 'package:y300/features/content_rendering_shared/application/forum_html_reader_preferences_repository_provider.dart';
-import 'package:y300/features/content_rendering_shared/domain/models/forum_html_reader_preferences.dart';
-import 'package:y300/features/content_rendering_shared/domain/services/forum_html_reader_preference_policy.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/typography/rich_text_typography.dart';
+import 'package:yuri300/features/fonts/fonts.dart';
+import 'package:yuri300/features/content_rendering_shared/application/forum_html_reader_preferences_repository_provider.dart';
+import 'package:yuri300/features/content_rendering_shared/domain/models/forum_html_reader_preferences.dart';
+import 'package:yuri300/features/content_rendering_shared/domain/services/forum_html_reader_preference_policy.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/typography/rich_text_typography.dart';
 
 import 'forum_html_reader_preference_writer.dart';
 import 'forum_html_typography_preview.dart';

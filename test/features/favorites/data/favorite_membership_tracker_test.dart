@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/favorites/data/services/favorite_membership_tracker.dart';
+import 'package:yuri300/features/favorites/data/services/favorite_membership_tracker.dart';
 
 void main() {
   test('a lagging follow-up directory cannot contradict a newer confirmed relation', () {

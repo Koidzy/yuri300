@@ -1,9 +1,9 @@
-import 'package:y300/features/comic/domain/models/comic_models.dart';
-import 'package:y300/features/comic/domain/models/comic_parsing_debug_models.dart';
-import 'package:y300/features/comic/domain/services/comic_parser_service.dart';
-import 'package:y300/features/comic/domain/services/comic_post_parsing_engine.dart';
-import 'package:y300/features/thread/domain/services/forum_post_dom_extractor.dart';
-import 'package:y300/features/thread/domain/services/forum_post_image_source_collector.dart';
+import 'package:yuri300/features/comic/domain/models/comic_models.dart';
+import 'package:yuri300/features/comic/domain/models/comic_parsing_debug_models.dart';
+import 'package:yuri300/features/comic/domain/services/comic_parser_service.dart';
+import 'package:yuri300/features/comic/domain/services/comic_post_parsing_engine.dart';
+import 'package:yuri300/features/thread/domain/services/forum_post_dom_extractor.dart';
+import 'package:yuri300/features/thread/domain/services/forum_post_image_source_collector.dart';
 
 class HtmlComicParserService implements ComicParserService {
   static final RegExp _episodeTextPattern = RegExp(

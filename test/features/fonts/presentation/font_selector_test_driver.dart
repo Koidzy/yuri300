@@ -1,13 +1,13 @@
 import 'dart:async';
 import 'dart:typed_data';
 
-import 'package:y300/features/fonts/domain/models/font_identity.dart';
-import 'package:y300/features/fonts/domain/models/font_import_file.dart';
-import 'package:y300/features/fonts/domain/models/font_library_failure.dart';
-import 'package:y300/features/fonts/domain/models/font_resolution.dart';
-import 'package:y300/features/fonts/domain/models/imported_font.dart';
-import 'package:y300/features/fonts/domain/models/resolved_font.dart';
-import 'package:y300/features/fonts/presentation/font_selector_controller.dart';
+import 'package:yuri300/features/fonts/domain/models/font_identity.dart';
+import 'package:yuri300/features/fonts/domain/models/font_import_file.dart';
+import 'package:yuri300/features/fonts/domain/models/font_library_failure.dart';
+import 'package:yuri300/features/fonts/domain/models/font_resolution.dart';
+import 'package:yuri300/features/fonts/domain/models/imported_font.dart';
+import 'package:yuri300/features/fonts/domain/models/resolved_font.dart';
+import 'package:yuri300/features/fonts/presentation/font_selector_controller.dart';
 
 const selectorFontA = ImportedFont(
   id: 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa',

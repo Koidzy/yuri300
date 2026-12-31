@@ -1,4 +1,4 @@
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
 
 enum ForumImageKind {
   threadInline,

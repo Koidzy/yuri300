@@ -1,7 +1,7 @@
 # yamibo_forum_client
 
 `yamibo_forum_client` is an unofficial pure-Dart read, basic-authentication,
-and structured-command client used by Y300 for Yamibo forum data. It owns request descriptions,
+and structured-command client used by Yuri300 for Yamibo forum data. It owns request descriptions,
 Discuz/HTML adapters, parsing, source-neutral models, capabilities, command
 outcomes, cache codecs, transport error mapping, and the protocol side of WAF
 recovery.
@@ -136,7 +136,7 @@ reviewed commit until formal tags are available:
 dependencies:
   yamibo_forum_client:
     git:
-      url: https://github.com/QAQadws/y300.git
+      url: https://github.com/QAQadws/yuri300.git
       ref: <verified-commit>
       path: packages/yamibo_forum_client
 ```
@@ -198,7 +198,7 @@ also use that exact identity inside their WAF recovery delegate.
 ## Standard source matrix
 
 `YamiboForumClientBuilder.buildStandardClient()` installs the source choices
-currently verified by Y300:
+currently verified by Yuri300:
 
 | Capability | Source |
 | --- | --- |
@@ -282,7 +282,7 @@ the caller must not automatically submit the mutation again.
 Post ratings and comments use separate preparation and command contracts. The
 prepared form carries an opaque token containing protocol state; applications
 render only the source-neutral fields and return the token unchanged when
-submitting. Rating forms preserve every server score dimension, while Y300's
+submitting. Rating forms preserve every server score dimension, while Yuri300's
 current UI intentionally edits its primary dimension. A command is applied
 only when a stable JSON message code or matching Discuz AJAX success callback
 proves success. Server text and raw response payloads never enter receipts.
@@ -374,7 +374,7 @@ slot retains the verified default. Advanced hosts can import the adapters
 barrel to construct those replacements. This API is experimental and there is
 deliberately no global HTML/API switch.
 
-The standard client exposes the source-neutral author-post page used by Y300's
+The standard client exposes the source-neutral author-post page used by Yuri300's
 novel synchronization and permanently fixes that adapter to `version=1`.
 Novel chapter construction, title parsing, synchronization, body projection,
 and reader state remain application business logic and are not package models.
@@ -409,13 +409,13 @@ that owns the WebView and application lifecycle, then pass it to
 `DioForumClientNetwork`.
 The package intentionally does not depend on Flutter or a WebView plugin.
 
-Y300 uses the same package through Host Adapters backed by its process-wide
+Yuri300 uses the same package through Host Adapters backed by its process-wide
 `YamiboHttpGateway`, Cookie/session/formhash stores, WAF coordinator, and
 document/snapshot cache. Reads, commands, and resources therefore share one
 authenticated transport path.
 
 The daily sign-in status request supplies optional `ForumWafReadVerification`
-evidence to its Host. For this recovery, Y300 allows the background browser to
+evidence to its Host. For this recovery, Yuri300 allows the background browser to
 open the canonical read-only status URL and verifies a fresh native response for
 the expected account using the daily sign-in parser. The generic home-page
 probe cannot satisfy this request. The sign-in command does not opt into recovery.
@@ -506,10 +506,10 @@ to hosts as HTML or CSS. Hosts apply these values to their native title text,
 use theme defaults when no emphasis is advertised, and retain the latest
 style when merging repeated topic groups across pages.
 
-## Y300 parity and unmigrated APIs
+## Yuri300 parity and unmigrated APIs
 
 This package is a forum client core, not a complete Discuz SDK. The following
-forum protocol operations still live in Y300 and are not part of the package:
+forum protocol operations still live in Yuri300 and are not part of the package:
 
 - special-thread, thread-sort, plugin-field, HTML-mode, and other complex
   post-edit forms that require WebView fallback;

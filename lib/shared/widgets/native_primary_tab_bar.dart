@@ -1,7 +1,7 @@
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
 
 /// Primary sections on native content pages, independent of AppBar colors.
 class NativePrimaryTabBar extends StatelessWidget {
@@ -25,7 +25,7 @@ class NativePrimaryTabBar extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final palette = theme.y300NativeContent;
+    final palette = theme.yuri300NativeContent;
     final labelStyle =
         (theme.textTheme.labelLarge ?? const TextStyle(fontSize: 14)).copyWith(
           fontWeight: FontWeight.w600,

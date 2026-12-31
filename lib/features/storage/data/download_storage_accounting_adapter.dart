@@ -1,8 +1,8 @@
 import 'dart:io' as io;
 
-import 'package:y300/features/cache/domain/models/storage_usage_models.dart';
-import 'package:y300/features/storage/domain/download_storage_service.dart';
-import 'package:y300/features/storage/domain/storage_root_access_gate.dart';
+import 'package:yuri300/features/cache/domain/models/storage_usage_models.dart';
+import 'package:yuri300/features/storage/domain/download_storage_service.dart';
+import 'package:yuri300/features/storage/domain/storage_root_access_gate.dart';
 
 class DownloadStorageAccountingAdapter implements StorageAccountingAdapter {
   const DownloadStorageAccountingAdapter({

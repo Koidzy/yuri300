@@ -1,14 +1,14 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:logger/logger.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client.dart';
-import 'package:y300/core/config/app_config.dart';
-import 'package:y300/core/network/browser_user_agents.dart';
-import 'package:y300/core/network/cookie_store.dart';
-import 'package:y300/core/network/waf/waf.dart';
-import 'package:y300/core/network/webview_cookie_sync_service.dart';
-import 'package:y300/core/network/yamibo_forum_client_host_adapters.dart';
-import 'package:y300/core/network/yamibo/yamibo_http_gateway.dart';
-import 'package:y300/core/network/yamibo/yamibo_session_store.dart';
+import 'package:yuri300/core/config/app_config.dart';
+import 'package:yuri300/core/network/browser_user_agents.dart';
+import 'package:yuri300/core/network/cookie_store.dart';
+import 'package:yuri300/core/network/waf/waf.dart';
+import 'package:yuri300/core/network/webview_cookie_sync_service.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_host_adapters.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_http_gateway.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_session_store.dart';
 
 final loggerProvider = Provider<Logger>((ref) {
   return Logger();
@@ -97,8 +97,8 @@ final yamiboForumClientConfigProvider = Provider<ForumClientConfig>((ref) {
 });
 
 final yamiboForumClientNetworkProvider =
-    Provider<Y300ForumClientNetworkAdapter>((ref) {
-      return Y300ForumClientNetworkAdapter(
+    Provider<Yuri300ForumClientNetworkAdapter>((ref) {
+      return Yuri300ForumClientNetworkAdapter(
         gateway: ref.watch(yamiboHttpGatewayProvider),
         apiOrigin: Uri.parse(AppConfig.apiBaseUrl),
         siteOrigin: Uri.parse(AppConfig.siteBaseUrl),

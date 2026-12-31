@@ -2,15 +2,15 @@ import 'dart:convert';
 
 import 'package:html/dom.dart' as html_dom;
 import 'package:html/parser.dart' as html_parser;
-import 'package:y300/features/novel/domain/models/novel_reader_document.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_anchor_format.dart';
-import 'package:y300/features/novel/domain/services/novel_reader_text_normalization.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_marks.dart';
-import 'package:y300/features/novel/domain/models/novel_rich_block_text.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_prepared_chapter.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_source_anchor_projection.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_dom_source_text.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_document.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_anchor_format.dart';
+import 'package:yuri300/features/novel/domain/services/novel_reader_text_normalization.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_marks.dart';
+import 'package:yuri300/features/novel/domain/models/novel_rich_block_text.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_prepared_chapter.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_source_anchor_projection.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_dom_source_text.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
 
 abstract interface class NovelReaderHtmlFlowUnitExtractor {
   List<NovelReaderFlowUnit> extract({
@@ -366,7 +366,7 @@ final class DefaultNovelReaderHtmlFlowUnitExtractor
       for (final name in <String>[
         'href',
         'src',
-        'data-y300-readable-image-index',
+        'data-yuri300-readable-image-index',
       ]) {
         final value = node.attributes[name]?.trim();
         if (value != null && value.isNotEmpty) {

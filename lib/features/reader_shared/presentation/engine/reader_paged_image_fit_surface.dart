@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/reader_shared/domain/reader_preferences/reader_preferences.dart';
+import 'package:yuri300/features/reader_shared/domain/reader_preferences/reader_preferences.dart';
 
 enum ReaderPageTurnIntent { previous, next }
 

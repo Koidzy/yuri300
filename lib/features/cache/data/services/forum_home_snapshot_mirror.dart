@@ -1,8 +1,8 @@
 import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:y300/core/config/technical_storage_keys.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
+import 'package:yuri300/core/config/technical_storage_keys.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
 
 /// One bounded copy of the last home snapshot, using the same codec and scoped
 /// key as SQLite. Startup can read it without opening the library database.

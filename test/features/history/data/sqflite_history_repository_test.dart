@@ -1,11 +1,11 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:sqflite/sqflite.dart' show Database;
 import 'package:sqflite_common_ffi/sqflite_ffi.dart' hide Database;
-import 'package:y300/features/history/data/local/history_local_db.dart';
-import 'package:y300/features/history/data/local/history_row_mapper.dart';
-import 'package:y300/features/history/data/repositories/sqflite_history_repository.dart';
-import 'package:y300/features/history/domain/models/history_models.dart';
-import 'package:y300/features/history/domain/services/history_retention_policy.dart';
+import 'package:yuri300/features/history/data/local/history_local_db.dart';
+import 'package:yuri300/features/history/data/local/history_row_mapper.dart';
+import 'package:yuri300/features/history/data/repositories/sqflite_history_repository.dart';
+import 'package:yuri300/features/history/domain/models/history_models.dart';
+import 'package:yuri300/features/history/domain/services/history_retention_policy.dart';
 
 void main() {
   sqfliteFfiInit();

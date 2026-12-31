@@ -1,15 +1,15 @@
-import 'package:y300/features/comic/presentation/widgets/comic_comment_scroll_support.dart';
-import 'package:y300/features/comic/presentation/controllers/comic_comment_interaction_controller.dart';
+import 'package:yuri300/features/comic/presentation/widgets/comic_comment_scroll_support.dart';
+import 'package:yuri300/features/comic/presentation/controllers/comic_comment_interaction_controller.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart' show ScrollCacheExtent;
-import 'package:y300/features/comic/presentation/comic_comment_presentation_store.dart';
+import 'package:yuri300/features/comic/presentation/comic_comment_presentation_store.dart';
 import 'package:flutter/semantics.dart';
-import 'package:y300/features/comic/domain/models/comic_comment_models.dart';
-import 'package:y300/features/comic/presentation/comic_comment_content_projection.dart';
-import 'package:y300/features/comic/presentation/widgets/comic_comment_card.dart';
-import 'package:y300/features/comic/presentation/widgets/comic_comment_surface.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_detail_theme.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_post_render_context.dart';
+import 'package:yuri300/features/comic/domain/models/comic_comment_models.dart';
+import 'package:yuri300/features/comic/presentation/comic_comment_content_projection.dart';
+import 'package:yuri300/features/comic/presentation/widgets/comic_comment_card.dart';
+import 'package:yuri300/features/comic/presentation/widgets/comic_comment_surface.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_detail_theme.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_post_render_context.dart';
 
 /// One lazy comment row shared by the paged list and the vertical reader tail.
 class ComicCommentListItem extends StatelessWidget {

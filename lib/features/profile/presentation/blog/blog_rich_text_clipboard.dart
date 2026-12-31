@@ -1,8 +1,8 @@
 import 'package:flutter/services.dart';
 import 'package:flutter_quill/flutter_quill.dart';
 import 'package:flutter_quill/quill_delta.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_size_mapping.dart';
-import 'package:y300/features/profile/presentation/blog/blog_quill_html_codec.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_size_mapping.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_quill_html_codec.dart';
 
 /// Consumes the paste operation so Quill cannot import forum AIDs or its own
 /// image embeds, neither of which belong to the blog HTML document contract.

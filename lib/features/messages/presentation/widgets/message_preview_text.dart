@@ -2,10 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:html/dom.dart' as dom;
 import 'package:html/parser.dart' as html;
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_converter_factory.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_converter_factory.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 /// A compact directory preview never loads inline images or changes identity.
 class MessagePreviewText extends ConsumerStatefulWidget {
@@ -64,7 +64,7 @@ class _MessagePreviewTextState extends ConsumerState<MessagePreviewText> {
         maxLines: 2,
         overflow: TextOverflow.ellipsis,
         style: style?.copyWith(
-          color: Theme.of(context).y300NativeContent.supportingText,
+          color: Theme.of(context).yuri300NativeContent.supportingText,
           height: 1.35,
           fontSize: (style.fontSize ?? 14) * preferences.typography.fontScale,
         ),

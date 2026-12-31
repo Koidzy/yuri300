@@ -1,7 +1,7 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/auth/data/providers/auth_contract_providers.dart';
-import 'package:y300/features/auth/presentation/login_state.dart';
+import 'package:yuri300/features/auth/data/providers/auth_contract_providers.dart';
+import 'package:yuri300/features/auth/presentation/login_state.dart';
 
 final loginControllerProvider =
     AsyncNotifierProvider.autoDispose<LoginController, LoginPageState>(

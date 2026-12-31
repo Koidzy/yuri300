@@ -4,10 +4,10 @@ import 'dart:ui' show ViewFocusEvent, ViewFocusState;
 import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/app/navigation/forum_link_opener.dart';
-import 'package:y300/core/clipboard/clipboard_providers.dart';
-import 'package:y300/features/auth/application/auth_session_controller.dart';
-import 'package:y300/features/thread/domain/services/thread_post_navigation_session.dart';
+import 'package:yuri300/app/navigation/forum_link_opener.dart';
+import 'package:yuri300/core/clipboard/clipboard_providers.dart';
+import 'package:yuri300/features/auth/application/auth_session_controller.dart';
+import 'package:yuri300/features/thread/domain/services/thread_post_navigation_session.dart';
 
 import 'forum_clipboard_link_policy.dart';
 import 'forum_clipboard_route_observer.dart';

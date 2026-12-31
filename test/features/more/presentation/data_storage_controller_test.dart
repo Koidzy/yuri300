@@ -3,21 +3,21 @@ import 'dart:io' as io;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod/misc.dart' as riverpod_misc;
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/storage/storage_accounting_providers.dart';
+import 'package:yuri300/app/storage/storage_accounting_providers.dart';
 import 'package:path/path.dart' as p;
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
-import 'package:y300/features/cache/domain/models/cache_capacity_models.dart';
-import 'package:y300/features/cache/domain/models/cache_diagnostic_models.dart';
-import 'package:y300/features/cache/domain/models/cache_maintenance_models.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
-import 'package:y300/features/cache/domain/models/storage_usage_models.dart';
-import 'package:y300/features/more/data/data_storage_settings_repository.dart';
-import 'package:y300/features/more/presentation/data_storage_controller.dart';
-import 'package:y300/features/storage/data/storage_providers.dart';
-import 'package:y300/features/storage/data/storage_location_repository.dart';
-import 'package:y300/features/storage/domain/download_storage_models.dart';
-import 'package:y300/features/storage/domain/download_storage_service.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart';
+import 'package:yuri300/features/cache/domain/models/cache_capacity_models.dart';
+import 'package:yuri300/features/cache/domain/models/cache_diagnostic_models.dart';
+import 'package:yuri300/features/cache/domain/models/cache_maintenance_models.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/features/cache/domain/models/storage_usage_models.dart';
+import 'package:yuri300/features/more/data/data_storage_settings_repository.dart';
+import 'package:yuri300/features/more/presentation/data_storage_controller.dart';
+import 'package:yuri300/features/storage/data/storage_providers.dart';
+import 'package:yuri300/features/storage/data/storage_location_repository.dart';
+import 'package:yuri300/features/storage/domain/download_storage_models.dart';
+import 'package:yuri300/features/storage/domain/download_storage_service.dart';
 
 void main() {
   test(
@@ -73,7 +73,7 @@ void main() {
       final repo = _FakeDataStorageSettingsRepository(
         defaultPath: 'C:/default-storage',
         customPath: null,
-        pickedPath: 'D:/downloads/Y300',
+        pickedPath: 'D:/downloads/Yuri300',
       );
       final storage = _FakeDownloadStorageService(repo: repo);
       final container = ProviderContainer(
@@ -94,9 +94,9 @@ void main() {
           .chooseStorageDirectory();
 
       final value = container.read(dataStorageControllerProvider).value!;
-      expect(repo.customPath, 'D:/downloads/Y300');
-      expect(value.customStoragePath, 'D:/downloads/Y300');
-      expect(value.storagePath, 'D:/downloads/Y300');
+      expect(repo.customPath, 'D:/downloads/Yuri300');
+      expect(value.customStoragePath, 'D:/downloads/Yuri300');
+      expect(value.storagePath, 'D:/downloads/Yuri300');
       expect(storage.prepareRootCalls, 2);
     },
   );
@@ -105,7 +105,7 @@ void main() {
     'choose storage directory creates active download storage files',
     () async {
       final temp = await io.Directory.systemTemp.createTemp(
-        'y300-data-storage-',
+        'yuri300-data-storage-',
       );
       addTearDown(() async {
         if (await temp.exists()) {
@@ -164,7 +164,7 @@ void main() {
     'restore default clears download directory without deleting old path',
     () async {
       final oldCustom = io.Directory.systemTemp.createTempSync(
-        'y300-old-storage-',
+        'yuri300-old-storage-',
       );
       addTearDown(() async {
         if (await oldCustom.exists()) {

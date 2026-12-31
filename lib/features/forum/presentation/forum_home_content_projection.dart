@@ -1,6 +1,6 @@
-import 'package:y300/features/forum/presentation/forum_content_projection_support.dart';
-import 'package:y300/features/forum/presentation/forum_home_state.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/features/forum/presentation/forum_content_projection_support.dart';
+import 'package:yuri300/features/forum/presentation/forum_home_state.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
 
 final class ForumHomeContentProjection {
   const ForumHomeContentProjection({

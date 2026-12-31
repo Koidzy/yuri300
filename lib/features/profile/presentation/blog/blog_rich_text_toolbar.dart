@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_quill/flutter_quill.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_size_mapping.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_sticker_image.dart';
-import 'package:y300/features/profile/presentation/blog/blog_rich_text_controller.dart';
-import 'package:y300/features/profile/presentation/blog/blog_rich_text_embeds.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_size_mapping.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_sticker_image.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_rich_text_controller.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_rich_text_embeds.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 class BlogRichTextToolbar extends StatelessWidget {
@@ -24,7 +24,7 @@ class BlogRichTextToolbar extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final native = Theme.of(context).y300NativeContent;
+    final native = Theme.of(context).yuri300NativeContent;
     return Material(
       color: native.card,
       child: SafeArea(
@@ -146,7 +146,7 @@ class BlogRichTextToolbar extends StatelessWidget {
       useSafeArea: true,
       showDragHandle: false,
       isScrollControlled: true,
-      backgroundColor: Theme.of(context).y300NativeContent.card,
+      backgroundColor: Theme.of(context).yuri300NativeContent.card,
       builder: (context) => SingleChildScrollView(
         child: Padding(
           padding: const EdgeInsets.fromLTRB(16, 16, 16, 24),
@@ -202,7 +202,7 @@ class BlogRichTextToolbar extends StatelessWidget {
       context: context,
       useSafeArea: true,
       showDragHandle: false,
-      backgroundColor: Theme.of(context).y300NativeContent.card,
+      backgroundColor: Theme.of(context).yuri300NativeContent.card,
       builder: (context) => GridView.extent(
         key: const Key('blog-smiley-picker'),
         maxCrossAxisExtent: 64,

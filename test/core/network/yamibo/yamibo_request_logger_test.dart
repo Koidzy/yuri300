@@ -1,8 +1,8 @@
 import 'package:dio/dio.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:logger/logger.dart';
-import 'package:y300/core/network/yamibo/yamibo_request_context.dart';
-import 'package:y300/core/network/yamibo/yamibo_request_logger.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_request_context.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_request_logger.dart';
 
 void main() {
   test('never writes sensitive URI values to success logs', () {

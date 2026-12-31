@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/novel/domain/models/novel_chapter_sync_models.dart';
-import 'package:y300/features/novel/presentation/controllers/novel_chapter_hydration_controller.dart';
-import 'package:y300/features/novel/presentation/novel_text_resolver.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/novel/domain/models/novel_chapter_sync_models.dart';
+import 'package:yuri300/features/novel/presentation/controllers/novel_chapter_hydration_controller.dart';
+import 'package:yuri300/features/novel/presentation/novel_text_resolver.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 class NovelChapterHydrationPanel extends StatelessWidget {
   const NovelChapterHydrationPanel({

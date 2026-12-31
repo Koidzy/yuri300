@@ -2,10 +2,10 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/comic/data/providers/comic_episode_refresh_providers.dart';
-import 'package:y300/features/comic/domain/repositories/comic_catalog_directory_reader.dart';
-import 'package:y300/features/comic/domain/services/comic_episode_discovery_service.dart';
-import 'package:y300/features/comic/domain/services/comic_incremental_episode_discovery.dart';
+import 'package:yuri300/features/comic/data/providers/comic_episode_refresh_providers.dart';
+import 'package:yuri300/features/comic/domain/repositories/comic_catalog_directory_reader.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_discovery_service.dart';
+import 'package:yuri300/features/comic/domain/services/comic_incremental_episode_discovery.dart';
 
 void main() {
   for (final keepMounted in [false, true]) {

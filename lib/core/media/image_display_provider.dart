@@ -1,8 +1,8 @@
 import 'dart:io' as io;
 
 import 'package:flutter/painting.dart';
-import 'package:y300/core/media/cover_aware_resize_image.dart';
-import 'package:y300/core/media/image_downscale_policy.dart';
+import 'package:yuri300/core/media/cover_aware_resize_image.dart';
+import 'package:yuri300/core/media/image_downscale_policy.dart';
 
 /// 统一决定“某图片实际用哪个降采样后的 [ImageProvider] 来解码显示”。
 ///

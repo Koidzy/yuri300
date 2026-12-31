@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/updates/domain/updates_thread_time_parser.dart';
+import 'package:yuri300/features/updates/domain/updates_thread_time_parser.dart';
 
 void main() {
   const parser = UpdatesThreadTimeParser();

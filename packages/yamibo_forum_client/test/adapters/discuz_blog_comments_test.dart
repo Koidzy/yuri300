@@ -631,9 +631,9 @@ void main() {
     ('success text', '<div>Operation successful</div>'),
     (
       'handler declaration',
-      '<script>function succeedhandle_y300_blog_comment(url, message, values) {}</script>',
+      '<script>function succeedhandle_yuri300_blog_comment(url, message, values) {}</script>',
     ),
-    ('wrong handle', _callback().replaceAll('y300_blog_comment', 'unrelated')),
+    ('wrong handle', _callback().replaceAll('yuri300_blog_comment', 'unrelated')),
     ('missing cid', _callback().replaceAll("'cid':'6'", "'other':'6'")),
     ('wrong article', _callback().replaceAll('id=11', 'id=99')),
     (
@@ -651,7 +651,7 @@ void main() {
       _callback(
         success: false,
         message:
-            r"succeedhandle_y300_blog_comment(\'home.php?mod=space&uid=101&do=blog&id=11\', \'\', {\'cid\':\'6\'});",
+            r"succeedhandle_yuri300_blog_comment(\'home.php?mod=space&uid=101&do=blog&id=11\', \'\', {\'cid\':\'6\'});",
       ),
     ),
   ]) {
@@ -718,7 +718,7 @@ String _callback({
   String cid = '6',
   String message = 'private rejection',
 }) {
-  final name = '${success ? 'succeedhandle' : 'errorhandle'}_y300_blog_comment';
+  final name = '${success ? 'succeedhandle' : 'errorhandle'}_yuri300_blog_comment';
   return '''<?xml version="1.0"?><root><![CDATA[<script>if(typeof $name=='function') {$name(${success ? "'home.php?mod=space&uid=101&do=blog&id=11', " : ''}'$message', {'cid':'$cid'});}</script>]]></root>''';
 }
 

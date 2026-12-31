@@ -1,5 +1,5 @@
-import 'package:y300/features/history/domain/models/history_models.dart';
-import 'package:y300/features/forum/presentation/webview/forum_webview_history_coordinator.dart';
+import 'package:yuri300/features/history/domain/models/history_models.dart';
+import 'package:yuri300/features/forum/presentation/webview/forum_webview_history_coordinator.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 class ForumWebViewHistoryVisitMapper {

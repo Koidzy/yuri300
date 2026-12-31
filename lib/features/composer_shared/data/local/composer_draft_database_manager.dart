@@ -1,7 +1,7 @@
 import 'dart:async';
 
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/features/composer_shared/data/local/composer_draft_local_db.dart';
+import 'package:yuri300/features/composer_shared/data/local/composer_draft_local_db.dart';
 
 typedef ComposerDraftDatabaseOpener =
     Future<Database> Function(String databaseName);

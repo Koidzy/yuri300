@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/app/navigation/message_routes.dart';
-import 'package:y300/features/profile/presentation/friends/my_friends_page.dart';
+import 'package:yuri300/app/navigation/message_routes.dart';
+import 'package:yuri300/features/profile/presentation/friends/my_friends_page.dart';
 
 /// Source links use the shared opener; explicit friend actions use IDs.
 class MyFriendsDestination extends ConsumerWidget {

@@ -1,10 +1,10 @@
 import 'package:flutter/services.dart';
 import 'package:flutter_quill/flutter_quill.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_insertion_models.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_bbcode_codec.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_document_sync_coordinator.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_embeds.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_insertion_models.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_bbcode_codec.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_document_sync_coordinator.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_embeds.dart';
 
 const _codec = ComposerQuillBbCodeCodec();
 const _attach = '[attach]42[/attach]';

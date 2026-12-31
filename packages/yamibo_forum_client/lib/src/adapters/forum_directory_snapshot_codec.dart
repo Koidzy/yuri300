@@ -4,7 +4,7 @@ import '../cache/forum_cache.dart';
 import '../cache/forum_cache_key_canonicalizer.dart';
 import '../contracts/forum_directory.dart';
 
-/// Read-compatible projection of Y300's forum-home snapshots.
+/// Read-compatible projection of Yuri300's forum-home snapshots.
 ///
 /// This codec is intentionally not used for writes: the application snapshot
 /// also owns chrome and favorite projections that a directory adapter cannot

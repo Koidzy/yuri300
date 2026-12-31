@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/presentation/services/library_detail_text_resolver.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/presentation/services/library_detail_text_resolver.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 class UnifiedDetailChapterTile extends StatelessWidget {
   const UnifiedDetailChapterTile({
@@ -114,7 +114,7 @@ class UnifiedDetailChapterTile extends StatelessWidget {
                       ? l10n.libraryChapterDownloadedDelete
                       : l10n.libraryChapterDownload,
                   iconSize: downloadIconSize,
-                  color: theme.y300NativeContent.soft,
+                  color: theme.yuri300NativeContent.soft,
                   constraints: const BoxConstraints(
                     minWidth: 48,
                     minHeight: 48,
@@ -126,7 +126,7 @@ class UnifiedDetailChapterTile extends StatelessWidget {
                           height: downloadIconSize,
                           child: CircularProgressIndicator(
                             strokeWidth: 1.8,
-                            color: theme.y300NativeContent.soft,
+                            color: theme.yuri300NativeContent.soft,
                           ),
                         )
                       : Icon(

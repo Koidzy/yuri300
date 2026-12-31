@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/posting/domain/models/posting_models.dart';
-import 'package:y300/features/posting/domain/services/new_thread_poll_normalizer.dart';
+import 'package:yuri300/features/posting/domain/models/posting_models.dart';
+import 'package:yuri300/features/posting/domain/services/new_thread_poll_normalizer.dart';
 
 void main() {
   const normalizer = NewThreadPollNormalizer();

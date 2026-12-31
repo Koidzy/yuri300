@@ -3,11 +3,11 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:flutter/semantics.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/theme/app_theme.dart';
-import 'package:y300/app/theme/app_theme_family.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/messages/presentation/widgets/conversation_latest_button.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/app/theme/app_theme.dart';
+import 'package:yuri300/app/theme/app_theme_family.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/messages/presentation/widgets/conversation_latest_button.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 import '../../../test_support/localized_test_app.dart';
 
@@ -30,7 +30,7 @@ void main() {
         );
         final button = tester.widget<IconButton>(find.byType(IconButton));
         final context = tester.element(find.byType(ConversationLatestButton));
-        final palette = Theme.of(context).y300NativeContent;
+        final palette = Theme.of(context).yuri300NativeContent;
         final surface = button.style!.backgroundColor!.resolve({})!;
         final arrow = button.style!.foregroundColor!.resolve({})!;
         expect(surface.a, greaterThan(0));

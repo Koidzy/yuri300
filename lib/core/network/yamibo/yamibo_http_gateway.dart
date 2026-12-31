@@ -9,15 +9,15 @@ import 'package:yamibo_forum_client/yamibo_forum_client.dart'
         ForumWafResponseDecision,
         ForumWafHttpClientAdapter,
         ForumWafReadVerification;
-import 'package:y300/core/config/app_config.dart';
-import 'package:y300/core/network/api_result.dart';
-import 'package:y300/core/network/browser_user_agents.dart';
-import 'package:y300/core/network/cookie_store.dart';
-import 'package:y300/core/network/waf/waf.dart';
-import 'package:y300/core/network/yamibo/yamibo_http_response.dart';
-import 'package:y300/core/network/yamibo/yamibo_request_context.dart';
-import 'package:y300/core/network/yamibo/yamibo_request_logger.dart';
-import 'package:y300/core/network/yamibo/yamibo_resource_stream.dart';
+import 'package:yuri300/core/config/app_config.dart';
+import 'package:yuri300/core/network/api_result.dart';
+import 'package:yuri300/core/network/browser_user_agents.dart';
+import 'package:yuri300/core/network/cookie_store.dart';
+import 'package:yuri300/core/network/waf/waf.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_http_response.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_request_context.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_request_logger.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_resource_stream.dart';
 
 class YamiboHttpGateway {
   YamiboHttpGateway({

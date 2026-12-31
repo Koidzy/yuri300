@@ -368,7 +368,7 @@ final class DiscuzFriendRemovalCommand implements ForumFriendRemovalCommand {
   }
 }
 
-const _handle = 'y300_friend_remove';
+const _handle = 'yuri300_friend_remove';
 
 enum _Outcome { applied, rejected, unknown }
 

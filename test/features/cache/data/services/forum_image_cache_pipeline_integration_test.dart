@@ -11,17 +11,17 @@ import 'package:logger/logger.dart';
 import 'package:path/path.dart' as p;
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-import 'package:y300/core/network/cookie_store.dart';
-import 'package:y300/core/network/yamibo/yamibo_http_gateway.dart';
-import 'package:y300/core/network/yamibo_forum_client_host_adapters.dart';
-import 'package:y300/features/cache/data/providers/image_cache_directory_provider.dart';
-import 'package:y300/features/cache/data/repositories/image_cache_repository.dart';
-import 'package:y300/features/cache/data/services/default_image_cache_service.dart';
-import 'package:y300/features/cache/data/services/image_cache_diagnostic_recorder.dart';
-import 'package:y300/features/cache/data/services/image_cache_manager_factory.dart';
-import 'package:y300/features/cache/data/services/image_cache_file_access.dart';
-import 'package:y300/features/cache/data/services/y300_forum_resource_file_service.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/core/network/cookie_store.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_http_gateway.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_host_adapters.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_directory_provider.dart';
+import 'package:yuri300/features/cache/data/repositories/image_cache_repository.dart';
+import 'package:yuri300/features/cache/data/services/default_image_cache_service.dart';
+import 'package:yuri300/features/cache/data/services/image_cache_diagnostic_recorder.dart';
+import 'package:yuri300/features/cache/data/services/image_cache_manager_factory.dart';
+import 'package:yuri300/features/cache/data/services/image_cache_file_access.dart';
+import 'package:yuri300/features/cache/data/services/yuri300_forum_resource_file_service.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
 
 void main() {
   final binding = TestWidgetsFlutterBinding.ensureInitialized();
@@ -34,7 +34,7 @@ void main() {
   setUp(() async {
     SharedPreferences.setMockInitialValues(<String, Object>{});
     cacheRoot = await Directory.systemTemp.createTemp(
-      'y300_forum_image_pipeline_',
+      'yuri300_forum_image_pipeline_',
     );
     binding.defaultBinaryMessenger.setMockMethodCallHandler(
       pathProviderChannel,
@@ -265,18 +265,18 @@ Future<_PipelineHarness> _buildHarness(
     enableLog: false,
     siteUri: Uri.parse(_siteOrigin),
   );
-  final resourceClient = Y300ForumClientNetworkAdapter(
+  final resourceClient = Yuri300ForumClientNetworkAdapter(
     gateway: gateway,
     apiOrigin: Uri.parse('$_siteOrigin/api/mobile/index.php'),
     siteOrigin: Uri.parse(_siteOrigin),
-    resourceUserAgent: 'Y300 integration test',
+    resourceUserAgent: 'Yuri300 integration test',
   );
   final repository = _MemoryImageCacheRepository();
   final fileAccess = ImageCacheFileAccess();
   final manager = ImageCacheManagerFactory(
     repository: repository,
     fileAccess: fileAccess,
-    fileService: Y300ForumResourceFileService(
+    fileService: Yuri300ForumResourceFileService(
       client: resourceClient,
       siteOrigin: Uri.parse(_siteOrigin),
     ),

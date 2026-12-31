@@ -1,16 +1,16 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/comic/data/services/comic_favorite_ingest_service.dart';
-import 'package:y300/features/comic/data/providers/comic_providers.dart';
-import 'package:y300/features/comic/domain/repositories/comic_repository.dart';
-import 'package:y300/features/comic/data/providers/comic_refresh_workflow_providers.dart';
-import 'package:y300/features/comic/data/providers/comic_parsing_providers.dart';
-import 'package:y300/features/favorites/data/services/favorite_content_ingest_registry.dart';
-import 'package:y300/features/favorites/data/services/library_post_ingest_task_runner.dart';
-import 'package:y300/features/favorites/domain/models/favorite_content_ingest.dart';
-import 'package:y300/features/favorites/domain/services/library_post_ingest_task_runner.dart';
-import 'package:y300/features/library_shared/domain/services/library_shelf_refresh_bus.dart';
-import 'package:y300/features/novel/data/services/novel_favorite_ingest_service.dart';
-import 'package:y300/features/novel/data/providers/novel_providers.dart';
+import 'package:yuri300/features/comic/data/services/comic_favorite_ingest_service.dart';
+import 'package:yuri300/features/comic/data/providers/comic_providers.dart';
+import 'package:yuri300/features/comic/domain/repositories/comic_repository.dart';
+import 'package:yuri300/features/comic/data/providers/comic_refresh_workflow_providers.dart';
+import 'package:yuri300/features/comic/data/providers/comic_parsing_providers.dart';
+import 'package:yuri300/features/favorites/data/services/favorite_content_ingest_registry.dart';
+import 'package:yuri300/features/favorites/data/services/library_post_ingest_task_runner.dart';
+import 'package:yuri300/features/favorites/domain/models/favorite_content_ingest.dart';
+import 'package:yuri300/features/favorites/domain/services/library_post_ingest_task_runner.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_shelf_refresh_bus.dart';
+import 'package:yuri300/features/novel/data/services/novel_favorite_ingest_service.dart';
+import 'package:yuri300/features/novel/data/providers/novel_providers.dart';
 
 final comicFavoriteIngestServiceProvider = Provider<ComicFavoriteIngestService>(
   (ref) {

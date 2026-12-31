@@ -1,9 +1,9 @@
 import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/profile/domain/models/blog_draft_snapshot.dart';
-import 'package:y300/features/profile/presentation/blog/blog_draft_coordinator.dart';
-import 'package:y300/features/profile/presentation/blog/blog_editor_state.dart';
+import 'package:yuri300/features/profile/domain/models/blog_draft_snapshot.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_draft_coordinator.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_editor_state.dart';
 import '../test_support/blog_draft_fixture.dart';
 
 void main() {

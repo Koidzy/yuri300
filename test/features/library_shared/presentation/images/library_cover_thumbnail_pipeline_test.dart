@@ -5,13 +5,13 @@ import 'dart:ui' as ui;
 
 import 'package:flutter/painting.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/library_shared/data/services/library_cover_decode_scheduler.dart';
-import 'package:y300/features/library_shared/data/services/library_cover_store.dart';
-import 'package:y300/features/library_shared/data/services/library_cover_thumbnail_store.dart';
-import 'package:y300/features/library_shared/domain/models/library_cover_asset.dart';
-import 'package:y300/features/library_shared/domain/services/library_cover_decode_policy.dart';
-import 'package:y300/features/library_shared/presentation/images/library_cover_image_provider.dart';
-import 'package:y300/features/library_shared/presentation/images/library_cover_thumbnail_writer.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_decode_scheduler.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_store.dart';
+import 'package:yuri300/features/library_shared/data/services/library_cover_thumbnail_store.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_cover_asset.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_cover_decode_policy.dart';
+import 'package:yuri300/features/library_shared/presentation/images/library_cover_image_provider.dart';
+import 'package:yuri300/features/library_shared/presentation/images/library_cover_thumbnail_writer.dart';
 
 import '../../test_support/cover_image_fixtures.dart';
 

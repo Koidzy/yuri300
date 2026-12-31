@@ -1,8 +1,8 @@
 import 'dart:collection';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_converter.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_converter.dart';
 
 /// Converts a collection of independent plain-text values in one platform
 /// call whenever it is safe to do so.
@@ -78,7 +78,7 @@ final class DefaultPlainTextBatchConversionService
     this.metricsListener,
   }) : _cache = LinkedHashMap<_PlainTextBatchCacheKey, _CachedBatch>();
 
-  static const String delimiter = '\uE000\uE001y300-plain-text\uE001\uE000';
+  static const String delimiter = '\uE000\uE001yuri300-plain-text\uE001\uE000';
 
   final int maxCacheEntries;
   final int maxCacheCodeUnits;

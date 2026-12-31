@@ -1,10 +1,10 @@
 import 'package:flutter/foundation.dart' show ValueListenable;
 import 'package:flutter/material.dart';
-import 'package:y300/features/library_shared/presentation/reader/reader_bottom_overlay_panel.dart';
-import 'package:y300/features/library_shared/presentation/reader/reader_gesture_coordinator.dart';
-import 'package:y300/features/library_shared/presentation/reader/reader_models.dart';
-import 'package:y300/features/library_shared/presentation/reader/reader_tap_zones.dart';
-import 'package:y300/features/library_shared/presentation/reader/reader_top_overlay_bar.dart';
+import 'package:yuri300/features/library_shared/presentation/reader/reader_bottom_overlay_panel.dart';
+import 'package:yuri300/features/library_shared/presentation/reader/reader_gesture_coordinator.dart';
+import 'package:yuri300/features/library_shared/presentation/reader/reader_models.dart';
+import 'package:yuri300/features/library_shared/presentation/reader/reader_tap_zones.dart';
+import 'package:yuri300/features/library_shared/presentation/reader/reader_top_overlay_bar.dart';
 
 class ReaderOverlayController extends ChangeNotifier {
   bool _isMenuVisible = false;

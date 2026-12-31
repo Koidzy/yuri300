@@ -1,4 +1,4 @@
-import 'package:y300/features/novel/domain/services/novel_external_chapter_gateway.dart';
+import 'package:yuri300/features/novel/domain/services/novel_external_chapter_gateway.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client.dart';
 
 final class ClientNovelExternalChapterGateway
@@ -250,7 +250,7 @@ final class ClientNovelExternalChapterGateway
     }
 
     collect(data);
-    // 300X reads one landing page per anchored chapter. Y300 keeps its
+    // 300X reads one landing page per anchored chapter. Yuri300 keeps its
     // bounded follow-up only when the author's run reaches the page edge,
     // so single-floor chapters (the common case) still cost one request.
     var pageData = data;
@@ -339,7 +339,7 @@ final class ClientNovelExternalChapterGateway
     );
   }
 
-  // 300X pages the author view by author identity; y300's bounded follow-up
+  // 300X pages the author view by author identity; yuri300's bounded follow-up
   // mirrors it. Match on uid first and author name as fallback so a chapter
   // whose uid failed to parse still pages through instead of truncating at
   // the first page edge.

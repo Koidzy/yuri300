@@ -1,14 +1,14 @@
 import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/core/network/yamibo_forum_client_provider.dart';
-import 'package:y300/features/cache/domain/models/document_cache_models.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_provider.dart';
+import 'package:yuri300/features/cache/domain/models/document_cache_models.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart'
     hide ForumHomeFavoriteForum, ForumHomeRepository;
-import 'package:y300/features/auth/application/auth_session_controller.dart';
-import 'package:y300/features/forum/data/repositories/forum_home_repository.dart';
-import 'package:y300/features/forum/data/services/forum_home_request_profile_resolver.dart';
-import 'package:y300/features/forum/presentation/forum_home_state.dart';
+import 'package:yuri300/features/auth/application/auth_session_controller.dart';
+import 'package:yuri300/features/forum/data/repositories/forum_home_repository.dart';
+import 'package:yuri300/features/forum/data/services/forum_home_request_profile_resolver.dart';
+import 'package:yuri300/features/forum/presentation/forum_home_state.dart';
 
 final forumHomeNowProvider = Provider<DateTime Function()>(
   (ref) => DateTime.now,
@@ -22,7 +22,7 @@ final forumHomeControllerProvider =
 /// 论坛首页状态控制器：负责拉取数据和映射为 UI 模型
 class ForumHomeController extends AsyncNotifier<ForumHomePageState> {
   int _backgroundRefreshGeneration = 0;
-  Y300ForumSourceScope? _publishedScope;
+  Yuri300ForumSourceScope? _publishedScope;
   String? _publishedAccountId;
 
   @override
@@ -60,7 +60,7 @@ class ForumHomeController extends AsyncNotifier<ForumHomePageState> {
 
   Future<ForumHomePageState> _buildFromCache(
     ForumHomeRepository repository,
-    Y300ForumSourceScope scope,
+    Yuri300ForumSourceScope scope,
     int generation,
   ) async {
     final requestProfile = await _resolveRequestProfile();
@@ -169,7 +169,7 @@ class ForumHomeController extends AsyncNotifier<ForumHomePageState> {
     required CacheLoadPolicy cachePolicy,
     required DocumentRequestProfile requestProfile,
     required ForumHomeRepository repository,
-    required Y300ForumSourceScope scope,
+    required Yuri300ForumSourceScope scope,
   }) async {
     _ensureCurrent(scope);
     final now = ref.read(forumHomeNowProvider).call();
@@ -238,7 +238,7 @@ class ForumHomeController extends AsyncNotifier<ForumHomePageState> {
     required DocumentRequestProfile requestProfile,
     required int generation,
     required ForumHomeRepository repository,
-    required Y300ForumSourceScope scope,
+    required Yuri300ForumSourceScope scope,
   }) async {
     // Let AsyncNotifier publish the cached build result before starting work
     // that may complete synchronously in tests or on a very fast connection.
@@ -281,12 +281,12 @@ class ForumHomeController extends AsyncNotifier<ForumHomePageState> {
     }
   }
 
-  bool _isCurrent(Y300ForumSourceScope scope, int generation) =>
+  bool _isCurrent(Yuri300ForumSourceScope scope, int generation) =>
       ref.mounted &&
       scope.isCurrent &&
       generation == _backgroundRefreshGeneration;
 
-  void _ensureCurrent(Y300ForumSourceScope scope) {
+  void _ensureCurrent(Yuri300ForumSourceScope scope) {
     if (!ref.mounted || !scope.isCurrent) {
       throw StateError('forum_source_scope_expired');
     }

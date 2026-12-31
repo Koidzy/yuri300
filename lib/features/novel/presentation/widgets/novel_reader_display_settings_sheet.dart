@@ -2,13 +2,13 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/fonts/fonts.dart';
-import 'package:y300/features/library_shared/presentation/reader/reader.dart';
-import 'package:y300/features/novel/data/models/novel_models.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_spacing.dart';
-import 'package:y300/features/novel/presentation/controllers/novel_chapter_interactions_dock_controller.dart';
-import 'package:y300/features/novel/presentation/novel_text_resolver.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/fonts/fonts.dart';
+import 'package:yuri300/features/library_shared/presentation/reader/reader.dart';
+import 'package:yuri300/features/novel/data/models/novel_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_spacing.dart';
+import 'package:yuri300/features/novel/presentation/controllers/novel_chapter_interactions_dock_controller.dart';
+import 'package:yuri300/features/novel/presentation/novel_text_resolver.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 class NovelReaderDisplaySettingsSheet extends StatefulWidget {
   const NovelReaderDisplaySettingsSheet({

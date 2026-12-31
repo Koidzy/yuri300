@@ -1,6 +1,6 @@
 import 'dart:ui';
 
-import 'package:y300/core/media/cover_focal_point.dart';
+import 'package:yuri300/core/media/cover_focal_point.dart';
 
 /// `BoxFit.cover` 焦点选区的纯几何换算。
 ///

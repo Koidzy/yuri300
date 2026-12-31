@@ -1,21 +1,21 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/core/network/yamibo_forum_transport_providers.dart';
-import 'package:y300/features/messages/application/message_attention_providers.dart';
-import 'package:y300/features/messages/presentation/message_feed_providers.dart';
-import 'package:y300/features/messages/presentation/new_private_message_page.dart';
-import 'package:y300/features/messages/presentation/notification_ignore_dialog.dart';
-import 'package:y300/features/messages/presentation/private_conversation_page.dart';
-import 'package:y300/features/messages/presentation/widgets/message_avatar.dart';
-import 'package:y300/features/messages/presentation/widgets/message_feed_list.dart';
-import 'package:y300/features/messages/presentation/widgets/message_preview_text.dart';
-import 'package:y300/features/messages/presentation/widgets/message_read_status.dart';
-import 'package:y300/features/messages/presentation/widgets/message_surface.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/widgets/native_primary_tab_bar.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/core/network/yamibo_forum_transport_providers.dart';
+import 'package:yuri300/features/messages/application/message_attention_providers.dart';
+import 'package:yuri300/features/messages/presentation/message_feed_providers.dart';
+import 'package:yuri300/features/messages/presentation/new_private_message_page.dart';
+import 'package:yuri300/features/messages/presentation/notification_ignore_dialog.dart';
+import 'package:yuri300/features/messages/presentation/private_conversation_page.dart';
+import 'package:yuri300/features/messages/presentation/widgets/message_avatar.dart';
+import 'package:yuri300/features/messages/presentation/widgets/message_feed_list.dart';
+import 'package:yuri300/features/messages/presentation/widgets/message_preview_text.dart';
+import 'package:yuri300/features/messages/presentation/widgets/message_read_status.dart';
+import 'package:yuri300/features/messages/presentation/widgets/message_surface.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/widgets/native_primary_tab_bar.dart';
 
 enum MessageCenterTab { messages, notifications }
 
@@ -48,7 +48,7 @@ class MessageCenterPage extends ConsumerWidget {
     final account = ref.watch(messageAccountIdProvider);
     if (account == null) {
       return Scaffold(
-        backgroundColor: Theme.of(context).y300NativeContent.background,
+        backgroundColor: Theme.of(context).yuri300NativeContent.background,
         appBar: AppBar(
           title: Text(AppLocalizations.of(context).profileMessageCenterTitle),
         ),
@@ -117,7 +117,7 @@ class _MessageCenterBodyState extends ConsumerState<_MessageCenterBody>
       ),
     );
     return Scaffold(
-      backgroundColor: Theme.of(context).y300NativeContent.background,
+      backgroundColor: Theme.of(context).yuri300NativeContent.background,
       appBar: AppBar(
         title: Text(l10n.profileMessageCenterTitle),
         actions: [
@@ -239,7 +239,7 @@ class _ConversationRow extends StatelessWidget {
     final l10n = AppLocalizations.of(context);
     final target = item.target;
     final theme = Theme.of(context);
-    final palette = theme.y300NativeContent;
+    final palette = theme.yuri300NativeContent;
     final group = target?.kind == ForumConversationKind.group;
     final rawTitle = group
         ? item.subject
@@ -329,7 +329,7 @@ class _NotificationRow extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final l10n = AppLocalizations.of(context);
-    final palette = Theme.of(context).y300NativeContent;
+    final palette = Theme.of(context).yuri300NativeContent;
     final authorLabel = item.authorName.isEmpty
         ? l10n.profileSystemNotification
         : item.authorName;
@@ -458,8 +458,8 @@ class _UnreadBadge extends StatelessWidget {
     child: Badge(
       backgroundColor: Theme.of(
         context,
-      ).y300NativeContent.notificationBadgeBackground,
-      textColor: Theme.of(context).y300NativeContent.selectionForeground,
+      ).yuri300NativeContent.notificationBadgeBackground,
+      textColor: Theme.of(context).yuri300NativeContent.selectionForeground,
       label: Text(AppLocalizations.of(context).profileNewBadge),
     ),
   );

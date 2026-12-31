@@ -8,7 +8,7 @@ import 'package:path_provider/path_provider.dart';
 class ImageCacheDirectoryResolver {
   const ImageCacheDirectoryResolver();
 
-  static const String imageCacheFolderName = 'y300_image_cache';
+  static const String imageCacheFolderName = 'yuri300_image_cache';
   static const String protectedFolderName = 'protected';
 
   Future<String> resolveImageCacheRoot() async {
@@ -36,7 +36,7 @@ class ImageCacheDirectoryResolver {
   /// Durable files are outside both the OS temporary cache and the image LRU.
   Future<String> resolveLongTermDirectory() async {
     final base = await getApplicationSupportDirectory();
-    final directory = io.Directory(p.join(base.path, 'y300_long_term_images'));
+    final directory = io.Directory(p.join(base.path, 'yuri300_long_term_images'));
     await _prepareDirectory(directory);
     return directory.path;
   }

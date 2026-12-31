@@ -1,6 +1,6 @@
 import 'package:flutter/foundation.dart';
-import 'package:y300/features/library_shared/domain/contracts/shelf_module_adapter.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/contracts/shelf_module_adapter.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
 
 enum LibraryTaskProgressPriority { low, normal, high }
 

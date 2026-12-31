@@ -1,6 +1,6 @@
 import 'package:html/dom.dart' as html_dom;
-import 'package:y300/core/config/app_config.dart';
-import 'package:y300/core/network/site_url_resolver.dart';
+import 'package:yuri300/core/config/app_config.dart';
+import 'package:yuri300/core/network/site_url_resolver.dart';
 
 /// Decides whether an element and its text subtree must be left untouched.
 abstract interface class HtmlTextNodeExclusionPolicy {

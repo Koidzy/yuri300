@@ -5,16 +5,16 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client.dart' as forum;
-import 'package:y300/core/network/yamibo/yamibo_session_snapshot.dart';
-import 'package:y300/core/network/yamibo/yamibo_session_store.dart';
-import 'package:y300/core/network/yamibo_forum_client_provider.dart';
-import 'package:y300/core/network/yamibo_forum_client_host_adapters.dart';
-import 'package:y300/core/network/yamibo_forum_source_cache.dart';
-import 'package:y300/core/network/cookie_store.dart';
-import 'package:y300/core/network/yamibo_forum_home_cache_owner.dart';
-import 'package:y300/features/cache/data/services/document_cache_service.dart';
-import 'package:y300/features/cache/data/services/parsed_snapshot_cache_service.dart';
-import 'package:y300/core/persistence/app_database.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_session_snapshot.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_session_store.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_provider.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_host_adapters.dart';
+import 'package:yuri300/core/network/yamibo_forum_source_cache.dart';
+import 'package:yuri300/core/network/cookie_store.dart';
+import 'package:yuri300/core/network/yamibo_forum_home_cache_owner.dart';
+import 'package:yuri300/features/cache/data/services/document_cache_service.dart';
+import 'package:yuri300/features/cache/data/services/parsed_snapshot_cache_service.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
 
 void main() {
   setUpAll(() {
@@ -22,10 +22,10 @@ void main() {
     databaseFactory = databaseFactoryFfi;
   });
   test('only registered profiles resolve and scope boot reads stay local', () {
-    final catalog = Y300ForumSourceCatalog(const [
-      Y300ForumSourceProfile.parsing,
+    final catalog = Yuri300ForumSourceCatalog(const [
+      Yuri300ForumSourceProfile.parsing,
     ]);
-    expect(catalog.resolve('parsing'), same(Y300ForumSourceProfile.parsing));
+    expect(catalog.resolve('parsing'), same(Yuri300ForumSourceProfile.parsing));
     expect(() => catalog.resolve('unavailable'), throwsStateError);
     final sessions = YamiboSessionStore();
     final container = ProviderContainer.test(
@@ -60,7 +60,7 @@ void main() {
       final site = Uri.parse('https://bbs.example.invalid');
       final cookies = CookieStore();
       await cookies.saveCookies(site, {'fixture_auth': 'session-42'});
-      final owners = Y300ForumHomeCacheOwnerStore(
+      final owners = Yuri300ForumHomeCacheOwnerStore(
         cookies: cookies,
         siteUri: site,
       );
@@ -109,10 +109,10 @@ void main() {
       final keys = _keys();
       final descriptor = keys.threadDetailSnapshot(tid: '100', page: 1);
       final oldScope = runtime.current;
-      final first = Y300ScopedForumSnapshotStore(delegate, oldScope);
+      final first = Yuri300ScopedForumSnapshotStore(delegate, oldScope);
       await first.put(descriptor, 'account-42', _threadCodec, policy: _policy);
       sessions.saveExtracted(_identity('43'));
-      final second = Y300ScopedForumSnapshotStore(delegate, runtime.current);
+      final second = Yuri300ScopedForumSnapshotStore(delegate, runtime.current);
       expect(await second.get(descriptor, _threadCodec), isNull);
       await second.put(descriptor, 'account-43', _threadCodec, policy: _policy);
       await first.put(
@@ -124,7 +124,7 @@ void main() {
       expect(await first.get(descriptor, _threadCodec), isNull);
       expect((await second.get(descriptor, _threadCodec))?.value, 'account-43');
       sessions.saveExtracted(_identity('42'));
-      final returned = Y300ScopedForumSnapshotStore(delegate, runtime.current);
+      final returned = Yuri300ScopedForumSnapshotStore(delegate, runtime.current);
       expect(
         (await returned.get(descriptor, _threadCodec))?.value,
         'account-42',
@@ -140,34 +140,34 @@ void main() {
       final first = _runtime(sessions);
       final revised = _runtime(
         sessions,
-        profile: const Y300ForumSourceProfile(id: 'parsing', revision: 2),
+        profile: const Yuri300ForumSourceProfile(id: 'parsing', revision: 2),
       );
       final alternative = _runtime(
         sessions,
-        profile: const Y300ForumSourceProfile(id: 'fixture', revision: 1),
+        profile: const Yuri300ForumSourceProfile(id: 'fixture', revision: 1),
       );
       final documents = forum.MemoryForumDocumentStore();
       final snapshots = forum.MemoryForumSnapshotStore();
       final descriptor = _keys().forumHome();
       final snapshot = _keys().forumHomeSnapshot();
-      await Y300ScopedForumDocumentStore(
+      await Yuri300ScopedForumDocumentStore(
         documents,
         first.current,
       ).put(_document(descriptor, 'first-document'));
-      await Y300ScopedForumSnapshotStore(
+      await Yuri300ScopedForumSnapshotStore(
         snapshots,
         first.current,
       ).put(snapshot, 'first-snapshot', _homeCodec, policy: _policy);
       for (final runtime in [revised, alternative]) {
         expect(
-          await Y300ScopedForumDocumentStore(
+          await Yuri300ScopedForumDocumentStore(
             documents,
             runtime.current,
           ).get(descriptor),
           isNull,
         );
         expect(
-          await Y300ScopedForumSnapshotStore(
+          await Yuri300ScopedForumSnapshotStore(
             snapshots,
             runtime.current,
           ).get(snapshot, _homeCodec),
@@ -197,11 +197,11 @@ void main() {
       _homeCodec,
       policy: _policy,
     );
-    final documentStore = Y300ScopedForumDocumentStore(
+    final documentStore = Yuri300ScopedForumDocumentStore(
       documents,
       runtime.current,
     );
-    final snapshotStore = Y300ScopedForumSnapshotStore(
+    final snapshotStore = Yuri300ScopedForumSnapshotStore(
       snapshots,
       runtime.current,
     );
@@ -217,7 +217,7 @@ void main() {
     expect(parsed?.staleAt, isNotNull);
     sessions.saveExtracted(_identity('42'));
     expect(
-      await Y300ScopedForumDocumentStore(
+      await Yuri300ScopedForumDocumentStore(
         documents,
         runtime.current,
       ).get(keys.forumHome()),
@@ -250,11 +250,11 @@ void main() {
             policy: _policy,
           );
         } else {
-          await Y300ScopedForumDocumentStore(
+          await Yuri300ScopedForumDocumentStore(
             documents,
             confirmed.current,
           ).put(_document(anonymousDocument, 'public-document'));
-          await Y300ScopedForumSnapshotStore(snapshots, confirmed.current).put(
+          await Yuri300ScopedForumSnapshotStore(snapshots, confirmed.current).put(
             anonymousSnapshot,
             'public-snapshot',
             _homeCodec,
@@ -264,11 +264,11 @@ void main() {
         // A cold boot has not confirmed identity yet. Cookie resolution can
         // still request an explicit anonymous audience without a remote probe.
         final cold = _runtime(YamiboSessionStore());
-        final documentStore = Y300ScopedForumDocumentStore(
+        final documentStore = Yuri300ScopedForumDocumentStore(
           documents,
           cold.current,
         );
-        final snapshotStore = Y300ScopedForumSnapshotStore(
+        final snapshotStore = Yuri300ScopedForumSnapshotStore(
           snapshots,
           cold.current,
         );
@@ -320,7 +320,7 @@ void main() {
       final site = Uri.parse('https://bbs.example.invalid');
       final cookies = CookieStore();
       await cookies.saveCookies(site, {'fixture_auth': 'session-42'});
-      final owners = Y300ForumHomeCacheOwnerStore(
+      final owners = Yuri300ForumHomeCacheOwnerStore(
         cookies: cookies,
         siteUri: site,
       );
@@ -332,24 +332,24 @@ void main() {
       final previous = _runtime(
         YamiboSessionStore()..saveExtracted(_identity('42')),
       );
-      await Y300ScopedForumDocumentStore(
+      await Yuri300ScopedForumDocumentStore(
         documents,
         previous.current,
         homeCacheOwners: owners,
       ).put(_document(document, 'account-42-home'));
-      await Y300ScopedForumSnapshotStore(
+      await Yuri300ScopedForumSnapshotStore(
         snapshots,
         previous.current,
         homeCacheOwners: owners,
       ).put(snapshot, 'account-42-snapshot', _homeCodec, policy: _policy);
       final sessions = YamiboSessionStore();
       final cold = _runtime(sessions);
-      final coldDocuments = Y300ScopedForumDocumentStore(
+      final coldDocuments = Yuri300ScopedForumDocumentStore(
         documents,
         cold.current,
         homeCacheOwners: owners,
       );
-      final coldSnapshots = Y300ScopedForumSnapshotStore(
+      final coldSnapshots = Yuri300ScopedForumSnapshotStore(
         snapshots,
         cold.current,
         homeCacheOwners: owners,
@@ -376,23 +376,23 @@ void main() {
 
       // The startup permission does not extend to other privileged surfaces.
       final thread = _keys().threadDetail(tid: '100', page: 1);
-      await Y300ScopedForumDocumentStore(
+      await Yuri300ScopedForumDocumentStore(
         documents,
         previous.current,
       ).put(_document(thread, 'private-thread'));
       expect(await coldDocuments.get(thread), isNull);
       final threadSnapshot = _keys().threadDetailSnapshot(tid: '100', page: 1);
-      await Y300ScopedForumSnapshotStore(
+      await Yuri300ScopedForumSnapshotStore(
         snapshots,
         previous.current,
       ).put(threadSnapshot, 'private-thread', _threadCodec, policy: _policy);
       expect(await coldSnapshots.get(threadSnapshot, _threadCodec), isNull);
       final revised = _runtime(
         sessions,
-        profile: const Y300ForumSourceProfile(id: 'parsing', revision: 2),
+        profile: const Yuri300ForumSourceProfile(id: 'parsing', revision: 2),
       );
       expect(
-        await Y300ScopedForumDocumentStore(
+        await Yuri300ScopedForumDocumentStore(
           documents,
           revised.current,
           homeCacheOwners: owners,
@@ -410,7 +410,7 @@ void main() {
     final site = Uri.parse('https://bbs.example.invalid');
     final cookies = CookieStore();
     await cookies.saveCookies(site, {'fixture_auth': 'session-42'});
-    final owners = Y300ForumHomeCacheOwnerStore(
+    final owners = Yuri300ForumHomeCacheOwnerStore(
       cookies: cookies,
       siteUri: site,
     );
@@ -418,7 +418,7 @@ void main() {
     final cold = _runtime(YamiboSessionStore());
     final delegate = _DelayedDocumentStore();
     final descriptor = _keys().forumHome();
-    final read = Y300ScopedForumDocumentStore(
+    final read = Yuri300ScopedForumDocumentStore(
       delegate,
       cold.current,
       homeCacheOwners: owners,
@@ -435,7 +435,7 @@ void main() {
       final runtime = _runtime(YamiboSessionStore());
       final delegate = forum.MemoryForumDocumentStore();
       final descriptor = _keys().forumHome();
-      final store = Y300ScopedForumDocumentStore(delegate, runtime.current);
+      final store = Yuri300ScopedForumDocumentStore(delegate, runtime.current);
       await store.put(_document(descriptor, 'unverified'));
       expect(await store.get(descriptor), isNull);
       final scoped = forum.ForumDocumentDescriptor(
@@ -456,7 +456,7 @@ void main() {
       final runtime = _runtime(sessions);
       final descriptor = _keys().forumHome();
       final delayed = _DelayedDocumentStore();
-      final store = Y300ScopedForumDocumentStore(delayed, runtime.current);
+      final store = Yuri300ScopedForumDocumentStore(delayed, runtime.current);
       final pending = store.get(descriptor);
       sessions.saveExtracted(_identity('43'));
       delayed.result.complete(_document(descriptor, 'late-cache'));
@@ -475,15 +475,15 @@ void main() {
       final oldScope = runtime.current;
       final document = _keys().forumHome();
       final snapshot = _keys().forumHomeSnapshot();
-      final oldDocuments = Y300ScopedForumDocumentStore(
-        Y300ForumDocumentStoreAdapter(
+      final oldDocuments = Yuri300ScopedForumDocumentStore(
+        Yuri300ForumDocumentStoreAdapter(
           LocalDocumentCacheService(ready.future),
           isCurrent: () => oldScope.isCurrent,
         ),
         oldScope,
       );
-      final oldSnapshots = Y300ScopedForumSnapshotStore(
-        Y300ForumSnapshotStoreAdapter(
+      final oldSnapshots = Yuri300ScopedForumSnapshotStore(
+        Yuri300ForumSnapshotStoreAdapter(
           LocalParsedSnapshotCacheService(ready.future),
           isCurrent: () => oldScope.isCurrent,
         ),
@@ -501,15 +501,15 @@ void main() {
       sessions.saveExtracted(_identity('43'));
       sessions.saveExtracted(_identity('42'));
       final newScope = runtime.current;
-      final currentDocuments = Y300ScopedForumDocumentStore(
-        Y300ForumDocumentStoreAdapter(
+      final currentDocuments = Yuri300ScopedForumDocumentStore(
+        Yuri300ForumDocumentStoreAdapter(
           LocalDocumentCacheService(Future.value(db)),
           isCurrent: () => newScope.isCurrent,
         ),
         newScope,
       );
-      final currentSnapshots = Y300ScopedForumSnapshotStore(
-        Y300ForumSnapshotStoreAdapter(
+      final currentSnapshots = Yuri300ScopedForumSnapshotStore(
+        Yuri300ForumSnapshotStoreAdapter(
           LocalParsedSnapshotCacheService(Future.value(db)),
           isCurrent: () => newScope.isCurrent,
         ),
@@ -539,7 +539,7 @@ void main() {
       final runtime = _runtime(sessions);
       final delegate = _RecordingSnapshotStore();
       final descriptor = _keys().threadDetailSnapshot(tid: '100', page: 3);
-      await Y300ScopedForumSnapshotStore(
+      await Yuri300ScopedForumSnapshotStore(
         delegate,
         runtime.current,
       ).put(descriptor, 'thread', _threadCodec, policy: _policy);
@@ -558,11 +558,11 @@ void main() {
   );
 }
 
-Y300ForumSourceRuntime _runtime(
+Yuri300ForumSourceRuntime _runtime(
   YamiboSessionStore sessions, {
-  Y300ForumSourceProfile profile = Y300ForumSourceProfile.parsing,
+  Yuri300ForumSourceProfile profile = Yuri300ForumSourceProfile.parsing,
 }) {
-  final runtime = Y300ForumSourceRuntime(profile: profile, sessions: sessions);
+  final runtime = Yuri300ForumSourceRuntime(profile: profile, sessions: sessions);
   addTearDown(runtime.dispose);
   return runtime;
 }

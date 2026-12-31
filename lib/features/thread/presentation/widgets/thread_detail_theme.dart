@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
 
 @immutable
 class ThreadDetailNativePalette {
@@ -52,7 +52,7 @@ class ThreadDetailNativePalette {
         theme.appBarTheme.backgroundColor ?? scheme.primary;
     final appBarForeground =
         theme.appBarTheme.foregroundColor ?? scheme.onPrimary;
-    final native = theme.y300NativeContent;
+    final native = theme.yuri300NativeContent;
 
     if (!isDark) {
       final listTagChipBackground =

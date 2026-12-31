@@ -1,9 +1,9 @@
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/thread/presentation/models/thread_post_load_state.dart';
-import 'package:y300/features/thread/domain/thread_content_classifier.dart';
-import 'package:y300/features/thread/domain/models/thread_ui_feedback.dart';
+import 'package:yuri300/features/thread/presentation/models/thread_post_load_state.dart';
+import 'package:yuri300/features/thread/domain/thread_content_classifier.dart';
+import 'package:yuri300/features/thread/domain/models/thread_ui_feedback.dart';
 
-export 'package:y300/features/thread/presentation/models/thread_post_load_state.dart';
+export 'package:yuri300/features/thread/presentation/models/thread_post_load_state.dart';
 
 class ThreadDetailPageState {
   const ThreadDetailPageState({

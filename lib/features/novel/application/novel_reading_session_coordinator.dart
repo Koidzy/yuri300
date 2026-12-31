@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:y300/features/novel/domain/models/novel_reading_session.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reading_session.dart';
 
 /// Owns producer authority and a single bounded chapter-end confirmation.
 ///

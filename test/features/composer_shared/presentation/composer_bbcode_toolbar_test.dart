@@ -2,9 +2,9 @@ import 'package:flutter/material.dart';
 import '../../../test_support/localized_test_app.dart';
 import 'package:flutter_colorpicker/flutter_colorpicker.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/composer_shared/presentation/bbcode/composer_bbcode_command.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_bbcode_color_picker_sheet.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_bbcode_toolbar.dart';
+import 'package:yuri300/features/composer_shared/presentation/bbcode/composer_bbcode_command.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_bbcode_color_picker_sheet.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_bbcode_toolbar.dart';
 
 void main() {
   test('normalizes composer BBCode hex color', () {

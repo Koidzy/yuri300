@@ -1,5 +1,5 @@
-import 'package:y300/app/settings/app_appearance_settings.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/app/settings/app_appearance_settings.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
 
 /// Resolves the explicit application language preference into the conversion
 /// direction used by native server-content surfaces.

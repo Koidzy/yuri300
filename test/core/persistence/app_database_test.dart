@@ -3,7 +3,7 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart' as p;
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-import 'package:y300/core/persistence/app_database.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
 
 void main() {
   sqfliteFfiInit();
@@ -14,7 +14,7 @@ void main() {
   Database? database;
 
   setUp(() async {
-    directory = await Directory.systemTemp.createTemp('y300-shared-db-');
+    directory = await Directory.systemTemp.createTemp('yuri300-shared-db-');
     databasePath = p.join(directory.path, AppDatabase.dbName);
   });
 

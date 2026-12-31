@@ -1,7 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/thread/domain/services/thread_post_navigation_session.dart';
+import 'package:yuri300/features/thread/domain/services/thread_post_navigation_session.dart';
 
 void main() {
   test('double click shares one action, completion is not cached', () async {

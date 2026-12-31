@@ -3,12 +3,12 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import '../../../test_support/localized_test_app.dart';
-import 'package:y300/app/theme/app_theme.dart';
+import 'package:yuri300/app/theme/app_theme.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/comic/data/providers/comic_refresh_workflow_providers.dart';
-import 'package:y300/features/comic/domain/services/comic_search_refresh_queue_models.dart';
-import 'package:y300/features/search/data/services/forum_search_coordinator.dart';
-import 'package:y300/features/search/presentation/forum_search_page.dart';
+import 'package:yuri300/features/comic/data/providers/comic_refresh_workflow_providers.dart';
+import 'package:yuri300/features/comic/domain/services/comic_search_refresh_queue_models.dart';
+import 'package:yuri300/features/search/data/services/forum_search_coordinator.dart';
+import 'package:yuri300/features/search/presentation/forum_search_page.dart';
 
 void main() {
   testWidgets('search builds a source-neutral query and renders topics', (

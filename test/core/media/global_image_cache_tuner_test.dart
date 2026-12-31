@@ -1,7 +1,7 @@
 import 'package:flutter/painting.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/core/media/device_memory_profile.dart';
-import 'package:y300/core/media/global_image_cache_tuner.dart';
+import 'package:yuri300/core/media/device_memory_profile.dart';
+import 'package:yuri300/core/media/global_image_cache_tuner.dart';
 
 void main() {
   test(

@@ -1,12 +1,12 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/app/localization/app_server_content_conversion_provider.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/html_text_node_conversion_service.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/plain_text_batch_conversion_service.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_diagnostics.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_converter_factory.dart';
-import 'package:y300/features/thread/presentation/thread_detail_content_projection.dart';
-import 'package:y300/features/thread/presentation/thread_detail_content_projector.dart';
-import 'package:y300/features/thread/presentation/thread_detail_controller.dart';
+import 'package:yuri300/app/localization/app_server_content_conversion_provider.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/html_text_node_conversion_service.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/plain_text_batch_conversion_service.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_diagnostics.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_converter_factory.dart';
+import 'package:yuri300/features/thread/presentation/thread_detail_content_projection.dart';
+import 'package:yuri300/features/thread/presentation/thread_detail_content_projector.dart';
+import 'package:yuri300/features/thread/presentation/thread_detail_controller.dart';
 
 final threadDetailContentProjectionProvider = FutureProvider.autoDispose
     .family<ThreadDetailContentProjection?, ThreadDetailArgs>((

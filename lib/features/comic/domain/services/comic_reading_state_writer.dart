@@ -1,6 +1,6 @@
-import 'package:y300/features/comic/domain/repositories/comic_repository.dart';
-import 'package:y300/features/library_shared/domain/repositories/library_state_repository.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/comic/domain/repositories/comic_repository.dart';
+import 'package:yuri300/features/library_shared/domain/repositories/library_state_repository.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
 
 /// Reader-facing persistence boundary for comic reading state.
 ///

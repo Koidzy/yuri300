@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_quill/flutter_quill.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/composer_shared/domain/models/sticker_models.dart';
-import 'package:y300/features/composer_shared/presentation/controllers/composer_sticker_text_controller.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_sticker_embed_builder.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/sticker_picker_sheet.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/composer_shared/domain/models/sticker_models.dart';
+import 'package:yuri300/features/composer_shared/presentation/controllers/composer_sticker_text_controller.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_sticker_embed_builder.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/sticker_picker_sheet.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 /// A bounded plain-text editor whose only authored embeds are forum stickers.
 class ComposerStickerInput extends StatefulWidget {
@@ -90,7 +90,7 @@ class _ComposerStickerInputState extends State<ComposerStickerInput> {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final style = (theme.textTheme.bodyLarge ?? const TextStyle(fontSize: 16))
-        .copyWith(height: 1.5, color: theme.y300NativeContent.body);
+        .copyWith(height: 1.5, color: theme.yuri300NativeContent.body);
     final textScaler = MediaQuery.textScalerOf(context);
     final painter = TextPainter(
       text: TextSpan(text: 'M', style: style),
@@ -142,7 +142,7 @@ class _ComposerStickerInputState extends State<ComposerStickerInput> {
                   widget.inputBorder ??
                   border.copyWith(
                     borderSide: BorderSide(
-                      color: theme.y300NativeContent.accent,
+                      color: theme.yuri300NativeContent.accent,
                       width: 1.2,
                     ),
                   ),

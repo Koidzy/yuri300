@@ -1,6 +1,6 @@
 import 'package:html/dom.dart' as dom;
 import 'package:html/parser.dart' as html_parser;
-import 'package:y300/features/thread/domain/html_rendering/forum_html_render_input.dart';
+import 'package:yuri300/features/thread/domain/html_rendering/forum_html_render_input.dart';
 
 abstract interface class ForumHtmlFragmentExtractor {
   ForumHtmlRenderInput extract({

@@ -2,7 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/profile/presentation/widgets/feed_pagination_scroll_controller.dart';
+import 'package:yuri300/features/profile/presentation/widgets/feed_pagination_scroll_controller.dart';
 
 void main() {
   testWidgets('page changes animate after layout instead of jumping', (

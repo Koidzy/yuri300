@@ -52,7 +52,7 @@ final class DefaultNovelReaderProtectedInlineNodeAdapter
   @override
   NovelReaderProtectedInlineNodeAssessment assess(html_dom.Element element) {
     final isDeclared = element.attributes.containsKey(
-      'data-y300-protected-inline',
+      'data-yuri300-protected-inline',
     );
     final isForumSmiley = _isForumSmiley(element);
     if (!isDeclared && !isForumSmiley) {

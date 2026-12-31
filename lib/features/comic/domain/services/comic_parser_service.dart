@@ -1,4 +1,4 @@
-import 'package:y300/features/comic/domain/models/comic_models.dart';
+import 'package:yuri300/features/comic/domain/models/comic_models.dart';
 
 /// A normalized comic parsing request.
 ///

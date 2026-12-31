@@ -1,7 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/comic/presentation/services/comic_reader_image_recovery_coordinator.dart';
+import 'package:yuri300/features/comic/presentation/services/comic_reader_image_recovery_coordinator.dart';
 
 void main() {
   test(

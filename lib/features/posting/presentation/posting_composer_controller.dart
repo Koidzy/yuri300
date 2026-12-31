@@ -2,22 +2,22 @@ import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/composer_shared/data/providers/composer_providers.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_draft_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_failure_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_kind.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_preferences.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_submission_failure_classifier.dart';
-import 'package:y300/features/composer_shared/presentation/controllers/composer_controller_base.dart';
-import 'package:y300/features/composer_shared/presentation/controllers/composer_state_patch.dart';
-import 'package:y300/features/composer_shared/presentation/controllers/composer_submission_outcome.dart';
-import 'package:y300/features/posting/data/providers/posting_providers.dart';
-import 'package:y300/features/posting/domain/models/posting_models.dart';
-import 'package:y300/features/posting/domain/services/new_thread_tags_normalizer.dart';
-import 'package:y300/features/posting/domain/services/posting_draft_extras_codec.dart';
-import 'package:y300/features/posting/domain/services/thread_creation_submission_mapper.dart';
-import 'package:y300/features/posting/presentation/posting_composer_state.dart';
+import 'package:yuri300/features/composer_shared/data/providers/composer_providers.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_draft_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_failure_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_kind.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_preferences.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_submission_failure_classifier.dart';
+import 'package:yuri300/features/composer_shared/presentation/controllers/composer_controller_base.dart';
+import 'package:yuri300/features/composer_shared/presentation/controllers/composer_state_patch.dart';
+import 'package:yuri300/features/composer_shared/presentation/controllers/composer_submission_outcome.dart';
+import 'package:yuri300/features/posting/data/providers/posting_providers.dart';
+import 'package:yuri300/features/posting/domain/models/posting_models.dart';
+import 'package:yuri300/features/posting/domain/services/new_thread_tags_normalizer.dart';
+import 'package:yuri300/features/posting/domain/services/posting_draft_extras_codec.dart';
+import 'package:yuri300/features/posting/domain/services/thread_creation_submission_mapper.dart';
+import 'package:yuri300/features/posting/presentation/posting_composer_state.dart';
 
 final postingComposerControllerProvider = AsyncNotifierProvider.autoDispose
     .family<

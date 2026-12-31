@@ -1,9 +1,9 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/core/preferences/preferences_providers.dart';
-import 'package:y300/features/composer_shared/data/preferences/shared_preferences_composer_preferences_repository.dart';
-import 'package:y300/features/composer_shared/data/repositories/sticker_picker_preferences_repository.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_preferences.dart';
-import 'package:y300/features/composer_shared/domain/repositories/composer_preferences_repository.dart';
+import 'package:yuri300/core/preferences/preferences_providers.dart';
+import 'package:yuri300/features/composer_shared/data/preferences/shared_preferences_composer_preferences_repository.dart';
+import 'package:yuri300/features/composer_shared/data/repositories/sticker_picker_preferences_repository.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_preferences.dart';
+import 'package:yuri300/features/composer_shared/domain/repositories/composer_preferences_repository.dart';
 
 final composerPreferencesRepositoryProvider =
     Provider<ComposerPreferencesRepository>((ref) {

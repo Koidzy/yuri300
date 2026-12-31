@@ -1,10 +1,10 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/auth/application/verified_session_owner.dart';
-import 'package:y300/features/favorites/data/providers/favorite_parse_providers.dart';
-import 'package:y300/features/favorites/data/providers/favorite_directory_providers.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/services/library_shelf_refresh_bus.dart';
-import 'package:y300/features/thread/domain/services/thread_favorite_action_service.dart';
+import 'package:yuri300/features/auth/application/verified_session_owner.dart';
+import 'package:yuri300/features/favorites/data/providers/favorite_parse_providers.dart';
+import 'package:yuri300/features/favorites/data/providers/favorite_directory_providers.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_shelf_refresh_bus.dart';
+import 'package:yuri300/features/thread/domain/services/thread_favorite_action_service.dart';
 
 final threadFavoriteActionServiceProvider =
     Provider<ThreadFavoriteActionService>((ref) {

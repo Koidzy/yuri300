@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:html/parser.dart' as parser;
-import 'package:y300/features/novel/presentation/services/novel_reader_scroll_markup.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_scroll_markup.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
 
 import '../../../test_support/localized_test_app.dart';
 
@@ -13,8 +13,8 @@ void main() {
     final last = '丙' * 9000;
     final input = '$first<BR/>$second<br>$last';
     String block(String text) =>
-        '<y300-novel-text-chunk style="display:block;margin:0">'
-        '$text</y300-novel-text-chunk>';
+        '<yuri300-novel-text-chunk style="display:block;margin:0">'
+        '$text</yuri300-novel-text-chunk>';
     final projection = NovelReaderScrollMarkup.project(input);
 
     expect(projection.html, '${block(first)}${block(second)}${block(last)}');
@@ -47,13 +47,13 @@ void main() {
   test('original reserved markers retain short and long compatibility behavior', () {
     for (final prefix in ['before', '正文' * 6500]) {
       final input =
-          '$prefix<y300-novel-text-chunk style=\'display:block;margin:0\'>first</y300-novel-text-chunk>'
-          '<b>between</b><y300-novel-text-chunk>second</y300-novel-text-chunk><i>end</i>';
+          '$prefix<yuri300-novel-text-chunk style=\'display:block;margin:0\'>first</yuri300-novel-text-chunk>'
+          '<b>between</b><yuri300-novel-text-chunk>second</yuri300-novel-text-chunk><i>end</i>';
       final projection = NovelReaderScrollMarkup.project(input);
       expect(projection.html, same(input));
       expect(projection.fragments, [
-        '$prefix<y300-novel-text-chunk style="display:block;margin:0">first</y300-novel-text-chunk>',
-        '<b>between</b><y300-novel-text-chunk>second</y300-novel-text-chunk><i>end</i>',
+        '$prefix<yuri300-novel-text-chunk style="display:block;margin:0">first</yuri300-novel-text-chunk>',
+        '<b>between</b><yuri300-novel-text-chunk>second</yuri300-novel-text-chunk><i>end</i>',
       ]);
     }
   });
@@ -62,12 +62,12 @@ void main() {
     'marker spelling guard and nested or single markers remain unchanged',
     () {
       final inputs = [
-        '<Y300-NOVEL-TEXT-CHUNK>first</Y300-NOVEL-TEXT-CHUNK>'
-            '<Y300-NOVEL-TEXT-CHUNK>second</Y300-NOVEL-TEXT-CHUNK>',
-        '<div><y300-novel-text-chunk>first</y300-novel-text-chunk>'
-            '<y300-novel-text-chunk>second</y300-novel-text-chunk></div>',
-        '${'正文' * 6500}<y300-novel-text-chunk>only</y300-novel-text-chunk>',
-        '<!-- <y300-novel-text-chunk> -->${'正文' * 6500}',
+        '<Yuri300-NOVEL-TEXT-CHUNK>first</Yuri300-NOVEL-TEXT-CHUNK>'
+            '<Yuri300-NOVEL-TEXT-CHUNK>second</Yuri300-NOVEL-TEXT-CHUNK>',
+        '<div><yuri300-novel-text-chunk>first</yuri300-novel-text-chunk>'
+            '<yuri300-novel-text-chunk>second</yuri300-novel-text-chunk></div>',
+        '${'正文' * 6500}<yuri300-novel-text-chunk>only</yuri300-novel-text-chunk>',
+        '<!-- <yuri300-novel-text-chunk> -->${'正文' * 6500}',
       ];
       for (final input in inputs) {
         final projection = NovelReaderScrollMarkup.project(input);
@@ -89,8 +89,8 @@ void main() {
         final projection = NovelReaderScrollMarkup.project(input);
         final expected = [
           for (final line in lines)
-            '<y300-novel-text-chunk style="display:block;margin:0">'
-                '$line</y300-novel-text-chunk>',
+            '<yuri300-novel-text-chunk style="display:block;margin:0">'
+                '$line</yuri300-novel-text-chunk>',
         ];
         expect(projection.html, expected.join());
         expect(projection.fragments, expected);
@@ -113,7 +113,7 @@ void main() {
     final html = '$text<div class="showcollapse_box"><b>折叠</b></div>';
     final output = parser.parseFragment(NovelReaderScrollMarkup.prepare(html));
     expect(output.text, parser.parseFragment(html).text);
-    final chunks = output.querySelectorAll('y300-novel-text-chunk');
+    final chunks = output.querySelectorAll('yuri300-novel-text-chunk');
     expect(chunks.length, greaterThan(2));
     expect(
       chunks.map((node) => node.text.length),
@@ -175,7 +175,7 @@ void main() {
       // Each text box rounds its height independently; no extra blank lines.
       final chunks = parser
           .parseFragment(chunked)
-          .querySelectorAll('y300-novel-text-chunk')
+          .querySelectorAll('yuri300-novel-text-chunk')
           .length;
       expect(
         (originalHeight - chunkedHeight).abs(),

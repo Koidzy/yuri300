@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/thread/domain/thread_content_classifier.dart';
+import 'package:yuri300/features/thread/domain/thread_content_classifier.dart';
 
 void main() {
   const classifier = ThreadContentClassifier();

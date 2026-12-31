@@ -23,7 +23,7 @@ import 'forum_client_source_plan.dart';
 final class YamiboForumClientBuilder {
   /// Creates a builder around a host-supplied transport.
   ///
-  /// This is the integration point used by Y300 to keep package reads on its
+  /// This is the integration point used by Yuri300 to keep package reads on its
   /// process-wide Cookie, session, and WAF transport. Third-party clients that
   /// do not already own a transport should prefer [standardDio].
   const YamiboForumClientBuilder({

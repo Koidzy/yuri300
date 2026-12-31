@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
 
 /// Semantic colors used by shared shelf widgets.
 ///
 /// The resolver accepts plain [ThemeData] so shelf widgets can be tested with a
-/// regular MaterialApp while still consuming Y300's richer theme extension when
+/// regular MaterialApp while still consuming Yuri300's richer theme extension when
 /// the app theme is mounted.
 @immutable
 final class ShelfThemePalette {
@@ -34,7 +34,7 @@ final class ShelfThemePaletteResolver {
 
   ShelfThemePalette resolve(ThemeData theme) {
     final scheme = theme.colorScheme;
-    final appTheme = theme.extension<Y300ThemeExtension>();
+    final appTheme = theme.extension<Yuri300ThemeExtension>();
     final categoryBarBackground =
         appTheme?.shelfCategoryBarBackground ?? scheme.surface;
     final selectedBackground =

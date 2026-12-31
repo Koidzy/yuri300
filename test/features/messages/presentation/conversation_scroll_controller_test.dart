@@ -1,7 +1,7 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/messages/presentation/conversation_scroll_controller.dart';
-import 'package:y300/features/messages/presentation/widgets/conversation_scroll_view.dart';
+import 'package:yuri300/features/messages/presentation/conversation_scroll_controller.dart';
+import 'package:yuri300/features/messages/presentation/widgets/conversation_scroll_view.dart';
 
 void main() {
   late ConversationScrollController controller;

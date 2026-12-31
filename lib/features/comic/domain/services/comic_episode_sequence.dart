@@ -1,5 +1,5 @@
-import 'package:y300/features/comic/domain/models/comic_detail_models.dart';
-import 'package:y300/features/library_shared/domain/services/library_source_id_comparator.dart';
+import 'package:yuri300/features/comic/domain/models/comic_detail_models.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_source_id_comparator.dart';
 
 enum ComicEpisodeDirection { previous, next }
 

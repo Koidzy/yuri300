@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/history/domain/models/history_models.dart';
-import 'package:y300/features/history/presentation/mappers/library_detail_history_visit_mapper.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/history/domain/models/history_models.dart';
+import 'package:yuri300/features/history/presentation/mappers/library_detail_history_visit_mapper.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
 
 void main() {
   const mapper = LibraryDetailHistoryVisitMapper();

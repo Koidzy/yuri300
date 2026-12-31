@@ -4,8 +4,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:forum_content_renderer/forum_content_renderer.dart';
 import 'package:html/dom.dart' as html_dom;
 import 'package:html/parser.dart' as html_parser;
-import 'package:y300/core/network/site_url_resolver.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart'
+import 'package:yuri300/core/network/site_url_resolver.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart'
     show DefaultForumHtmlRenderPreparer, ForumHtmlReaderPreferences;
 import 'forum_html_test_theme.dart';
 

@@ -2,11 +2,11 @@ import 'dart:async';
 
 import 'package:flutter/services.dart';
 import 'package:flutter_quill/flutter_quill.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_insertion_models.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_attach_token_promoter.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_bbcode_codec.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_collapse_format_sanitizer.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_selection_adapter.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_insertion_models.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_attach_token_promoter.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_bbcode_codec.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_collapse_format_sanitizer.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_selection_adapter.dart';
 
 /// Synchronizes one surface's Quill document with its BBCode source.
 ///

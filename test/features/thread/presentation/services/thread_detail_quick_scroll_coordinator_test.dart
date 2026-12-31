@@ -7,7 +7,7 @@ import '../../../../test_support/localized_test_app.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/thread/presentation/services/thread_detail_quick_scroll_coordinator.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_detail_quick_scroll_coordinator.dart';
 
 void main() {
   testWidgets('disposal retires a queued layout notification', (tester) async {

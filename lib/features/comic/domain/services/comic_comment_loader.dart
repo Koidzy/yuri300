@@ -1,7 +1,7 @@
 import 'dart:async';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/comic/domain/models/comic_comment_models.dart';
-import 'package:y300/features/comic/domain/services/comic_comment_diagnostics.dart';
+import 'package:yuri300/features/comic/domain/models/comic_comment_models.dart';
+import 'package:yuri300/features/comic/domain/services/comic_comment_diagnostics.dart';
 
 abstract interface class ComicCommentLoader {
   Future<ComicCommentLoadResult> loadPage({

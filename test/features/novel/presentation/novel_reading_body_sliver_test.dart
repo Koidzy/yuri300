@@ -1,8 +1,8 @@
 import 'package:flutter/rendering.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/domain/models/novel_reading_body_geometry.dart';
-import 'package:y300/features/novel/presentation/widgets/novel_reading_body_sliver.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reading_body_geometry.dart';
+import 'package:yuri300/features/novel/presentation/widgets/novel_reading_body_sliver.dart';
 
 void main() {
   group('chapter body geometry', () {

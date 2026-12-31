@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/novel/data/services/novel_thread_gateway.dart';
-import 'package:y300/features/novel/domain/models/novel_chapter_sync_models.dart';
+import 'package:yuri300/features/novel/data/services/novel_thread_gateway.dart';
+import 'package:yuri300/features/novel/domain/models/novel_chapter_sync_models.dart';
 
 void main() {
   group('PackageNovelThreadGateway', () {

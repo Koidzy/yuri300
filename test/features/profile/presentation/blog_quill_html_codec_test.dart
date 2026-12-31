@@ -2,8 +2,8 @@ import 'package:flutter_quill/flutter_quill.dart';
 import 'package:flutter_quill/quill_delta.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:html/parser.dart' as html;
-import 'package:y300/features/profile/presentation/blog/blog_body_text_codec.dart';
-import 'package:y300/features/profile/presentation/blog/blog_quill_html_codec.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_body_text_codec.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_quill_html_codec.dart';
 
 void main() {
   const codec = BlogQuillHtmlCodec();

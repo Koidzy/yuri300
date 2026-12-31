@@ -1,4 +1,4 @@
-package com.example.y300
+package com.example.yuri300
 
 import android.Manifest
 import android.content.ContentValues
@@ -23,8 +23,8 @@ import java.io.FileOutputStream
 
 class MainActivity : FlutterActivity() {
     private companion object {
-        const val EXPORT_CHANNEL = "com.adws.y300/reader_image_export"
-        const val DEVICE_MEMORY_CHANNEL = "com.adws.y300/device_memory"
+        const val EXPORT_CHANNEL = "com.adws.yuri300/reader_image_export"
+        const val DEVICE_MEMORY_CHANNEL = "com.adws.yuri300/device_memory"
         const val STORAGE_PERMISSION_REQUEST = 7301
     }
 
@@ -175,7 +175,7 @@ override fun onCreate(savedInstanceState: Bundle?) {
         val sourcePath = call.argument<String>("sourcePath")?.trim().orEmpty()
         val displayName = call.argument<String>("displayName")?.trim().orEmpty()
         val mimeType = call.argument<String>("mimeType")?.trim().orEmpty()
-        val albumName = call.argument<String>("albumName")?.trim().orEmpty().ifEmpty { "Y300" }
+        val albumName = call.argument<String>("albumName")?.trim().orEmpty().ifEmpty { "Yuri300" }
         if (sourcePath.isEmpty() || displayName.isEmpty() || mimeType.isEmpty()) {
             result.error("mediaWriteFailed", "Invalid image export request", null)
             return

@@ -13,7 +13,7 @@ enum MainShellDestination {
   messages,
   more;
 
-  // Y300X: "更新" (updates) sits directly after 论坛 in the default order.
+  // Yuri300X: "更新" (updates) sits directly after 论坛 in the default order.
   // 漫画/小说 default to hidden (re-enableable in 导航管理) per the 2026-12
   // nav simplification. 日志（journal/blogs）已于 2026-12 整体下线。
   static const List<MainShellDestination> defaultManagedOrder =

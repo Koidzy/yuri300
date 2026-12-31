@@ -3,22 +3,22 @@ import 'package:flutter/material.dart';
 import 'package:flutter_quill/flutter_quill.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/theme/app_theme.dart';
-import 'package:y300/app/theme/app_theme_family.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
-import 'package:y300/features/composer_shared/data/providers/composer_providers.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_sticker_image_cache_loader.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_quill_embeds.dart';
-import 'package:y300/features/composer_shared/presentation/quill/composer_sticker_text_codec.dart';
-import 'package:y300/features/profile/data/providers/profile_read_providers.dart';
-import 'package:y300/features/forum/domain/models/forum_webview_launch_models.dart';
-import 'package:y300/features/forum/presentation/webview/forum_webview_route_factory.dart';
-import 'package:y300/features/profile/presentation/blog/blog_comment_page.dart';
-import 'package:y300/features/profile/presentation/blog/blog_comment_editor.dart';
-import 'package:y300/features/profile/presentation/blog/blog_read_providers.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/app/theme/app_theme.dart';
+import 'package:yuri300/app/theme/app_theme_family.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/features/composer_shared/data/providers/composer_providers.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_sticker_image_cache_loader.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_quill_embeds.dart';
+import 'package:yuri300/features/composer_shared/presentation/quill/composer_sticker_text_codec.dart';
+import 'package:yuri300/features/profile/data/providers/profile_read_providers.dart';
+import 'package:yuri300/features/forum/domain/models/forum_webview_launch_models.dart';
+import 'package:yuri300/features/forum/presentation/webview/forum_webview_route_factory.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_comment_page.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_comment_editor.dart';
+import 'package:yuri300/features/profile/presentation/blog/blog_read_providers.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 import '../../../test_support/localized_test_app.dart';
@@ -957,7 +957,7 @@ void main() {
         await _enter(tester, '窄屏输入\n多行内容' * 6);
         expect(
           _input(tester).config.customStyles!.paragraph!.style.color,
-          theme.y300NativeContent.body,
+          theme.yuri300NativeContent.body,
         );
         final button = find.byKey(const Key('blog-comment-submit'));
         expect(button.hitTestable(), findsOneWidget);

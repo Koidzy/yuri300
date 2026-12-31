@@ -1,6 +1,6 @@
-import 'package:y300/features/comic/domain/models/comic_models.dart';
-import 'package:y300/features/comic/domain/services/comic_episode_link_merger.dart';
-import 'package:y300/features/comic/domain/services/comic_single_thread_episode_namer.dart';
+import 'package:yuri300/features/comic/domain/models/comic_models.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_link_merger.dart';
+import 'package:yuri300/features/comic/domain/services/comic_single_thread_episode_namer.dart';
 
 /// Combines linked chapters with the chapter hosted by the imported thread.
 class ComicInitialEpisodeAssembler {

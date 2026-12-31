@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/presentation/widgets/cached_library_image.dart';
-import 'package:y300/features/reader_shared/presentation/services/reader_image_session_store.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/presentation/widgets/cached_library_image.dart';
+import 'package:yuri300/features/reader_shared/presentation/services/reader_image_session_store.dart';
 
 /// Shared reader image that consumes session preparation before persistent
 /// cache lookup and remote fallback.

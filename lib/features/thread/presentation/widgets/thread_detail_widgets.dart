@@ -1,24 +1,24 @@
 import 'dart:async';
 
-import 'package:y300/app/content_rendering/native_forum_html_render_theme_factory.dart';
-import 'package:y300/core/media/device_memory_profile.dart';
+import 'package:yuri300/app/content_rendering/native_forum_html_render_theme_factory.dart';
+import 'package:yuri300/core/media/device_memory_profile.dart';
 import 'package:flutter/foundation.dart' show ValueListenable;
 import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart' show SchedulerPhase;
 import 'package:flutter/rendering.dart'
     show RenderSliverPadding, SliverGeometry, ScrollCacheExtent;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/forum_image_precache_service.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_precache_service.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/thread/domain/models/thread_image_open_models.dart';
-import 'package:y300/features/thread/domain/models/thread_ui_feedback.dart';
-import 'package:y300/features/thread/domain/models/thread_post_target.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/features/thread/presentation/html_rendering/thread_post_html_first_body.dart';
-import 'package:y300/features/thread/presentation/thread_detail_render_entries.dart';
-import 'package:y300/features/thread/presentation/thread_detail_content_projection.dart';
+import 'package:yuri300/features/thread/domain/models/thread_image_open_models.dart';
+import 'package:yuri300/features/thread/domain/models/thread_ui_feedback.dart';
+import 'package:yuri300/features/thread/domain/models/thread_post_target.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/thread/presentation/html_rendering/thread_post_html_first_body.dart';
+import 'package:yuri300/features/thread/presentation/thread_detail_render_entries.dart';
+import 'package:yuri300/features/thread/presentation/thread_detail_content_projection.dart';
 
 import '../thread_detail_prepared_body.dart';
 import '../services/thread_body_preparation_handoff.dart';
@@ -27,25 +27,25 @@ import '../services/thread_body_presentation.dart';
 import '../services/thread_image_visibility_diagnostics.dart';
 import '../services/thread_detail_quick_scroll_coordinator.dart';
 
-import 'package:y300/features/thread/presentation/thread_detail_state.dart';
-import 'package:y300/features/thread/presentation/thread_post_rate_form_projection.dart';
-import 'package:y300/features/thread/presentation/thread_post_interaction_models.dart';
-import 'package:y300/features/thread/presentation/thread_text_resolver.dart';
-import 'package:y300/features/thread/presentation/services/thread_post_viewport_anchor_coordinator.dart';
-import 'package:y300/features/thread/presentation/services/thread_image_preload_policy.dart';
-import 'package:y300/features/thread/presentation/services/thread_image_reader_return_coordinator.dart';
-import 'package:y300/features/thread/presentation/services/thread_body_reading_coordinator.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_detail_theme.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_detail_entry_reveal.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_poll_option_image.dart';
-import 'package:y300/features/thread/presentation/widgets/thread_post_render_context.dart';
-import 'package:y300/shared/widgets/forum_cached_avatar.dart';
-import 'package:y300/shared/widgets/forum_content_spacing.dart';
-import 'package:y300/shared/widgets/forum_metric_pill.dart';
-import 'package:y300/shared/widgets/forum_native_surface.dart';
-import 'package:y300/shared/widgets/forum_pull_to_refresh.dart';
-import 'package:y300/shared/widgets/native_pagination_bar.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/thread/presentation/thread_detail_state.dart';
+import 'package:yuri300/features/thread/presentation/thread_post_rate_form_projection.dart';
+import 'package:yuri300/features/thread/presentation/thread_post_interaction_models.dart';
+import 'package:yuri300/features/thread/presentation/thread_text_resolver.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_post_viewport_anchor_coordinator.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_image_preload_policy.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_image_reader_return_coordinator.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_body_reading_coordinator.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_detail_theme.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_detail_entry_reveal.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_poll_option_image.dart';
+import 'package:yuri300/features/thread/presentation/widgets/thread_post_render_context.dart';
+import 'package:yuri300/shared/widgets/forum_cached_avatar.dart';
+import 'package:yuri300/shared/widgets/forum_content_spacing.dart';
+import 'package:yuri300/shared/widgets/forum_metric_pill.dart';
+import 'package:yuri300/shared/widgets/forum_native_surface.dart';
+import 'package:yuri300/shared/widgets/forum_pull_to_refresh.dart';
+import 'package:yuri300/shared/widgets/native_pagination_bar.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 // File split (Phase 5b): cohesive widget groups live in part files under the
 // same library so private members and shared helpers remain accessible without

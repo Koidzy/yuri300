@@ -26,7 +26,7 @@ String blogFavoriteCallback({
   String values = "'id':'11','favid':'55'",
 }) {
   final handler =
-      '${applied ? 'succeedhandle' : 'errorhandle'}_y300_blog_favorite';
+      '${applied ? 'succeedhandle' : 'errorhandle'}_yuri300_blog_favorite';
   final uri =
       destination ?? 'home.php?mod=space&uid=101&do=blog&id=11&mobile=2';
   return '''<?xml version="1.0"?><root><![CDATA[<script>if(typeof $handler=='function') {$handler(${applied ? "'$uri', " : ''}'private server message', {$values});}</script>]]></root>''';

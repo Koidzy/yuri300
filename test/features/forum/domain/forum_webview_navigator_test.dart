@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/forum/domain/models/forum_webview_models.dart';
-import 'package:y300/features/forum/domain/services/forum_webview_navigator.dart';
-import 'package:y300/features/forum/domain/services/forum_webview_thread_link_router.dart';
+import 'package:yuri300/features/forum/domain/models/forum_webview_models.dart';
+import 'package:yuri300/features/forum/domain/services/forum_webview_navigator.dart';
+import 'package:yuri300/features/forum/domain/services/forum_webview_thread_link_router.dart';
 
 void main() {
   final navigator = DefaultForumWebViewNavigator();

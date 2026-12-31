@@ -1,15 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_preview_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_preferences.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_attachment_preview_resolvers.dart';
-import 'package:y300/features/composer_shared/presentation/bbcode/forum_bbcode_renderer.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_attachment_preview.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_message_editor_surface.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_toolbar_action.dart';
-import 'package:y300/features/image_loading/presentation/app_image.dart';
-import 'package:y300/shared/widgets/forum_content_spacing.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_preview_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_preferences.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_attachment_preview_resolvers.dart';
+import 'package:yuri300/features/composer_shared/presentation/bbcode/forum_bbcode_renderer.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_attachment_preview.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_message_editor_surface.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_toolbar_action.dart';
+import 'package:yuri300/features/image_loading/presentation/app_image.dart';
+import 'package:yuri300/shared/widgets/forum_content_spacing.dart';
 import '../../../test_support/localized_test_app.dart';
 
 void main() {

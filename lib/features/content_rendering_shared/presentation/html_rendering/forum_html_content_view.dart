@@ -1,11 +1,11 @@
-import 'package:y300/features/content_rendering_shared/presentation/contracts/forum_html_render_preparer.dart';
-import 'package:y300/features/content_rendering_shared/application/forum_html_reader_preferences_controller.dart';
+import 'package:yuri300/features/content_rendering_shared/presentation/contracts/forum_html_render_preparer.dart';
+import 'package:yuri300/features/content_rendering_shared/application/forum_html_reader_preferences_controller.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
 import 'package:forum_content_renderer/forum_content_renderer.dart';
-import 'package:y300/features/content_rendering_shared/domain/models/forum_html_reader_preferences.dart';
-import 'package:y300/features/content_rendering_shared/application/forum_html_render_preparer.dart';
+import 'package:yuri300/features/content_rendering_shared/domain/models/forum_html_reader_preferences.dart';
+import 'package:yuri300/features/content_rendering_shared/application/forum_html_render_preparer.dart';
 
 import '../../application/forum_html_image_fade_state.dart';
 import '../../application/forum_html_preparation_controller.dart';
@@ -13,7 +13,7 @@ import '../../application/forum_html_preparation_executor.dart';
 import '../../application/forum_html_reader_font_binding.dart';
 import 'forum_html_reader_text_style.dart';
 
-import 'package:y300/features/content_rendering_shared/presentation/html_rendering/forum_html_widget_post_renderer.dart';
+import 'package:yuri300/features/content_rendering_shared/presentation/html_rendering/forum_html_widget_post_renderer.dart';
 
 class ForumHtmlContentView extends ConsumerStatefulWidget {
   const ForumHtmlContentView({

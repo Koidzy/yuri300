@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/library_shared/domain/contracts/shelf_selection_action_adapter.dart';
-import 'package:y300/features/library_shared/presentation/selection/selection_action_text_resolver.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/library_shared/domain/contracts/shelf_selection_action_adapter.dart';
+import 'package:yuri300/features/library_shared/presentation/selection/selection_action_text_resolver.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 class SelectionActionBar extends StatelessWidget {
   const SelectionActionBar({

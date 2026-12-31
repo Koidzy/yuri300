@@ -2,7 +2,7 @@ import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/tags/data/providers/tag_providers.dart';
+import 'package:yuri300/features/tags/data/providers/tag_providers.dart';
 
 class YamiboTagThreadPageArgs {
   const YamiboTagThreadPageArgs({

@@ -1,5 +1,5 @@
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/thread/domain/models/post_edit_models.dart';
+import 'package:yuri300/features/thread/domain/models/post_edit_models.dart';
 
 PostEditTarget buildPostEditTarget({
   bool isFirstPost = false,

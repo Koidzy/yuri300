@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
-import 'package:y300/core/network/api_result.dart';
-import 'package:y300/features/novel/domain/models/novel_source_reading_context.dart';
-import 'package:y300/features/novel/presentation/adapters/novel_source_reading_adapter.dart';
-import 'package:y300/features/thread/domain/models/thread_post_target.dart';
-import 'package:y300/features/thread/domain/repositories/thread_post_locator.dart';
-import 'package:y300/features/thread/domain/services/thread_post_navigation_session.dart';
-import 'package:y300/features/thread/domain/services/thread_post_route_resolver.dart';
-import 'package:y300/features/thread/presentation/services/thread_post_route_launcher.dart';
-import 'package:y300/features/thread/presentation/thread_detail_page.dart';
+import 'package:yuri300/core/network/api_result.dart';
+import 'package:yuri300/features/novel/domain/models/novel_source_reading_context.dart';
+import 'package:yuri300/features/novel/presentation/adapters/novel_source_reading_adapter.dart';
+import 'package:yuri300/features/thread/domain/models/thread_post_target.dart';
+import 'package:yuri300/features/thread/domain/repositories/thread_post_locator.dart';
+import 'package:yuri300/features/thread/domain/services/thread_post_navigation_session.dart';
+import 'package:yuri300/features/thread/domain/services/thread_post_route_resolver.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_post_route_launcher.dart';
+import 'package:yuri300/features/thread/presentation/thread_detail_page.dart';
 
 typedef NovelSourceReadingAdapterFactory =
     NovelSourceReadingAdapter Function(NovelSourceReadingContext context);

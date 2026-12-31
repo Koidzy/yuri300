@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
 
 class BlogTextTab<T> {
   const BlogTextTab({
@@ -90,7 +90,7 @@ class _BlogTextTabsState<T> extends State<BlogTextTabs<T>> {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final palette = theme.y300NativeContent;
+    final palette = theme.yuri300NativeContent;
     return LayoutBuilder(
       builder: (context, constraints) {
         final layout = (

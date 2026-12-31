@@ -2,9 +2,9 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:path/path.dart' as p;
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
-import 'package:y300/features/reader_shared/domain/export/reader_image_export.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/features/reader_shared/domain/export/reader_image_export.dart';
 
 class DefaultReaderImageExportService implements ReaderImageExportService {
   DefaultReaderImageExportService({
@@ -228,7 +228,7 @@ class ReaderImageExportFileName {
     value = value.replaceAll(RegExp(r'\s+'), ' ').trim();
     value = value.replaceFirst(RegExp(r'\.$'), '_');
     if (value.isEmpty) {
-      value = 'Y300-image';
+      value = 'Yuri300-image';
     }
     if (value.length > 96) {
       value = value.substring(0, 96).trimRight();

@@ -1,6 +1,6 @@
-import 'package:y300/features/comic/domain/services/comic_episode_refresh_service.dart';
-import 'package:y300/features/comic/domain/services/comic_reader_feature_flags.dart';
-import 'package:y300/features/comic/domain/services/comic_subject_parser.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_refresh_service.dart';
+import 'package:yuri300/features/comic/domain/services/comic_reader_feature_flags.dart';
+import 'package:yuri300/features/comic/domain/services/comic_subject_parser.dart';
 
 enum ComicRefreshKeywordSource {
   customSearchTitle,

@@ -2,7 +2,7 @@ import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/scheduler.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_pagination_cancellation.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_pagination_cancellation.dart';
 
 typedef NovelReaderPaginationIdleScheduler = Future<void> Function();
 

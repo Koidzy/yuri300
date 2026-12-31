@@ -1,16 +1,16 @@
-// 数据流适配层：实现 y300 的 NovelEpisodeComposer 接口，内部整条跑移植的
+// 数据流适配层：实现 yuri300 的 NovelEpisodeComposer 接口，内部整条跑移植的
 // 300X 解析链——ThreadPost 经 X300PostAdapter 转成 SourcePost，交
 // X300NovelChapterResolver 切章（块序列切章优先，单帖兜底一章），再由
-// ChapterContentSelector 按 300X 判据提取正文，最后转成 y300 的
+// ChapterContentSelector 按 300X 判据提取正文，最后转成 yuri300 的
 // NovelEpisodeDraft 入库。OP 判定、可读帖门槛、实质引用、权限壳拒绝全是
 // 300X 原判据，uid 不参与。
 
-import 'package:y300/features/novel/data/x300_pipeline/x300_chapter_content_selector.dart';
-import 'package:y300/features/novel/data/x300_pipeline/x300_chapter_resolver.dart';
-import 'package:y300/features/novel/data/x300_pipeline/x300_post_adapter.dart';
-import 'package:y300/features/novel/data/x300_pipeline/x300_source_models.dart';
-import 'package:y300/features/novel/domain/models/novel_thread_models.dart';
-import 'package:y300/features/novel/domain/services/novel_episode_composer.dart';
+import 'package:yuri300/features/novel/data/x300_pipeline/x300_chapter_content_selector.dart';
+import 'package:yuri300/features/novel/data/x300_pipeline/x300_chapter_resolver.dart';
+import 'package:yuri300/features/novel/data/x300_pipeline/x300_post_adapter.dart';
+import 'package:yuri300/features/novel/data/x300_pipeline/x300_source_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_thread_models.dart';
+import 'package:yuri300/features/novel/domain/services/novel_episode_composer.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 /// 不同译者/搬运账号发布的章节楼：以明确的章节标题 + 足够篇幅识别，

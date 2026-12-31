@@ -2,8 +2,8 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/app/clipboard/forum_clipboard_link_policy.dart';
-import 'package:y300/app/clipboard/forum_clipboard_snack_bar_presenter.dart';
+import 'package:yuri300/app/clipboard/forum_clipboard_link_policy.dart';
+import 'package:yuri300/app/clipboard/forum_clipboard_snack_bar_presenter.dart';
 
 import '../../test_support/localized_test_app.dart';
 

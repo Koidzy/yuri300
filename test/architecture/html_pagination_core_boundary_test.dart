@@ -84,7 +84,7 @@ void main() {
     expect(
       _forbidden('lib/new_adapter.dart', '''
 import '$_entry' if (dart.library.io == 'true') 'package:html_pagination_core/src/private.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_complex_html_fit_searcher.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_complex_html_fit_searcher.dart';
 export 'core/temporary/../html_pagination_core/model.dart';
 import '../packages/html_pagination_core/test/fixture.dart';
 ''', _Scope.app),
@@ -99,7 +99,7 @@ import '../packages/html_pagination_core/test/fixture.dart';
 import 'package:html/dom.dart';
 export 'dart:collection' if (dart.library.ui) 'dart:ui';
 part '../../test/host.dart';
-import 'package:y300/app.dart';
+import 'package:yuri300/app.dart';
 import 'package:characters/src/characters_impl.dart';
 ''', _Scope.library),
       {

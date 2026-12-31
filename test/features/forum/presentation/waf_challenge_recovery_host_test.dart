@@ -3,14 +3,14 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/core/network/cookie_store.dart';
-import 'package:y300/core/network/webview_cookie_sync_service.dart';
-import 'package:y300/core/network/yamibo/yamibo_session_snapshot.dart';
-import 'package:y300/core/network/yamibo/yamibo_session_store.dart';
-import 'package:y300/core/network/yamibo_forum_transport_providers.dart';
-import 'package:y300/core/network/waf/waf.dart';
-import 'package:y300/features/forum/presentation/webview/waf_challenge_background_webview.dart';
-import 'package:y300/features/forum/presentation/webview/waf_challenge_recovery_host.dart';
+import 'package:yuri300/core/network/cookie_store.dart';
+import 'package:yuri300/core/network/webview_cookie_sync_service.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_session_snapshot.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_session_store.dart';
+import 'package:yuri300/core/network/yamibo_forum_transport_providers.dart';
+import 'package:yuri300/core/network/waf/waf.dart';
+import 'package:yuri300/features/forum/presentation/webview/waf_challenge_background_webview.dart';
+import 'package:yuri300/features/forum/presentation/webview/waf_challenge_recovery_host.dart';
 
 import '../../../test_support/localized_test_app.dart';
 

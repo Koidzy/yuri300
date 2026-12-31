@@ -1,7 +1,7 @@
 import 'dart:ui';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/core/media/image_downscale_policy.dart';
+import 'package:yuri300/core/media/image_downscale_policy.dart';
 
 void main() {
   group('WidthBoundImageDownscalePolicy', () {

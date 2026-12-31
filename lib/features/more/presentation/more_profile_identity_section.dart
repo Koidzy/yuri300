@@ -2,16 +2,16 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/core/network/yamibo_forum_transport_providers.dart';
-import 'package:y300/features/auth/application/auth_session_controller.dart';
-import 'package:y300/features/auth/application/verified_session_owner.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/features/profile/presentation/daily_auto_sign_in_toggle.dart';
-import 'package:y300/features/profile/presentation/user_profile_controller.dart';
-import 'package:y300/features/profile/presentation/widgets/profile_identity_card.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/widgets/glass_surface.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/core/network/yamibo_forum_transport_providers.dart';
+import 'package:yuri300/features/auth/application/auth_session_controller.dart';
+import 'package:yuri300/features/auth/application/verified_session_owner.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/profile/presentation/daily_auto_sign_in_toggle.dart';
+import 'package:yuri300/features/profile/presentation/user_profile_controller.dart';
+import 'package:yuri300/features/profile/presentation/widgets/profile_identity_card.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/widgets/glass_surface.dart';
 
 /// 一级 MorePage 台面上的「个人资料」区块。
 ///
@@ -129,7 +129,7 @@ class _ProfileBody extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final colors = Theme.of(context).y300NativeContent;
+    final colors = Theme.of(context).yuri300NativeContent;
     bool supports(ForumUserProfileCapability capability) =>
         capabilities?.supports(capability) == true;
     final metrics = supports(ForumUserProfileCapability.orderedMetrics)
@@ -223,7 +223,7 @@ class _StatusCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final colors = Theme.of(context).y300NativeContent;
+    final colors = Theme.of(context).yuri300NativeContent;
     return GlassSurface(
       padding: const EdgeInsets.all(20),
       child: Column(
@@ -257,7 +257,7 @@ class _MoreSectionHeading extends StatelessWidget {
     child: Text(
       title,
       style: Theme.of(context).textTheme.titleSmall?.copyWith(
-        color: Theme.of(context).y300NativeContent.itemTitle,
+        color: Theme.of(context).yuri300NativeContent.itemTitle,
         fontWeight: FontWeight.w700,
       ),
     ),
@@ -273,7 +273,7 @@ class _MoreSubHeading extends StatelessWidget {
     child: Text(
       title,
       style: Theme.of(context).textTheme.titleSmall?.copyWith(
-        color: Theme.of(context).y300NativeContent.itemTitle,
+        color: Theme.of(context).yuri300NativeContent.itemTitle,
         fontWeight: FontWeight.w700,
       ),
     ),
@@ -285,7 +285,7 @@ class _MoreMetrics extends StatelessWidget {
   final List<ForumUserProfileMetric> metrics;
   @override
   Widget build(BuildContext context) {
-    final colors = Theme.of(context).y300NativeContent;
+    final colors = Theme.of(context).yuri300NativeContent;
     return GlassSurface(
       key: const Key('more-profile-additional-metrics'),
       padding: const EdgeInsets.all(18),
@@ -338,7 +338,7 @@ class _MoreDetails extends StatelessWidget {
   final List<ForumUserProfileDetail> details;
   @override
   Widget build(BuildContext context) {
-    final colors = Theme.of(context).y300NativeContent;
+    final colors = Theme.of(context).yuri300NativeContent;
     return GlassSurface(
       key: const Key('more-profile-details'),
       padding: const EdgeInsets.all(18),

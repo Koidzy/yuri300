@@ -1,10 +1,10 @@
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/html_text_node_conversion_service.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_converter_factory.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_legacy_markup_normalization.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_background_work.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_legacy_markup_normalizer.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/html_text_node_conversion_service.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_converter_factory.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_legacy_markup_normalization.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_background_work.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_legacy_markup_normalizer.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
 
 class NovelHtmlPreparedChapter {
   const NovelHtmlPreparedChapter({

@@ -1,7 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:y300/shared/widgets/delayed_loading_status.dart';
+import 'package:yuri300/shared/widgets/delayed_loading_status.dart';
 
 /// Fades content in once when an asynchronous first load completes.
 ///

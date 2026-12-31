@@ -5,14 +5,14 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
-import 'package:y300/features/fonts/domain/repositories/font_library_repository.dart';
-import 'package:y300/features/fonts/domain/services/font_runtime_loader.dart';
-import 'package:y300/features/fonts/fonts.dart';
-import 'package:y300/features/thread/domain/contracts/thread_body_reading_observer.dart';
-import 'package:y300/features/thread/presentation/html_rendering/thread_post_html_first_body.dart';
-import 'package:y300/features/thread/presentation/html_rendering/thread_post_html_selection_copy_page.dart';
-import 'package:y300/features/thread/presentation/services/thread_body_reading_coordinator.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/fonts/domain/repositories/font_library_repository.dart';
+import 'package:yuri300/features/fonts/domain/services/font_runtime_loader.dart';
+import 'package:yuri300/features/fonts/fonts.dart';
+import 'package:yuri300/features/thread/domain/contracts/thread_body_reading_observer.dart';
+import 'package:yuri300/features/thread/presentation/html_rendering/thread_post_html_first_body.dart';
+import 'package:yuri300/features/thread/presentation/html_rendering/thread_post_html_selection_copy_page.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_body_reading_coordinator.dart';
 
 import '../../../../test_support/localized_test_app.dart';
 

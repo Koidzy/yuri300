@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import '../../../../test_support/localized_test_app.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/cache/presentation/widgets/image_retry_placeholder.dart';
+import 'package:yuri300/features/cache/presentation/widgets/image_retry_placeholder.dart';
 
 void main() {
   testWidgets('roomy box shows message and retry button', (tester) async {

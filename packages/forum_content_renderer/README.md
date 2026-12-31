@@ -56,7 +56,7 @@ renderer 按变化用途发布配置：嵌套排版输入按值比较（主题�
 
 可选任务完成后释放名额继续推进；两个可见首帧等待占满时暂停新任务，快速滚动推迟新增解码并在滚动停止后恢复。取消立即阻止迟到结果，但在途操作完成前仍占执行名额。预加载失败不自动循环重试，图片显示保留自身重试行为。Host 应复用实际显示的 provider key、限定解码像素预算并在首帧后释放临时监听；不持有长期 Context 或全帖 bitmap。设备档位、内存预算与启用范围由 App 注入，本包不读取 provider 或持久化偏好。
 
-Y300 Cache Host 可在成功预解码后交接已确认的文件结果：每个内容 Host 最多保留 8 个一次性交接，使用单调时钟在 2 秒后失效，并核对完整缓存请求及会话 owner。显示挂载可直接采用当前有效路径并通过原缓冲 recorder 记账；取消／失败／仅磁盘准备不授权此路径，更换 Host 不共享交接。缓存文件发布、删除、替换和重试会同步退役旧交接，在途文件修改期间不授权复用。交接文件丢失或解码失败只回到一次正常缓存查询／恢复，仍保留 afterCacheWrite 与显示失败规则。它只复用文件解析结果，显示 provider 继续按当前宽度、DPR 和 fit 装配；不保留 bitmap、provider 或 Context，不向 prepared document／renderer 公共契约加入缓存类型，不形成跨回收、跨会话的长期资源缓存。
+Yuri300 Cache Host 可在成功预解码后交接已确认的文件结果：每个内容 Host 最多保留 8 个一次性交接，使用单调时钟在 2 秒后失效，并核对完整缓存请求及会话 owner。显示挂载可直接采用当前有效路径并通过原缓冲 recorder 记账；取消／失败／仅磁盘准备不授权此路径，更换 Host 不共享交接。缓存文件发布、删除、替换和重试会同步退役旧交接，在途文件修改期间不授权复用。交接文件丢失或解码失败只回到一次正常缓存查询／恢复，仍保留 afterCacheWrite 与显示失败规则。它只复用文件解析结果，显示 provider 继续按当前宽度、DPR 和 fit 装配；不保留 bitmap、provider 或 Context，不向 prepared document／renderer 公共契约加入缓存类型，不形成跨回收、跨会话的长期资源缓存。
 
 ## 可见首帧与回看观测
 
@@ -68,6 +68,6 @@ Y300 Cache Host 可在成功预解码后交接已确认的文件结果：每个�
 
 默认最多记忆 512 个成功图片身份、128 个活跃访问；驱逐和超限观察次数单独导出。成功等待、成功回看等待、失败等待与放弃等待各保留最近 256 个时长，以 nearest-rank 导出 P50/P95/P99，空样本为 null，不能把这些分位数解释成全会话全部样本。快照只导出数字，不包含图片身份、URL、路径或正文；记录不持有 Context、Widget、像素或传输对象。`close` 永久拒绝迟到观察并释放身份。宿主负责更换 owner／来源时关闭旧记录器，异常 observer 不得影响图片显示或清理。
 
-Y300 原生帖子 Host 在 debug 默认接入此端口，profile/release 可通过 `--dart-define=Y300_RENDER_METRICS=true` 显式启用；暂停／退出输出 `[ThreadImageVisibility]` 汇总。换帖、翻页、来源筛选／排序及图片服务换绑开启新的统计会话；不合并 reader 既有磁盘／预加载命中口径。
+Yuri300 原生帖子 Host 在 debug 默认接入此端口，profile/release 可通过 `--dart-define=Yuri300_RENDER_METRICS=true` 显式启用；暂停／退出输出 `[ThreadImageVisibility]` 汇总。换帖、翻页、来源筛选／排序及图片服务换绑开启新的统计会话；不合并 reader 既有磁盘／预加载命中口径。
 
 在包目录执行 `flutter pub get`、`flutter analyze --no-pub`、`flutter test --no-pub`。`example/` 是独立 Flutter 工程，显式组装准备与渲染；在该目录执行相同命令可验证公开入口及折叠交互。当前与 App 统一固定 HTML 库 0.17.4；后续升级仍须核对真实段距、列表与字号几何，并同步 App 分页布局修订号，避免复用旧布局页码。尚不对外发布。

@@ -1,4 +1,4 @@
-import 'package:y300/features/comic/domain/services/comic_search_refresh_queue_models.dart';
+import 'package:yuri300/features/comic/domain/services/comic_search_refresh_queue_models.dart';
 
 abstract class ComicSearchRefreshQueueRepository {
   Future<ComicSearchRefreshQueueUpsertResult> enqueue(

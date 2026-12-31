@@ -3,8 +3,8 @@ import 'dart:io' as io;
 import 'package:file_picker/file_picker.dart';
 import 'package:path/path.dart' as p;
 import 'package:path_provider/path_provider.dart';
-import 'package:y300/core/preferences/preference_keys.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
+import 'package:yuri300/core/preferences/preference_keys.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
 
 abstract class StorageLocationRepository {
   Future<String> getDefaultStorageRoot();
@@ -23,7 +23,7 @@ abstract interface class ExistingStorageRootLocator {
 class StorageLocationRepositoryImpl
     implements StorageLocationRepository, ExistingStorageRootLocator {
   StorageLocationRepositoryImpl({
-    String androidPackageName = 'com.example.y300',
+    String androidPackageName = 'com.example.yuri300',
     PreferencesStore? preferencesStore,
   }) : _androidPackageName = androidPackageName,
        _preferencesStore = preferencesStore ?? SharedPreferencesStore();
@@ -43,14 +43,14 @@ class StorageLocationRepositoryImpl
         p.join(
           '/storage/emulated/0/Android/media',
           _androidPackageName,
-          'Y300',
+          'Yuri300',
         ),
       );
       final external = await getExternalStorageDirectory();
-      if (external != null) candidates.add(p.join(external.path, 'Y300'));
+      if (external != null) candidates.add(p.join(external.path, 'Yuri300'));
     }
     candidates.add(
-      p.join((await getApplicationDocumentsDirectory()).path, 'Y300'),
+      p.join((await getApplicationDocumentsDirectory()).path, 'Yuri300'),
     );
     for (final path in candidates) {
       if (await io.Directory(path).exists()) return path;
@@ -65,7 +65,7 @@ class StorageLocationRepositoryImpl
         p.join(
           '/storage/emulated/0/Android/media',
           _androidPackageName,
-          'Y300',
+          'Yuri300',
         ),
       );
       if (await _canPrepare(mediaRoot)) {
@@ -74,7 +74,7 @@ class StorageLocationRepositoryImpl
 
       final external = await getExternalStorageDirectory();
       if (external != null) {
-        final fallback = io.Directory(p.join(external.path, 'Y300'));
+        final fallback = io.Directory(p.join(external.path, 'Yuri300'));
         if (await _canPrepare(fallback)) {
           return fallback.path;
         }
@@ -82,7 +82,7 @@ class StorageLocationRepositoryImpl
     }
 
     final documents = await getApplicationDocumentsDirectory();
-    final fallback = io.Directory(p.join(documents.path, 'Y300'));
+    final fallback = io.Directory(p.join(documents.path, 'Yuri300'));
     await fallback.create(recursive: true);
     return fallback.path;
   }

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:y300/app/navigation/main_navigation_settings.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/app/navigation/main_navigation_settings.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 extension MainShellDestinationPresentation on MainShellDestination {
   String localizedLabel(AppLocalizations l10n) {

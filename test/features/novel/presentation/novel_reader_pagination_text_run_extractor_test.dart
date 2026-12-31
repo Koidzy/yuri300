@@ -1,21 +1,21 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:html/parser.dart' as html_parser;
-import 'package:y300/features/novel/domain/models/novel_reader_document.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_anchor_format.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_marks.dart';
-import 'package:y300/features/novel/domain/services/novel_reader_search_service.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_classified_pagination_atom.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_pagination_atom.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_prepared_chapter.dart';
-import 'package:y300/features/novel/presentation/models/novel_reader_source_anchor_projection.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_complex_html_boundary_indexer.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_pagination_atom_classifier.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_pagination_text_run_extractor.dart';
-import 'package:y300/features/novel/presentation/services/novel_reader_dom_source_text.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/typography/rich_text_typography.dart';
-import 'package:y300/features/content_rendering_shared/content_rendering.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_document.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_anchor_format.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_marks.dart';
+import 'package:yuri300/features/novel/domain/services/novel_reader_search_service.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_classified_pagination_atom.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_pagination_atom.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_prepared_chapter.dart';
+import 'package:yuri300/features/novel/presentation/models/novel_reader_source_anchor_projection.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_complex_html_boundary_indexer.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_pagination_atom_classifier.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_pagination_text_run_extractor.dart';
+import 'package:yuri300/features/novel/presentation/services/novel_reader_dom_source_text.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/text_conversion/text_conversion_mode.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/typography/rich_text_typography.dart';
+import 'package:yuri300/features/content_rendering_shared/content_rendering.dart';
 
 void main() {
   const classifier = NovelReaderPaginationAtomClassifier();
@@ -566,7 +566,7 @@ void main() {
   test('isolated readable images keep their dedicated route', () {
     final classified = classifier.classify(
       atom: _atom(
-        '<img data-y300-readable-image-index="0" src="image.jpg">',
+        '<img data-yuri300-readable-image-index="0" src="image.jpg">',
         kind: NovelReaderPaginationAtomKind.image,
         imagePolicy: NovelReaderImagePagePolicy.isolated,
       ),

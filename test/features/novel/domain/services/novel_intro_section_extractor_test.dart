@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/domain/services/novel_intro_section_extractor.dart';
+import 'package:yuri300/features/novel/domain/services/novel_intro_section_extractor.dart';
 
 void main() {
   const extractor = DefaultNovelIntroSectionExtractor();

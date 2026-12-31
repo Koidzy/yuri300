@@ -1,4 +1,4 @@
-import 'package:y300/features/comic/domain/services/comic_episode_images_fetch_result.dart';
+import 'package:yuri300/features/comic/domain/services/comic_episode_images_fetch_result.dart';
 
 enum ComicReaderNoticeCode {
   bookmarkAdded,

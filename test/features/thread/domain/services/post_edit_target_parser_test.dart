@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/thread/domain/models/post_edit_models.dart';
-import 'package:y300/features/thread/domain/services/post_edit_target_parser.dart';
+import 'package:yuri300/features/thread/domain/models/post_edit_models.dart';
+import 'package:yuri300/features/thread/domain/services/post_edit_target_parser.dart';
 
 void main() {
   const parser = PostEditTargetParser();

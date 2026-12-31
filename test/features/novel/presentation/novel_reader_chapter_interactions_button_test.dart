@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/presentation/widgets/novel_reader_chapter_interactions_button.dart';
+import 'package:yuri300/features/novel/presentation/widgets/novel_reader_chapter_interactions_button.dart';
 
 import '../../../test_support/localized_test_app.dart';
 

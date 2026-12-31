@@ -194,8 +194,8 @@ void main() {
     () async {
       final scenario = await _Scenario.create(
         reply: '''<script>
-      if(typeof errorhandle_y300friend_7654_4242 == 'function') {
-        errorhandle_y300friend_7654_4242('Private remote payload', {});
+      if(typeof errorhandle_yuri300friend_7654_4242 == 'function') {
+        errorhandle_yuri300friend_7654_4242('Private remote payload', {});
       }</script>''',
       );
       final result = await scenario.submit(
@@ -236,8 +236,8 @@ String _form(ForumFriendAction action) {
 
 String _callback(ForumFriendAction action) =>
     '''<script>
-if(typeof succeedhandle_y300friend_7654_4242 == 'function') {
-  succeedhandle_y300friend_7654_4242('${action == ForumFriendAction.remove ? 'https://example.test/home.php?mod=spacecp&ac=friend&op=request' : 'https://example.test/home.php?mod=space&uid=4242&do=profile&mobile=2'}', 'Private message', ${action == ForumFriendAction.request ? '{}' : "{'uid':'4242'}"});
+if(typeof succeedhandle_yuri300friend_7654_4242 == 'function') {
+  succeedhandle_yuri300friend_7654_4242('${action == ForumFriendAction.remove ? 'https://example.test/home.php?mod=spacecp&ac=friend&op=request' : 'https://example.test/home.php?mod=space&uid=4242&do=profile&mobile=2'}', 'Private message', ${action == ForumFriendAction.request ? '{}' : "{'uid':'4242'}"});
 }</script>''';
 
 final class _Scenario {
@@ -331,7 +331,7 @@ final class _Network implements ForumClientNetwork {
       body: request.method == ForumRequestMethod.get
           ? source
           : reply.replaceAll(
-              'y300friend_7654_4242',
+              'yuri300friend_7654_4242',
               request.uri.queryParameters['handlekey']!,
             ),
     );

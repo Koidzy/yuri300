@@ -3,16 +3,16 @@ import 'dart:typed_data';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-import 'package:y300/core/config/technical_storage_keys.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/core/preferences/preference_key_names.dart';
-import 'package:y300/features/backup/data/services/local_backup_service.dart';
-import 'package:y300/features/backup/domain/models/local_backup_models.dart';
-import 'package:y300/features/backup/domain/policies/local_backup_policy.dart';
-import 'package:y300/features/backup/domain/services/local_backup_archive_codec.dart';
-import 'package:y300/features/backup/domain/services/local_backup_file_gateway.dart';
-import 'package:y300/features/backup/domain/services/local_backup_restore_guard.dart';
-import 'package:y300/features/history/data/local/history_local_db.dart';
+import 'package:yuri300/core/config/technical_storage_keys.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/core/preferences/preference_key_names.dart';
+import 'package:yuri300/features/backup/data/services/local_backup_service.dart';
+import 'package:yuri300/features/backup/domain/models/local_backup_models.dart';
+import 'package:yuri300/features/backup/domain/policies/local_backup_policy.dart';
+import 'package:yuri300/features/backup/domain/services/local_backup_archive_codec.dart';
+import 'package:yuri300/features/backup/domain/services/local_backup_file_gateway.dart';
+import 'package:yuri300/features/backup/domain/services/local_backup_restore_guard.dart';
+import 'package:yuri300/features/history/data/local/history_local_db.dart';
 
 class _StubRestoreGuard implements LocalBackupRestoreGuard {
   _StubRestoreGuard({required this.busy});
@@ -322,7 +322,7 @@ void main() {
       final bytes = codec.encode(brokenPayload);
       final inspection = service.inspectArchiveBytes(
         bytes,
-        fileName: 'broken.y300backup',
+        fileName: 'broken.yuri300backup',
       );
 
       await expectLater(
@@ -357,7 +357,7 @@ void main() {
       final created = await service.createBackupArchive();
       final inspection = service.inspectArchiveBytes(
         created.bytes,
-        fileName: 'valid.y300backup',
+        fileName: 'valid.yuri300backup',
       );
 
       final guardedService = LocalBackupService(

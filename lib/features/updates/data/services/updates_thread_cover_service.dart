@@ -1,8 +1,8 @@
 import 'dart:async';
 import 'dart:convert';
 
-import 'package:y300/features/thread/domain/services/forum_post_image_source_collector.dart';
-import 'package:y300/features/updates/data/services/updates_cover_cache_store.dart';
+import 'package:yuri300/features/thread/domain/services/forum_post_image_source_collector.dart';
+import 'package:yuri300/features/updates/data/services/updates_cover_cache_store.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 /// Resolves the cover image of one update thread: the first content image of

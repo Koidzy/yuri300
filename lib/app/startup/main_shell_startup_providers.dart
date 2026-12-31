@@ -1,20 +1,20 @@
 import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/app/startup/main_shell_startup_coordinator.dart';
-import 'package:y300/app/storage/storage_accounting_providers.dart';
-import 'package:y300/core/network/yamibo_forum_client_provider.dart';
-import 'package:y300/features/cache/data/providers/image_cache_providers.dart';
-import 'package:y300/features/cache/data/services/cache_budget_scheduler.dart';
-import 'package:y300/features/cache/domain/models/cache_maintenance_models.dart';
-import 'package:y300/features/comic/data/providers/comic_providers.dart';
-import 'package:y300/features/comic/data/providers/comic_refresh_workflow_providers.dart';
-import 'package:y300/features/composer_shared/data/providers/composer_providers.dart';
-import 'package:y300/features/library_shared/data/providers/library_cover_migration_providers.dart';
-import 'package:y300/features/library_shared/data/providers/library_cover_thumbnail_providers.dart';
-import 'package:y300/features/library_shared/data/providers/library_task_notification_providers.dart';
-import 'package:y300/features/more/presentation/data_storage_controller.dart';
-import 'package:y300/features/storage/data/storage_providers.dart';
+import 'package:yuri300/app/startup/main_shell_startup_coordinator.dart';
+import 'package:yuri300/app/storage/storage_accounting_providers.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_provider.dart';
+import 'package:yuri300/features/cache/data/providers/image_cache_providers.dart';
+import 'package:yuri300/features/cache/data/services/cache_budget_scheduler.dart';
+import 'package:yuri300/features/cache/domain/models/cache_maintenance_models.dart';
+import 'package:yuri300/features/comic/data/providers/comic_providers.dart';
+import 'package:yuri300/features/comic/data/providers/comic_refresh_workflow_providers.dart';
+import 'package:yuri300/features/composer_shared/data/providers/composer_providers.dart';
+import 'package:yuri300/features/library_shared/data/providers/library_cover_migration_providers.dart';
+import 'package:yuri300/features/library_shared/data/providers/library_cover_thumbnail_providers.dart';
+import 'package:yuri300/features/library_shared/data/providers/library_task_notification_providers.dart';
+import 'package:yuri300/features/more/presentation/data_storage_controller.dart';
+import 'package:yuri300/features/storage/data/storage_providers.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 final mainShellStartupCoordinatorFactoryProvider =

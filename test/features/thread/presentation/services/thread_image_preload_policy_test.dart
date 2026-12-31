@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter/rendering.dart' show ScrollCacheExtent, Size;
-import 'package:y300/core/media/image_downscale_policy.dart';
-import 'package:y300/features/thread/presentation/services/thread_image_preload_policy.dart';
+import 'package:yuri300/core/media/image_downscale_policy.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_image_preload_policy.dart';
 
 void main() {
   const mib = 1024 * 1024;

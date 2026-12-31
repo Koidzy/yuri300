@@ -1,4 +1,4 @@
-import 'package:y300/core/network/api_result.dart';
+import 'package:yuri300/core/network/api_result.dart';
 
 class YamiboResourceStreamResponse {
   const YamiboResourceStreamResponse({

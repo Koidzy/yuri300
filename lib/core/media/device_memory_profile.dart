@@ -18,7 +18,7 @@ class DeviceMemoryProfileResolver {
     : _channel = channel ?? _defaultChannel;
 
   static const MethodChannel _defaultChannel = MethodChannel(
-    'com.adws.y300/device_memory',
+    'com.adws.yuri300/device_memory',
   );
 
   final MethodChannel _channel;

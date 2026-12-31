@@ -1,6 +1,6 @@
-import 'package:y300/features/favorites/data/repositories/local_favorite_repository.dart';
-import 'package:y300/features/favorites/domain/models/favorite_cache_models.dart';
-import 'package:y300/features/storage/domain/download_storage_service.dart';
+import 'package:yuri300/features/favorites/data/repositories/local_favorite_repository.dart';
+import 'package:yuri300/features/favorites/domain/models/favorite_cache_models.dart';
+import 'package:yuri300/features/storage/domain/download_storage_service.dart';
 
 /// Persists the existing portable favorite snapshot after the sync state is saved.
 class FavoriteSnapshotWriter {

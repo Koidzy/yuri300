@@ -1,4 +1,4 @@
-import 'package:y300/features/messages/application/message_attention_controller.dart';
+import 'package:yuri300/features/messages/application/message_attention_controller.dart';
 
 export 'message_attention_controller.dart'
     show MessageAttentionConsumptionKind, MessageAttentionOwner;

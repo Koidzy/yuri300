@@ -2,8 +2,8 @@ import 'dart:io' as io;
 
 import 'package:path/path.dart' as p;
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/features/cache/domain/models/storage_usage_models.dart';
-import 'package:y300/features/history/data/local/history_local_db.dart';
+import 'package:yuri300/features/cache/domain/models/storage_usage_models.dart';
+import 'package:yuri300/features/history/data/local/history_local_db.dart';
 
 class HistoryStorageAccountingAdapter implements StorageAccountingAdapter {
   const HistoryStorageAccountingAdapter({

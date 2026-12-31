@@ -392,7 +392,7 @@ final class ForumHtmlSafeDisplayPlanner {
       for (final group in groups)
         (
           html: _serialize([
-            dom.Element.tag('y300-forum-text-chunk')
+            dom.Element.tag('yuri300-forum-text-chunk')
               ..attributes['style'] = 'display:block;margin:0'
               ..nodes.addAll(group.nodes),
           ]),

@@ -2,8 +2,8 @@ import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:y300/core/network/cookie_store.dart';
-import 'package:y300/core/network/webview_cookie_sync_service.dart';
+import 'package:yuri300/core/network/cookie_store.dart';
+import 'package:yuri300/core/network/webview_cookie_sync_service.dart';
 
 /// 记录调用的假 cookie jar，避免依赖 flutter_inappwebview 平台通道。
 class _FakeWebViewCookieJar implements WebViewCookieJar {

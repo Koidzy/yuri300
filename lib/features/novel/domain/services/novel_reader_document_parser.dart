@@ -1,10 +1,10 @@
 import 'package:html/dom.dart' as html_dom;
-import 'package:y300/features/novel/domain/services/novel_reader_text_normalization.dart';
+import 'package:yuri300/features/novel/domain/services/novel_reader_text_normalization.dart';
 import 'package:html/parser.dart' as html_parser;
-import 'package:y300/features/novel/domain/models/novel_reader_document.dart';
-import 'package:y300/features/novel/domain/models/novel_rich_block_text.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_document.dart';
+import 'package:yuri300/features/novel/domain/models/novel_rich_block_text.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/thread/domain/services/forum_post_dom_extractor.dart';
+import 'package:yuri300/features/thread/domain/services/forum_post_dom_extractor.dart';
 
 abstract class NovelReaderDocumentParser {
   NovelReaderDocument parse({

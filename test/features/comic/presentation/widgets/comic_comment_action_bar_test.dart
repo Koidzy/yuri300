@@ -1,4 +1,4 @@
-import 'package:y300/features/thread/presentation/services/thread_post_comment_service.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_post_comment_service.dart';
 
 import 'dart:async';
 
@@ -7,18 +7,18 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/comic/domain/models/comic_comment_models.dart';
-import 'package:y300/features/comic/domain/services/comic_comment_loader.dart';
-import 'package:y300/features/comic/presentation/controllers/comic_comment_interaction_controller.dart';
-import 'package:y300/features/comic/presentation/controllers/comic_comment_session_controller.dart';
-import 'package:y300/features/comic/presentation/widgets/comic_comment_action_bar.dart';
-import 'package:y300/features/composer_shared/data/providers/composer_providers.dart';
-import 'package:y300/features/reply/presentation/reply_composer_controller.dart';
-import 'package:y300/features/reply/domain/models/reply_models.dart';
-import 'package:y300/features/reply/presentation/reply_composer_page.dart';
-import 'package:y300/features/reply/presentation/reply_composer_state.dart';
-import 'package:y300/features/thread/presentation/services/thread_post_rating_service.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/comic/domain/models/comic_comment_models.dart';
+import 'package:yuri300/features/comic/domain/services/comic_comment_loader.dart';
+import 'package:yuri300/features/comic/presentation/controllers/comic_comment_interaction_controller.dart';
+import 'package:yuri300/features/comic/presentation/controllers/comic_comment_session_controller.dart';
+import 'package:yuri300/features/comic/presentation/widgets/comic_comment_action_bar.dart';
+import 'package:yuri300/features/composer_shared/data/providers/composer_providers.dart';
+import 'package:yuri300/features/reply/presentation/reply_composer_controller.dart';
+import 'package:yuri300/features/reply/domain/models/reply_models.dart';
+import 'package:yuri300/features/reply/presentation/reply_composer_page.dart';
+import 'package:yuri300/features/reply/presentation/reply_composer_state.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_post_rating_service.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 import '../../../../test_support/localized_test_app.dart';
 import '../../data/comic_interaction_fixtures.dart';

@@ -187,7 +187,7 @@ final class DiscuzBlogCommentService implements UserBlogCommentService {
       actor: target.actorUserId,
       referer: referer,
       operation: 'blog.comment.submit',
-      handleKey: 'y300_blog_comment',
+      handleKey: 'yuri300_blog_comment',
       fields: {
         ...token.form.fields,
         if (target.action != UserBlogCommentAction.delete) 'message': message,

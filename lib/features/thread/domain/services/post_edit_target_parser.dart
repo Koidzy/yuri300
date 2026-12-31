@@ -1,6 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/core/config/app_config.dart';
-import 'package:y300/features/thread/domain/models/post_edit_models.dart';
+import 'package:yuri300/core/config/app_config.dart';
+import 'package:yuri300/features/thread/domain/models/post_edit_models.dart';
 
 final postEditTargetParserProvider = Provider<PostEditTargetParser>((ref) {
   return const PostEditTargetParser();

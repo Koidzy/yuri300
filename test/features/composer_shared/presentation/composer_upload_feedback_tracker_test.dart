@@ -1,10 +1,10 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_failure_models.dart';
-import 'package:y300/features/composer_shared/presentation/controllers/composer_state_base.dart';
-import 'package:y300/features/composer_shared/presentation/services/composer_text_resolver.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_transient_feedback.dart';
-import 'package:y300/l10n/app_localizations_zh.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_failure_models.dart';
+import 'package:yuri300/features/composer_shared/presentation/controllers/composer_state_base.dart';
+import 'package:yuri300/features/composer_shared/presentation/services/composer_text_resolver.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_transient_feedback.dart';
+import 'package:yuri300/l10n/app_localizations_zh.dart';
 
 void main() {
   test('does not notify for restored uploaded attachments', () {

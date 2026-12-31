@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/reader_shared/domain/rich_text/document/rich_document.dart';
-import 'package:y300/features/thread/domain/services/thread_post_body_plain_text_extractor.dart';
+import 'package:yuri300/features/reader_shared/domain/rich_text/document/rich_document.dart';
+import 'package:yuri300/features/thread/domain/services/thread_post_body_plain_text_extractor.dart';
 
 void main() {
   group('ThreadPostBodyPlainTextExtractor', () {

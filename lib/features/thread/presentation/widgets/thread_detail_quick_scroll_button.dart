@@ -1,8 +1,8 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:y300/features/thread/presentation/services/thread_detail_quick_scroll_coordinator.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_detail_quick_scroll_coordinator.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 class ThreadDetailQuickScrollButton extends StatelessWidget {
   const ThreadDetailQuickScrollButton({

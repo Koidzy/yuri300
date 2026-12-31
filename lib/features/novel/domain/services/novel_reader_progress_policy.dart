@@ -1,7 +1,7 @@
 import 'dart:math' as math;
 
-import 'package:y300/features/novel/data/models/novel_models.dart';
-import 'package:y300/features/novel/domain/models/novel_reader_anchor_format.dart';
+import 'package:yuri300/features/novel/data/models/novel_models.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reader_anchor_format.dart';
 
 class NovelReaderProgressSnapshot {
   const NovelReaderProgressSnapshot({

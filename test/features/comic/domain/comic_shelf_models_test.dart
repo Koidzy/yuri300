@@ -1,5 +1,5 @@
-﻿import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/comic/domain/models/comic_shelf_models.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:yuri300/features/comic/domain/models/comic_shelf_models.dart';
 
 void main() {
   test('ComicShelfItem keeps constructor values', () {

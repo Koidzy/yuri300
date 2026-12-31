@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/shared/widgets/scroll_to_top.dart';
+import 'package:yuri300/shared/widgets/scroll_to_top.dart';
 
 void main() {
   testWidgets('scrolls visible vertical scrollable to top smoothly', (

@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
-import 'package:y300/features/composer_shared/presentation/widgets/composer_sticker_input.dart';
-import 'package:y300/features/messages/data/message_repository_provider.dart';
-import 'package:y300/features/messages/domain/message_refresh_bus.dart';
-import 'package:y300/features/messages/presentation/message_feed_providers.dart';
-import 'package:y300/features/messages/presentation/message_command_text.dart';
-import 'package:y300/features/messages/presentation/widgets/message_composer_row.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/features/composer_shared/presentation/widgets/composer_sticker_input.dart';
+import 'package:yuri300/features/messages/data/message_repository_provider.dart';
+import 'package:yuri300/features/messages/domain/message_refresh_bus.dart';
+import 'package:yuri300/features/messages/presentation/message_feed_providers.dart';
+import 'package:yuri300/features/messages/presentation/message_command_text.dart';
+import 'package:yuri300/features/messages/presentation/widgets/message_composer_row.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 enum PrivateMessageEditorLayout { form, conversation }
 
@@ -190,7 +190,7 @@ class _PrivateMessageEditorState extends ConsumerState<PrivateMessageEditor> {
     final l10n = AppLocalizations.of(context);
     final error = privateMessageCommandText(l10n, _result);
     final theme = Theme.of(context);
-    final palette = theme.y300NativeContent;
+    final palette = theme.yuri300NativeContent;
     final conversation =
         widget.layout == PrivateMessageEditorLayout.conversation;
     final onSend = _busy || !widget.enabled || _message.trim().isEmpty

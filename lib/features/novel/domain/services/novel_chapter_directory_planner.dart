@@ -1,4 +1,4 @@
-import 'package:y300/features/thread/domain/services/forum_post_dom_extractor.dart';
+import 'package:yuri300/features/thread/domain/services/forum_post_dom_extractor.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 
 /// Reference kinds discovered inside a novel's first post.

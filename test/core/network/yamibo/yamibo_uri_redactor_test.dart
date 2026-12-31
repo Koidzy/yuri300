@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/core/network/yamibo/yamibo_uri_redactor.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_uri_redactor.dart';
 
 void main() {
   const redactor = YamiboUriRedactor();

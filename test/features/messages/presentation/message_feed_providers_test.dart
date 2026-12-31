@@ -3,14 +3,14 @@ import 'dart:async';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/messages/application/message_attention_controller.dart';
-import 'package:y300/features/messages/application/message_attention_consumption_lifecycle.dart';
-import 'package:y300/features/messages/application/message_attention_consumption_lifecycle_provider.dart';
-import 'package:y300/features/messages/application/message_attention_providers.dart';
-import 'package:y300/features/messages/data/message_repository_provider.dart';
-import 'package:y300/features/messages/domain/message_refresh_bus.dart';
-import 'package:y300/features/messages/domain/message_repository.dart';
-import 'package:y300/features/messages/presentation/message_feed_providers.dart';
+import 'package:yuri300/features/messages/application/message_attention_controller.dart';
+import 'package:yuri300/features/messages/application/message_attention_consumption_lifecycle.dart';
+import 'package:yuri300/features/messages/application/message_attention_consumption_lifecycle_provider.dart';
+import 'package:yuri300/features/messages/application/message_attention_providers.dart';
+import 'package:yuri300/features/messages/data/message_repository_provider.dart';
+import 'package:yuri300/features/messages/domain/message_refresh_bus.dart';
+import 'package:yuri300/features/messages/domain/message_repository.dart';
+import 'package:yuri300/features/messages/presentation/message_feed_providers.dart';
 
 void main() {
   late _Repository repository;

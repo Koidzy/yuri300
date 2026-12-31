@@ -1,5 +1,5 @@
-import 'package:y300/features/storage/domain/storage_root_access_gate.dart';
-import 'package:y300/features/storage/domain/storage_root_migration.dart';
+import 'package:yuri300/features/storage/domain/storage_root_access_gate.dart';
+import 'package:yuri300/features/storage/domain/storage_root_migration.dart';
 
 final class ReadyStorageRootAccessGate implements StorageRootAccessGate {
   const ReadyStorageRootAccessGate();

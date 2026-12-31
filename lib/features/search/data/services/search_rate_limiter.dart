@@ -1,6 +1,6 @@
-import 'package:y300/features/search/domain/services/forum_search_timing_policy.dart';
+import 'package:yuri300/features/search/domain/services/forum_search_timing_policy.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:y300/core/config/technical_storage_keys.dart';
+import 'package:yuri300/core/config/technical_storage_keys.dart';
 
 final class SearchRateLimitResult {
   const SearchRateLimitResult.allowed()

@@ -3,12 +3,12 @@ import 'dart:typed_data';
 
 import 'package:archive/archive.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/core/config/technical_storage_keys.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/core/preferences/preference_key_names.dart';
-import 'package:y300/features/backup/domain/models/local_backup_models.dart';
-import 'package:y300/features/backup/domain/services/local_backup_archive_codec.dart';
-import 'package:y300/features/history/data/local/history_local_db.dart';
+import 'package:yuri300/core/config/technical_storage_keys.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/core/preferences/preference_key_names.dart';
+import 'package:yuri300/features/backup/domain/models/local_backup_models.dart';
+import 'package:yuri300/features/backup/domain/services/local_backup_archive_codec.dart';
+import 'package:yuri300/features/history/data/local/history_local_db.dart';
 
 void main() {
   const codec = LocalBackupArchiveCodec();
@@ -91,7 +91,7 @@ void main() {
             PreferenceKeyNames.downloadStorageDirectory:
                 LocalBackupPreferenceEntry(
                   type: LocalBackupPreferenceType.string,
-                  value: '/storage/emulated/0/Y300',
+                  value: '/storage/emulated/0/Yuri300',
                 ),
             '${PreferenceKeyNames.dailyAutoSignInEnabledV1Prefix}42':
                 LocalBackupPreferenceEntry(
@@ -158,7 +158,7 @@ void main() {
       for (final file in archive.files) {
         final text = utf8.decode(file.content as List<int>);
         expect(text, isNot(contains('secret_cookie')));
-        expect(text, isNot(contains('/storage/emulated/0/Y300')));
+        expect(text, isNot(contains('/storage/emulated/0/Yuri300')));
         expect(text, isNot(contains('cached_images')));
       }
     },
@@ -213,7 +213,7 @@ void main() {
     );
   });
 
-  test('rejects invalid ZIP bytes and non-Y300 ZIP archives', () {
+  test('rejects invalid ZIP bytes and non-Yuri300 ZIP archives', () {
     expect(
       () => codec.decode(
         Uint8List.fromList(<int>[1, 2, 3, 4]),

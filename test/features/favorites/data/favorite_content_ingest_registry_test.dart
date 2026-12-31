@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/favorites/data/services/favorite_content_ingest_registry.dart';
-import 'package:y300/features/favorites/domain/models/favorite_content_ingest.dart';
-import 'package:y300/features/thread/domain/thread_content_classifier.dart';
+import 'package:yuri300/features/favorites/data/services/favorite_content_ingest_registry.dart';
+import 'package:yuri300/features/favorites/domain/models/favorite_content_ingest.dart';
+import 'package:yuri300/features/thread/domain/thread_content_classifier.dart';
 
 void main() {
   test('returns comic handler for comic kind', () {

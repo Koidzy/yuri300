@@ -2,25 +2,25 @@ import 'dart:async';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_draft_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_failure_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_kind.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_preferences.dart';
-import 'package:y300/features/composer_shared/domain/services/composer_submission_failure_classifier.dart';
-import 'package:y300/features/composer_shared/presentation/controllers/composer_controller_base.dart';
-import 'package:y300/features/composer_shared/presentation/controllers/composer_state_patch.dart';
-import 'package:y300/features/composer_shared/presentation/controllers/composer_submission_outcome.dart';
-import 'package:y300/features/thread/data/providers/post_edit_providers.dart';
-import 'package:y300/features/thread/application/post_edit_submission_coordinator.dart';
-import 'package:y300/features/thread/domain/models/post_edit_composer_models.dart';
-import 'package:y300/features/thread/domain/models/post_edit_diagnostic_models.dart';
-import 'package:y300/features/thread/domain/models/post_edit_models.dart';
-import 'package:y300/features/thread/domain/models/post_edit_submit_models.dart';
-import 'package:y300/features/thread/domain/models/post_edit_submission_attempt.dart';
-import 'package:y300/features/thread/domain/services/post_edit_attachment_session_resolver.dart';
-import 'package:y300/features/thread/domain/services/post_edit_submission_mapper.dart';
-import 'package:y300/features/thread/presentation/post_edit_composer_state.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_draft_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_failure_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_kind.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_preferences.dart';
+import 'package:yuri300/features/composer_shared/domain/services/composer_submission_failure_classifier.dart';
+import 'package:yuri300/features/composer_shared/presentation/controllers/composer_controller_base.dart';
+import 'package:yuri300/features/composer_shared/presentation/controllers/composer_state_patch.dart';
+import 'package:yuri300/features/composer_shared/presentation/controllers/composer_submission_outcome.dart';
+import 'package:yuri300/features/thread/data/providers/post_edit_providers.dart';
+import 'package:yuri300/features/thread/application/post_edit_submission_coordinator.dart';
+import 'package:yuri300/features/thread/domain/models/post_edit_composer_models.dart';
+import 'package:yuri300/features/thread/domain/models/post_edit_diagnostic_models.dart';
+import 'package:yuri300/features/thread/domain/models/post_edit_models.dart';
+import 'package:yuri300/features/thread/domain/models/post_edit_submit_models.dart';
+import 'package:yuri300/features/thread/domain/models/post_edit_submission_attempt.dart';
+import 'package:yuri300/features/thread/domain/services/post_edit_attachment_session_resolver.dart';
+import 'package:yuri300/features/thread/domain/services/post_edit_submission_mapper.dart';
+import 'package:yuri300/features/thread/presentation/post_edit_composer_state.dart';
 
 final postEditComposerControllerProvider = AsyncNotifierProvider.autoDispose
     .family<

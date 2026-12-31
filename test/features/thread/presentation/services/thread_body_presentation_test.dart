@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/thread/presentation/services/thread_body_presentation.dart';
+import 'package:yuri300/features/thread/presentation/services/thread_body_presentation.dart';
 
 void main() {
   test(

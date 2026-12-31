@@ -4,16 +4,16 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sqflite/sqflite.dart' show Database;
 import 'package:sqflite_common_ffi/sqflite_ffi.dart' hide Database;
-import 'package:y300/core/preferences/preference_keys.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
-import 'package:y300/features/composer_shared/data/local/composer_draft_local_db.dart';
-import 'package:y300/features/composer_shared/data/preferences/composer_draft_legacy_store.dart';
-import 'package:y300/features/composer_shared/data/repositories/migrating_composer_draft_repository.dart';
-import 'package:y300/features/composer_shared/data/repositories/sqflite_composer_draft_repository.dart';
-import 'package:y300/features/composer_shared/data/services/composer_draft_snapshot_codec.dart';
-import 'package:y300/features/composer_shared/data/services/composer_upload_cache_storage.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_attachment_models.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_draft_models.dart';
+import 'package:yuri300/core/preferences/preference_keys.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
+import 'package:yuri300/features/composer_shared/data/local/composer_draft_local_db.dart';
+import 'package:yuri300/features/composer_shared/data/preferences/composer_draft_legacy_store.dart';
+import 'package:yuri300/features/composer_shared/data/repositories/migrating_composer_draft_repository.dart';
+import 'package:yuri300/features/composer_shared/data/repositories/sqflite_composer_draft_repository.dart';
+import 'package:yuri300/features/composer_shared/data/services/composer_draft_snapshot_codec.dart';
+import 'package:yuri300/features/composer_shared/data/services/composer_upload_cache_storage.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_attachment_models.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_draft_models.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

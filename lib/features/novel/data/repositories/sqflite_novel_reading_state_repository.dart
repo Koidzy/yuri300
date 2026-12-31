@@ -1,7 +1,7 @@
 import 'package:sqflite/sqflite.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/library_shared/domain/models/library_state_models.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_state_models.dart';
 import '../../domain/models/novel_reader_anchor_format.dart';
 import '../../domain/models/novel_reader_preferences.dart';
 import '../../domain/models/novel_reading_progress.dart';

@@ -1,4 +1,4 @@
-import 'package:y300/features/library_shared/domain/models/reader_corner_dock_side.dart';
+import 'package:yuri300/features/library_shared/domain/models/reader_corner_dock_side.dart';
 
 final class NovelChapterInteractionsDockPreferences {
   const NovelChapterInteractionsDockPreferences({

@@ -1,9 +1,9 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:permission_handler/permission_handler.dart';
-import 'package:y300/features/library_shared/data/services/library_task_notification_service_impl.dart';
-import 'package:y300/features/library_shared/domain/services/library_task_notification_client.dart';
-import 'package:y300/features/library_shared/domain/services/library_task_notification_service.dart';
+import 'package:yuri300/features/library_shared/data/services/library_task_notification_service_impl.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_task_notification_client.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_task_notification_service.dart';
 
 /// Default [LibraryTaskNotificationClient] backed by
 /// `flutter_local_notifications` + `permission_handler`.

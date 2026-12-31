@@ -2,8 +2,8 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:logger/logger.dart';
-import 'package:y300/features/cache/data/services/image_cache_diagnostic_recorder.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/data/services/image_cache_diagnostic_recorder.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
 
 void main() {
   test('first failure logs immediately with its sanitized fields', () {

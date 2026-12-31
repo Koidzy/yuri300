@@ -1,8 +1,8 @@
 import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/forum/domain/services/forum_webview_navigator.dart';
-import 'package:y300/features/forum/domain/services/forum_webview_thread_document_bridge.dart';
+import 'package:yuri300/features/forum/domain/services/forum_webview_navigator.dart';
+import 'package:yuri300/features/forum/domain/services/forum_webview_thread_document_bridge.dart';
 
 void main() {
   const bridge = DefaultForumWebViewThreadDocumentBridge();

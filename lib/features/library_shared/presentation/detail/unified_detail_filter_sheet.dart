@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/library_shared/domain/models/library_filter_models.dart';
-import 'package:y300/l10n/app_localizations.dart';
-import 'package:y300/shared/widgets/delayed_loading_status.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_filter_models.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
+import 'package:yuri300/shared/widgets/delayed_loading_status.dart';
 
 class UnifiedDetailChapterToolbar extends StatelessWidget {
   const UnifiedDetailChapterToolbar({

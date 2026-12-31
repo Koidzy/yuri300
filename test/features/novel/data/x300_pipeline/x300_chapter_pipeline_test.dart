@@ -7,10 +7,10 @@
 // 帖序列推章剔目录首帖、块序列切章、作者名收续楼、权限壳拒绝。
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/novel/data/x300_pipeline/x300_chapter_content_selector.dart';
-import 'package:y300/features/novel/data/x300_pipeline/x300_chapter_resolver.dart';
-import 'package:y300/features/novel/data/x300_pipeline/x300_forum_thread_parser.dart';
-import 'package:y300/features/novel/data/x300_pipeline/x300_source_models.dart';
+import 'package:yuri300/features/novel/data/x300_pipeline/x300_chapter_content_selector.dart';
+import 'package:yuri300/features/novel/data/x300_pipeline/x300_chapter_resolver.dart';
+import 'package:yuri300/features/novel/data/x300_pipeline/x300_forum_thread_parser.dart';
+import 'package:yuri300/features/novel/data/x300_pipeline/x300_source_models.dart';
 
 /// 搭一个 Discuz viewthread 帖子楼层。300X 选择器：
 /// 楼层 `.plc.cl[id^=pid]`、作者 `.authi .z a`、正文 `.message`。

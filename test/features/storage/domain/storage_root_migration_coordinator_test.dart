@@ -4,13 +4,13 @@ import 'dart:typed_data';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:path/path.dart' as p;
-import 'package:y300/features/storage/data/storage_location_repository.dart';
-import 'package:y300/features/storage/data/storage_providers.dart';
-import 'package:y300/features/storage/data/storage_root_migration_checkpoint_store.dart';
-import 'package:y300/features/storage/data/storage_root_migration_file_operations.dart';
-import 'package:y300/features/storage/data/transactional_storage_root_migration_coordinator.dart';
-import 'package:y300/features/storage/domain/download_storage_service.dart';
-import 'package:y300/features/storage/domain/storage_root_migration.dart';
+import 'package:yuri300/features/storage/data/storage_location_repository.dart';
+import 'package:yuri300/features/storage/data/storage_providers.dart';
+import 'package:yuri300/features/storage/data/storage_root_migration_checkpoint_store.dart';
+import 'package:yuri300/features/storage/data/storage_root_migration_file_operations.dart';
+import 'package:yuri300/features/storage/data/transactional_storage_root_migration_coordinator.dart';
+import 'package:yuri300/features/storage/domain/download_storage_service.dart';
+import 'package:yuri300/features/storage/domain/storage_root_migration.dart';
 
 import '../test_support/storage_root_fixture.dart';
 

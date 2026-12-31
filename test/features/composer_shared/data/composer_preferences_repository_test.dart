@@ -3,11 +3,11 @@ import 'dart:convert';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:y300/core/preferences/preference_keys.dart';
-import 'package:y300/core/preferences/preferences_store.dart';
-import 'package:y300/features/composer_shared/data/preferences/shared_preferences_composer_preferences_repository.dart';
-import 'package:y300/features/composer_shared/data/providers/composer_preferences_providers.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_preferences.dart';
+import 'package:yuri300/core/preferences/preference_keys.dart';
+import 'package:yuri300/core/preferences/preferences_store.dart';
+import 'package:yuri300/features/composer_shared/data/preferences/shared_preferences_composer_preferences_repository.dart';
+import 'package:yuri300/features/composer_shared/data/providers/composer_preferences_providers.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_preferences.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

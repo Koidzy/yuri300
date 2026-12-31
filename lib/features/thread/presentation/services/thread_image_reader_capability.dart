@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/presentation/widgets/image_retry_placeholder.dart';
-import 'package:y300/features/library_shared/presentation/reader/reader.dart';
-import 'package:y300/features/reader_shared/domain/continuous_image/continuous_image.dart';
-import 'package:y300/features/reader_shared/domain/export/reader_image_export.dart';
-import 'package:y300/features/reader_shared/presentation/continuous_image/continuous_image_reader_view.dart';
-import 'package:y300/features/reader_shared/presentation/engine/engine.dart';
-import 'package:y300/features/thread/domain/models/thread_image_open_models.dart';
-import 'package:y300/features/thread/domain/models/thread_image_reader_exit_result.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/presentation/widgets/image_retry_placeholder.dart';
+import 'package:yuri300/features/library_shared/presentation/reader/reader.dart';
+import 'package:yuri300/features/reader_shared/domain/continuous_image/continuous_image.dart';
+import 'package:yuri300/features/reader_shared/domain/export/reader_image_export.dart';
+import 'package:yuri300/features/reader_shared/presentation/continuous_image/continuous_image_reader_view.dart';
+import 'package:yuri300/features/reader_shared/presentation/engine/engine.dart';
+import 'package:yuri300/features/thread/domain/models/thread_image_open_models.dart';
+import 'package:yuri300/features/thread/domain/models/thread_image_reader_exit_result.dart';
 
 /// 帖子图片阅读器的"专属能力"实现。
 ///
@@ -208,8 +208,8 @@ class ThreadImageReaderCapability extends ReaderCapability {
   ReaderImageExportMetadata? exportMetadataFor(ContinuousImageItem item) {
     return ReaderImageExportMetadata(
       baseName:
-          'Y300-thread-${request.tid}-post-${request.pid}-${item.index + 1}',
-      albumName: 'Y300',
+          'Yuri300-thread-${request.tid}-post-${request.pid}-${item.index + 1}',
+      albumName: 'Yuri300',
     );
   }
 

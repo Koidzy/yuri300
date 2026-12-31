@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:y300/features/library_shared/domain/models/library_sort_models.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_sort_models.dart';
 
 /// 书架与作品详情共用的排序选项行。
 class LibrarySortOptionTile extends StatelessWidget {

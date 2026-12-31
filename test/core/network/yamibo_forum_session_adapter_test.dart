@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/core/network/yamibo/yamibo_session_store.dart';
-import 'package:y300/core/network/yamibo_forum_client_host_adapters.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_session_store.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_host_adapters.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client.dart' as forum;
 
 void main() {
@@ -8,7 +8,7 @@ void main() {
     'package session projection is persisted through the Host port',
     () async {
       final store = YamiboSessionStore();
-      final adapter = Y300ForumSessionAdapter(store);
+      final adapter = Yuri300ForumSessionAdapter(store);
       final updatedAt = DateTime.now().toUtc().subtract(
         const Duration(minutes: 1),
       );

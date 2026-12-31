@@ -69,7 +69,7 @@ void main() {
         'formhash': 'a1b2c3d4',
         'referer': 'https://forum.example.test/home.php?mod=space&do=friend',
         'from': '',
-        'handlekey': 'y300_friend_remove',
+        'handlekey': 'yuri300_friend_remove',
       });
     },
   );
@@ -128,9 +128,9 @@ void main() {
         _success(forward: 'home.php?mod=spacecp&ac=friend&op=request&uid=99'),
         _success().replaceAll("'uid':'12'", "'uid':'12','uid':'13'"),
         _success().replaceAll("'uid':'12'", "'uid':doSomething()"),
-        _success().replaceAll('y300_friend_remove', 'unrelated'),
+        _success().replaceAll('yuri300_friend_remove', 'unrelated'),
         _success() + _success(),
-        '<script>var text="succeedhandle_y300_friend_remove(\'done\')";</script>',
+        '<script>var text="succeedhandle_yuri300_friend_remove(\'done\')";</script>',
         _success()
             .replaceAll('<script>', '<div>')
             .replaceAll('</script>', '</div>'),
@@ -172,7 +172,7 @@ void main() {
 
   test('one actual server rejection remains safe and explicit', () async {
     network.response =
-        '<root><![CDATA[<script>if(typeof errorhandle_y300_friend_remove==\'function\') {errorhandle_y300_friend_remove(\'private server rejection\', {});}</script>]]></root>';
+        '<root><![CDATA[<script>if(typeof errorhandle_yuri300_friend_remove==\'function\') {errorhandle_yuri300_friend_remove(\'private server rejection\', {});}</script>]]></root>';
     final result = await command.execute(_submission);
     expect(result, isA<DataCommandRejected<ForumFriendRemovalReceipt>>());
     expect(result.failureOrNull!.diagnosticMessage, 'friend_removal_rejected');
@@ -303,7 +303,7 @@ String _success({
   String from = '',
   String forward = 'home.php?mod=spacecp&ac=friend&op=request',
 }) =>
-    '<root><![CDATA[<script>if(typeof succeedhandle_y300_friend_remove==\'function\') {succeedhandle_y300_friend_remove(\'$forward\', \'done\', {\'uid\':\'$target\',\'from\':\'$from\'});}hideWindow(\'y300_friend_remove\');showDialog(\'done\', \'right\');</script>]]></root>';
+    '<root><![CDATA[<script>if(typeof succeedhandle_yuri300_friend_remove==\'function\') {succeedhandle_yuri300_friend_remove(\'$forward\', \'done\', {\'uid\':\'$target\',\'from\':\'$from\'});}hideWindow(\'yuri300_friend_remove\');showDialog(\'done\', \'right\');</script>]]></root>';
 
 final class _Network implements ForumClientNetwork {
   final requests = <ForumRequest>[];

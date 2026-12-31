@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:y300/app/theme/app_theme_semantics.dart';
+import 'package:yuri300/app/theme/app_theme_semantics.dart';
 
 /// Semantic colors for reader chrome shared by comic and novel readers.
 ///
@@ -31,7 +31,7 @@ final class ReaderChromePaletteResolver {
 
   ReaderChromePalette resolve(ThemeData theme) {
     final scheme = theme.colorScheme;
-    final appTheme = theme.extension<Y300ThemeExtension>();
+    final appTheme = theme.extension<Yuri300ThemeExtension>();
     final chromeBase =
         appTheme?.readerChromeBackground ?? scheme.surfaceContainer;
     final chromeForeground =

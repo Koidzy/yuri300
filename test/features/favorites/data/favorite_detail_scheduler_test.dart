@@ -1,10 +1,10 @@
 import 'dart:async';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/favorites/data/services/favorite_detail_scheduler.dart';
-import 'package:y300/features/favorites/data/services/favorite_execution_queue.dart';
-import 'package:y300/features/favorites/domain/services/favorite_parse_service.dart';
-import 'package:y300/features/favorites/domain/services/favorite_sync_request_governor.dart';
+import 'package:yuri300/features/favorites/data/services/favorite_detail_scheduler.dart';
+import 'package:yuri300/features/favorites/data/services/favorite_execution_queue.dart';
+import 'package:yuri300/features/favorites/domain/services/favorite_parse_service.dart';
+import 'package:yuri300/features/favorites/domain/services/favorite_sync_request_governor.dart';
 
 FavoriteDetailWork work(
   String tid, {

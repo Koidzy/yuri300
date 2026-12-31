@@ -1,7 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/thread/domain/models/thread_post_target.dart';
-import 'package:y300/features/thread/presentation/thread_detail_content_projection.dart';
+import 'package:yuri300/features/thread/domain/models/thread_post_target.dart';
+import 'package:yuri300/features/thread/presentation/thread_detail_content_projection.dart';
 import 'thread_detail_prepared_body.dart';
 
 /// Builds stable visual entries without parsing or caching post bodies.

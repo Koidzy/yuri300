@@ -2,12 +2,12 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/fonts/application/font_library_providers.dart';
-import 'package:y300/features/fonts/domain/models/font_identity.dart';
-import 'package:y300/features/fonts/domain/models/font_library_failure.dart';
-import 'package:y300/features/fonts/domain/models/resolved_font.dart';
-import 'package:y300/features/fonts/presentation/font_selector_controller.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/fonts/application/font_library_providers.dart';
+import 'package:yuri300/features/fonts/domain/models/font_identity.dart';
+import 'package:yuri300/features/fonts/domain/models/font_library_failure.dart';
+import 'package:yuri300/features/fonts/domain/models/resolved_font.dart';
+import 'package:yuri300/features/fonts/presentation/font_selector_controller.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 Future<ResolvedFont?> showBodyFontSelector({
   required BuildContext context,

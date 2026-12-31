@@ -3,7 +3,7 @@ import 'dart:math' as math;
 import 'package:flutter/rendering.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:flutter/widgets.dart';
-import 'package:y300/features/novel/domain/models/novel_reading_body_geometry.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reading_body_geometry.dart';
 
 /// Observes the already laid-out HTML sliver without building distant content.
 class NovelReadingBodySliver extends SingleChildRenderObjectWidget {

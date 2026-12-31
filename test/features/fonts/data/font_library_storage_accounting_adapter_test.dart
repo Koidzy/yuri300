@@ -1,8 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/cache/data/services/storage_accounting_service.dart';
-import 'package:y300/features/cache/domain/models/storage_usage_models.dart';
-import 'package:y300/features/fonts/data/services/font_library_storage_accounting_adapter.dart';
-import 'package:y300/features/fonts/domain/repositories/font_library_storage_usage.dart';
+import 'package:yuri300/features/cache/data/services/storage_accounting_service.dart';
+import 'package:yuri300/features/cache/domain/models/storage_usage_models.dart';
+import 'package:yuri300/features/fonts/data/services/font_library_storage_accounting_adapter.dart';
+import 'package:yuri300/features/fonts/domain/repositories/font_library_storage_usage.dart';
 
 void main() {
   test('font files are one protected persistent-data contribution', () async {

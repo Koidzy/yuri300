@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/library_shared/domain/contracts/shelf_selection_action_adapter.dart';
-import 'package:y300/features/library_shared/presentation/selection/selection_action_bar.dart';
-import 'package:y300/features/library_shared/presentation/selection/selection_action_text_resolver.dart';
-import 'package:y300/features/library_shared/presentation/selection/shelf_selection_host_controller.dart';
-import 'package:y300/features/library_shared/presentation/selection/shelf_selection_host_providers.dart';
-import 'package:y300/features/library_shared/presentation/services/library_error_summary.dart';
-import 'package:y300/features/library_shared/presentation/services/library_shelf_text_resolver.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/library_shared/domain/contracts/shelf_selection_action_adapter.dart';
+import 'package:yuri300/features/library_shared/presentation/selection/selection_action_bar.dart';
+import 'package:yuri300/features/library_shared/presentation/selection/selection_action_text_resolver.dart';
+import 'package:yuri300/features/library_shared/presentation/selection/shelf_selection_host_controller.dart';
+import 'package:yuri300/features/library_shared/presentation/selection/shelf_selection_host_providers.dart';
+import 'package:yuri300/features/library_shared/presentation/services/library_error_summary.dart';
+import 'package:yuri300/features/library_shared/presentation/services/library_shelf_text_resolver.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 /// Shares selection actions between tabbed and independently opened shelves.
 class ShelfSelectionBottomBar extends ConsumerStatefulWidget {

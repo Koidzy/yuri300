@@ -32,7 +32,7 @@ void main() {
         _violations(_collaborators.first, '''
 import 'favorite_sync_service.dart';
 import '../../presentation/adapters/favorite_shelf_adapter.dart';
-import 'package:y300/core/network/yamibo_http_gateway.dart';
+import 'package:yuri300/core/network/yamibo_http_gateway.dart';
 '''),
         hasLength(3),
       );

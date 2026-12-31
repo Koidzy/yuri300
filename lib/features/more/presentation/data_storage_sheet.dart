@@ -1,15 +1,15 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:y300/features/backup/presentation/local_backup_section.dart';
-import 'package:y300/features/more/presentation/data_storage_controller.dart';
-import 'package:y300/features/more/presentation/data_storage_debug_actions.dart';
-import 'package:y300/features/more/presentation/data_storage_debug_overview.dart';
-import 'package:y300/features/more/presentation/data_storage_formatters.dart';
-import 'package:y300/features/more/presentation/more_text_resolver.dart';
-import 'package:y300/features/storage/domain/storage_root_migration.dart';
-import 'package:y300/features/storage/presentation/storage_root_migration_controller.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/features/backup/presentation/local_backup_section.dart';
+import 'package:yuri300/features/more/presentation/data_storage_controller.dart';
+import 'package:yuri300/features/more/presentation/data_storage_debug_actions.dart';
+import 'package:yuri300/features/more/presentation/data_storage_debug_overview.dart';
+import 'package:yuri300/features/more/presentation/data_storage_formatters.dart';
+import 'package:yuri300/features/more/presentation/more_text_resolver.dart';
+import 'package:yuri300/features/storage/domain/storage_root_migration.dart';
+import 'package:yuri300/features/storage/presentation/storage_root_migration_controller.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 class DataStorageSheet extends ConsumerWidget {
   const DataStorageSheet({super.key});

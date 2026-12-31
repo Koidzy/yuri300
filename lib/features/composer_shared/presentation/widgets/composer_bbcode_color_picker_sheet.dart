@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_colorpicker/flutter_colorpicker.dart';
-import 'package:y300/l10n/app_localizations.dart';
+import 'package:yuri300/l10n/app_localizations.dart';
 
 class ComposerBbCodeColorPickerSheet extends StatefulWidget {
   const ComposerBbCodeColorPickerSheet({

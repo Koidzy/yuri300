@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/cache/domain/models/image_cache_keys.dart';
-import 'package:y300/features/composer_shared/domain/models/sticker_models.dart';
-import 'package:y300/features/composer_shared/domain/services/sticker_bbcode_tokenizer.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_keys.dart';
+import 'package:yuri300/features/composer_shared/domain/models/sticker_models.dart';
+import 'package:yuri300/features/composer_shared/domain/services/sticker_bbcode_tokenizer.dart';
 
 void main() {
   group('StickerBbCodeTokenizer', () {
@@ -14,7 +14,7 @@ void main() {
     test('encodes known sticker code into preview tag', () {
       expect(
         tokenizer.encodeForPreview('你好{:9_656:}', stickers),
-        '你好[y300sticker]{:9_656:}[/y300sticker]',
+        '你好[yuri300sticker]{:9_656:}[/yuri300sticker]',
       );
     });
 
@@ -28,16 +28,16 @@ void main() {
     test('encodes repeated and adjacent stickers', () {
       expect(
         tokenizer.encodeForPreview('{:9_656:}{:1_1000:}{:9_656:}', stickers),
-        '[y300sticker]{:9_656:}[/y300sticker]'
-        '[y300sticker]{:1_1000:}[/y300sticker]'
-        '[y300sticker]{:9_656:}[/y300sticker]',
+        '[yuri300sticker]{:9_656:}[/yuri300sticker]'
+        '[yuri300sticker]{:1_1000:}[/yuri300sticker]'
+        '[yuri300sticker]{:9_656:}[/yuri300sticker]',
       );
     });
 
     test('does not break ordinary BBCode', () {
       expect(
         tokenizer.encodeForPreview('[b]{:9_656:}[/b]', stickers),
-        '[b][y300sticker]{:9_656:}[/y300sticker][/b]',
+        '[b][yuri300sticker]{:9_656:}[/yuri300sticker][/b]',
       );
     });
   });

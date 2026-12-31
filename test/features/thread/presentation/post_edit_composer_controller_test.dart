@@ -1,9 +1,9 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_kind.dart';
-import 'package:y300/features/composer_shared/domain/models/composer_preferences.dart';
-import 'package:y300/features/thread/domain/models/post_edit_composer_models.dart';
-import 'package:y300/features/thread/presentation/post_edit_composer_controller.dart';
-import 'package:y300/features/thread/presentation/post_edit_composer_state.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_kind.dart';
+import 'package:yuri300/features/composer_shared/domain/models/composer_preferences.dart';
+import 'package:yuri300/features/thread/domain/models/post_edit_composer_models.dart';
+import 'package:yuri300/features/thread/presentation/post_edit_composer_controller.dart';
+import 'package:yuri300/features/thread/presentation/post_edit_composer_state.dart';
 
 import '../test_support/post_edit_test_support.dart';
 

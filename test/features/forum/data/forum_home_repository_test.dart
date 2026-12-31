@@ -5,29 +5,29 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/cache/data/services/forum_home_snapshot_mirror.dart';
-import 'package:y300/features/cache/data/services/parsed_snapshot_cache_service.dart';
-import 'package:y300/features/cache/data/services/document_cache_service.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/cache/data/services/forum_home_snapshot_mirror.dart';
+import 'package:yuri300/features/cache/data/services/parsed_snapshot_cache_service.dart';
+import 'package:yuri300/features/cache/data/services/document_cache_service.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client.dart' as forum;
-import 'package:y300/core/network/yamibo_forum_client_host_adapters.dart';
-import 'package:y300/core/network/cookie_store.dart';
-import 'package:y300/core/network/yamibo_forum_client_provider.dart';
-import 'package:y300/core/network/yamibo_forum_home_cache_owner.dart';
-import 'package:y300/core/network/yamibo_forum_source_cache.dart';
-import 'package:y300/core/network/yamibo/yamibo_session_snapshot.dart';
-import 'package:y300/core/network/yamibo/yamibo_session_store.dart';
-import 'package:y300/features/cache/domain/models/document_cache_models.dart';
-import 'package:y300/features/cache/domain/models/forum_image_dimensions.dart';
-import 'package:y300/features/cache/domain/models/forum_image_load_spec.dart';
-import 'package:y300/features/cache/domain/models/parsed_snapshot_cache_models.dart';
-import 'package:y300/features/cache/domain/models/storage_usage_models.dart';
-import 'package:y300/features/cache/domain/services/forum_image_dimension_index.dart';
-import 'package:y300/features/forum/data/repositories/forum_home_repository.dart';
-import 'package:y300/features/forum/data/services/forum_home_carousel_dimension_resolver.dart';
-import 'package:y300/features/forum/data/services/forum_home_request_profile_resolver.dart';
-import 'package:y300/features/forum/presentation/forum_home_controller.dart';
-import 'package:y300/features/auth/application/auth_session_controller.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_host_adapters.dart';
+import 'package:yuri300/core/network/cookie_store.dart';
+import 'package:yuri300/core/network/yamibo_forum_client_provider.dart';
+import 'package:yuri300/core/network/yamibo_forum_home_cache_owner.dart';
+import 'package:yuri300/core/network/yamibo_forum_source_cache.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_session_snapshot.dart';
+import 'package:yuri300/core/network/yamibo/yamibo_session_store.dart';
+import 'package:yuri300/features/cache/domain/models/document_cache_models.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_dimensions.dart';
+import 'package:yuri300/features/cache/domain/models/forum_image_load_spec.dart';
+import 'package:yuri300/features/cache/domain/models/parsed_snapshot_cache_models.dart';
+import 'package:yuri300/features/cache/domain/models/storage_usage_models.dart';
+import 'package:yuri300/features/cache/domain/services/forum_image_dimension_index.dart';
+import 'package:yuri300/features/forum/data/repositories/forum_home_repository.dart';
+import 'package:yuri300/features/forum/data/services/forum_home_carousel_dimension_resolver.dart';
+import 'package:yuri300/features/forum/data/services/forum_home_request_profile_resolver.dart';
+import 'package:yuri300/features/forum/presentation/forum_home_controller.dart';
+import 'package:yuri300/features/auth/application/auth_session_controller.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -241,7 +241,7 @@ void main() {
         final site = Uri.parse('https://bbs.yamibo.com');
         final cookies = CookieStore();
         await cookies.saveCookies(site, {'fixture_auth': 'session-10'});
-        final owners = Y300ForumHomeCacheOwnerStore(
+        final owners = Yuri300ForumHomeCacheOwnerStore(
           cookies: cookies,
           siteUri: site,
         );
@@ -250,10 +250,10 @@ void main() {
         databaseFactory = databaseFactoryFfi;
         final db = await AppDatabase.open(databaseName: inMemoryDatabasePath);
         addTearDown(db.close);
-        forum.ForumDocumentStore documents = Y300ForumDocumentStoreAdapter(
+        forum.ForumDocumentStore documents = Yuri300ForumDocumentStoreAdapter(
           LocalDocumentCacheService(Future.value(db)),
         );
-        forum.ForumSnapshotStore snapshots = Y300ForumSnapshotStoreAdapter(
+        forum.ForumSnapshotStore snapshots = Yuri300ForumSnapshotStoreAdapter(
           LocalParsedSnapshotCacheService(
             Future.value(db),
             homeMirror: ForumHomeSnapshotMirror(),
@@ -268,24 +268,24 @@ void main() {
           updatedAt: DateTime.now(),
           source: 'test',
         );
-        final previous = Y300ForumSourceRuntime(
-          profile: Y300ForumSourceProfile.parsing,
+        final previous = Yuri300ForumSourceRuntime(
+          profile: Yuri300ForumSourceProfile.parsing,
           sessions: YamiboSessionStore()..saveExtracted(identity),
         );
         addTearDown(previous.dispose);
-        ForumHomeHtmlRepository repository(Y300ForumSourceScope scope) {
+        ForumHomeHtmlRepository repository(Yuri300ForumSourceScope scope) {
           final client = forum.YamiboForumClientBuilder(
             config: forum.ForumClientConfig(
               siteOrigin: site,
               apiOrigin: Uri.parse('https://api.yamibo.com/mobile/index.php'),
             ),
             network: network,
-            documentStore: Y300ScopedForumDocumentStore(
+            documentStore: Yuri300ScopedForumDocumentStore(
               documents,
               scope,
               homeCacheOwners: owners,
             ),
-            snapshotStore: Y300ScopedForumSnapshotStore(
+            snapshotStore: Yuri300ScopedForumSnapshotStore(
               snapshots,
               scope,
               homeCacheOwners: owners,
@@ -307,10 +307,10 @@ void main() {
         expect(await ForumHomeSnapshotMirror().read(), isNotNull);
         var databaseOpens = 0;
         final pendingDatabase = Completer<Database>();
-        documents = Y300ForumDocumentStoreAdapter(
+        documents = Yuri300ForumDocumentStoreAdapter(
           LocalDocumentCacheService.lazy(() => pendingDatabase.future),
         );
-        snapshots = Y300ForumSnapshotStoreAdapter(
+        snapshots = Yuri300ForumSnapshotStoreAdapter(
           LocalParsedSnapshotCacheService.lazy(() {
             databaseOpens++;
             return pendingDatabase.future;
@@ -395,9 +395,9 @@ _HomeFixture _buildFixture({
     network: network,
     sessionStore: sessionStore == null
         ? null
-        : Y300ForumSessionAdapter(sessionStore),
-    documentStore: Y300ForumDocumentStoreAdapter(documents),
-    snapshotStore: Y300ForumSnapshotStoreAdapter(snapshots),
+        : Yuri300ForumSessionAdapter(sessionStore),
+    documentStore: Yuri300ForumDocumentStoreAdapter(documents),
+    snapshotStore: Yuri300ForumSnapshotStoreAdapter(snapshots),
   ).buildStandardClient();
   return _HomeFixture(
     repository: ForumHomeHtmlRepository(

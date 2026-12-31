@@ -1,11 +1,11 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:sqflite_common_ffi/sqflite_ffi.dart';
-import 'package:y300/core/persistence/app_database.dart';
-import 'package:y300/features/library_shared/data/repositories/local_library_state_repository.dart';
-import 'package:y300/features/library_shared/domain/models/library_models.dart';
-import 'package:y300/features/novel/data/repositories/local_novel_repository.dart';
-import 'package:y300/features/novel/domain/models/novel_reading_progress.dart';
-import 'package:y300/features/novel/application/novel_reading_mutation_barrier.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
+import 'package:yuri300/features/library_shared/data/repositories/local_library_state_repository.dart';
+import 'package:yuri300/features/library_shared/domain/models/library_models.dart';
+import 'package:yuri300/features/novel/data/repositories/local_novel_repository.dart';
+import 'package:yuri300/features/novel/domain/models/novel_reading_progress.dart';
+import 'package:yuri300/features/novel/application/novel_reading_mutation_barrier.dart';
 
 void main() {
   sqfliteFfiInit();

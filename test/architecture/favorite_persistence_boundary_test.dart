@@ -46,11 +46,11 @@ import 'package:flutter/material.dart';
         _violations('${_localRoot}favorite_shelf_read_model.dart', '''
 /* export '../local_favorite_repository.dart'; */
 const example = "import 'package:flutter/material.dart';";
-import 'package:y300/core/persistence/app_database.dart';
+import 'package:yuri300/core/persistence/app_database.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
 import 'favorite_cache_row_mapper.dart';
 import '../../../domain/models/favorite_cache_models.dart';
-import 'package:y300/features/library_shared/domain/services/library_shelf_query_utils.dart';
+import 'package:yuri300/features/library_shared/domain/services/library_shelf_query_utils.dart';
 '''),
         isEmpty,
       );
@@ -61,7 +61,7 @@ import 'package:y300/features/library_shared/domain/services/library_shelf_query
     'external consumers use the repository rather than its private stores',
     () {
       const importSource =
-          "import 'package:y300/features/favorites/data/repositories/local/favorite_sync_store.dart';";
+          "import 'package:yuri300/features/favorites/data/repositories/local/favorite_sync_store.dart';";
       expect(_violations(_facade, importSource), isEmpty);
       expect(
         _violations(

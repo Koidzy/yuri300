@@ -4,7 +4,7 @@
 /// with a short shell — e.g. 「本帖为密码帖」, 「需要积分 N 查看」, 「回帖后可见」
 /// — in place of the real body. 300X rejects its own variant in
 /// `ChapterContentSelector._isPermissionStub` (text under 200 chars plus a
-/// 积分 marker) and renders nothing for it. Y300 previously let these shells
+/// 积分 marker) and renders nothing for it. Yuri300 previously let these shells
 /// pass into the episode pipeline, so the directory filled with 密码帖
 /// entries and the reader rendered the server shell as chapter text.
 abstract interface class NovelPermissionStubPolicy {

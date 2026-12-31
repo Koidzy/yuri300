@@ -1,5 +1,5 @@
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:y300/core/preferences/preference_key.dart';
+import 'package:yuri300/core/preferences/preference_key.dart';
 
 abstract interface class PreferencesStore {
   Future<T?> read<T extends Object>(PreferenceKey<T> key);

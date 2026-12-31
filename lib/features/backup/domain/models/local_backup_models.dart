@@ -1,9 +1,9 @@
 import 'dart:typed_data';
 
 abstract final class LocalBackupFormat {
-  static const String formatId = 'y300.local_backup';
+  static const String formatId = 'yuri300.local_backup';
   static const int formatVersion = 1;
-  static const String fileExtension = 'y300backup';
+  static const String fileExtension = 'yuri300backup';
 
   static const String manifestEntryName = 'manifest.json';
   static const String libraryEntryName = 'library.json';

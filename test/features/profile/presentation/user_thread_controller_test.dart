@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:yamibo_forum_client/yamibo_forum_client_contracts.dart';
-import 'package:y300/features/profile/presentation/threads/user_thread_controller.dart';
+import 'package:yuri300/features/profile/presentation/threads/user_thread_controller.dart';
 
 import '../test_support/thread_directory_fixture.dart';
 

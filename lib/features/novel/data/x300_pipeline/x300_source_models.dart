@@ -1,7 +1,7 @@
 // 移植自 300X-1.0.11 lib/features/library/domain/thread_models.dart 与
 // library_models.dart 的章节解析相关模型。原样保留 300X 的判据与结构，
-// 仅把包名 x300 改写为 y300 内的相对路径。此模块是 300X 移动端 HTML
-// 解析链的移植体，与 y300 既有 novel 链路并存，后续由数据流适配层接入。
+// 仅把包名 x300 改写为 yuri300 内的相对路径。此模块是 300X 移动端 HTML
+// 解析链的移植体，与 yuri300 既有 novel 链路并存，后续由数据流适配层接入。
 
 /// 帖子内容块基类。300X 用 sealed class 区分文本块与图片块。
 sealed class PostContentBlock {

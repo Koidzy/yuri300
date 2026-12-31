@@ -1,7 +1,7 @@
 import 'dart:async';
 
-import 'package:y300/features/cache/domain/models/image_cache_models.dart';
-import 'package:y300/features/cache/domain/services/image_cache_service.dart';
+import 'package:yuri300/features/cache/domain/models/image_cache_models.dart';
+import 'package:yuri300/features/cache/domain/services/image_cache_service.dart';
 
 /// Cache-first sticker image loader for composer surfaces.
 ///
